@@ -7,3 +7,5 @@ psycopg[binary]>=3.2
 # Week 10-11 experiment (analysis/experiment.py): FP-Growth, Spearman, normal quantiles
 mlxtend>=0.23
 scipy>=1.11
+# PDF build (tools/md_to_pdf.py)
+markdown>=3.5
