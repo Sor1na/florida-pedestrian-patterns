@@ -9,3 +9,4 @@ mlxtend>=0.23
 scipy>=1.11
 # PDF build (tools/md_to_pdf.py)
 markdown>=3.5
+tabulate>=0.9
