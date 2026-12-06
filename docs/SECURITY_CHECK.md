@@ -36,6 +36,8 @@ The detector was tested on six planted examples (an access-key id, a URL with a 
 
 Exact counts and the commit are in the log.
 
+One folder holds both kinds of log. In `docs/evidence/final/cold_start/`, steps `00`–`06` and the two record traces run on the fixture and on generated synthetic files, so they show invented case numbers and coordinates in the clear, like the `*_synthetic` folders; section C skips them by name. The `07_real_*` logs come from the real files, are written with `--redact-keys`, and are checked: 0 findings.
+
 ## 3. Why there is nothing to find
 
 - **The project has no secrets.** Scripts connect through the standard `PG*` environment variables; no script reads, asks for or stores a password ([`.env.example`](../.env.example)). The three database roles are `NOLOGIN` group roles created without passwords (`sql/05_roles.sql`). CI uses a throwaway PostgreSQL container with trust authentication and stores no repository secret. No external service, API or account is used anywhere.

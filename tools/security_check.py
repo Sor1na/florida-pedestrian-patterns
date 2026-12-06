@@ -46,6 +46,10 @@ FORBIDDEN_FILES = re.compile(
     r"(?i)(?:^|/)(?:\.env(?:\.(?!example$)[^/]*)?|id_rsa|id_ed25519|.*\.(?:zip|gz|7z|dump|bak|parquet|gpkg|gdb|pem|key|pfx|p12|sqlite|db))$")
 REAL_EVIDENCE = ("docs/evidence/week7/", "docs/evidence/week10/", "docs/evidence/week11/", "docs/evidence/final/",
                  "docs/profile/", "dashboard/data/", "dashboard/index.html", "docs/figures/")
+# The cold-start folder holds both kinds of log. Steps 00-06 and the two record traces run on the fixture and on the
+# generated synthetic files (invented case numbers and coordinates, as in docs/evidence/*_synthetic/); only the
+# 07_real_* steps read the real files, and those logs are written with --redact-keys.
+SYNTHETIC_IN_REAL = re.compile(r"^docs/evidence/final/cold_start/(?:0[0-6]_[^/]*|trace_[^/]*)$")
 PERSON_COLUMNS = {"st_case", "per_no", "veh_no", "latitude", "longitud", "tway_id", "age", "sex", "drinking", "raw_record"}
 TEXT_SUFFIXES = {".md", ".py", ".sql", ".csv", ".json", ".log", ".txt", ".yml", ".yaml", ".sh", ".mmd", ".svg", ".html",
                  ".css", ".js", ".cff", ".lock", ".example", ".gitignore", ".gitattributes", ""}
@@ -136,11 +140,12 @@ def main() -> int:
     say("")
 
     # C. case-level values in evidence produced from the real files
-    say("C. Case-level values in files produced from the real data (" + ", ".join(REAL_EVIDENCE) + ")")
+    say("C. Case-level values in files produced from the real data (" + ", ".join(REAL_EVIDENCE) + "; not the "
+        "synthetic steps 00-06 and traces of docs/evidence/final/cold_start/)")
     c_hits = 0
     n_real = 0
     for p in tracked:
-        if not p.startswith(REAL_EVIDENCE):
+        if not p.startswith(REAL_EVIDENCE) or SYNTHETIC_IN_REAL.match(p):
             continue
         data = (ROOT / p).read_bytes()
         if not is_text(p, data):
