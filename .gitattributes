@@ -1,5 +1,8 @@
-# Keep line endings stable between Windows and macOS/Linux checkouts
-* text=auto
+# Keep line endings stable between Windows and macOS/Linux checkouts.
+# Every text file is checked out with LF on every platform: analysis/locked_params.json pins the
+# SHA-256 of analysis/experiment_config.json, and a CRLF checkout would change that hash and make
+# the test stage refuse to run. The same holds for the hashes listed in docs/DELIVERABLES.md.
+* text=auto eol=lf
 *.sh   text eol=lf
 *.sql  text eol=lf
 *.png  binary
