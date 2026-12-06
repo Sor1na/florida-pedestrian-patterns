@@ -1,0 +1,352 @@
+$ <python>\python.exe tests/check_samples.py
+Identifiers
+  PASS  crash: composite key is unique
+  PASS  vehicle: composite key is unique
+  PASS  pedestrian: composite key is unique
+  PASS  ped_crash_type: composite key is unique
+  note  st_case reused across years, distinct crashes only because year is in the key: {'120417': ['2021', '2023']}
+Rule 1 - one crash, identified by year + st_case, for every dependent record
+  PASS  every vehicle row belongs to an existing crash
+  PASS  every pedestrian row belongs to an existing crash
+  PASS  every ped_crash_type row belongs to an existing crash
+  PASS  every ped_crash_type row belongs to an existing pedestrian
+  PASS  at most one ped_crash_type row per pedestrian
+Rule 2 - at most one striking vehicle, and it must be an in-transport vehicle of the same crash
+  PASS  str_veh is empty/0 or points to a vehicle in the same crash
+  PASS  pedestrian rows are non-motorists (veh_no 0) coded pedestrian (5) and fatal (4)
+  PASS  every crash has at least one in-transport vehicle
+  PASS  every crash has at least one pedestrian fatality
+  note  crashes with more than one pedestrian fatality (each death is its own row/transaction): {('2024', '120078'): 2}
+Rule 3 - county is mandatory and known; block group is optional and only with valid coordinates
+  PASS  every crash has a county that exists in the county table
+  PASS  a block group is present only with valid coordinates and exists in block_group
+  PASS  every county has a population estimate for every year 2020-2024
+  PASS  every block group belongs to an existing county and its geoid encodes that county
+  note  crashes with no block group (kept; they still count in county rates): [('2022', '121307')]
+  note  counties with zero sample crashes (allowed; rate = 0 with an unstable flag): ['67']
+Unknown codes kept as values, not dropped
+  note  vehicle ('2022', '121307', '1') body_typ=99
+  note  pedestrian ('2022', '121088', '1') drinking=9
+  note  pedestrian ('2024', '120078', '2') drinking=8
+  note  block_group 120090651021 d4a=-99999 (no transit; treat as NULL)
+  note  block_group 120310144022 d4a=-99999 (no transit; treat as NULL)
+
+All rules hold for the five sample records.
+[exit code 0]
+
+$ <python>\python.exe tests/check_code_domains.py
+  PASS  rur_urb    5 codes accepted,  5 labelled
+  PASS  func_sys  10 codes accepted, 10 labelled
+  PASS  reljct2   15 codes accepted, 15 labelled
+  PASS  lgt_cond   9 codes accepted,  9 labelled
+  PASS  weather   13 codes accepted, 13 labelled
+  PASS  day_week   7 codes accepted,  7 labelled
+  PASS  hit_run    3 codes accepted,  3 labelled
+  PASS  per_typ    1 codes accepted,  1 labelled
+  PASS  inj_sev    1 codes accepted,  1 labelled
+  PASS  sex        4 codes accepted,  4 labelled
+  PASS  drinking   4 codes accepted,  4 labelled
+  PASS  pbcwalk    3 codes accepted,  3 labelled
+  PASS  pbswalk    3 codes accepted,  3 labelled
+  PASS  pedloc     5 codes accepted,  5 labelled
+  PASS  pedpos     9 codes accepted,  9 labelled
+  PASS  pbcat     55 crash types in 16 crash groups
+
+CHECK constraints and code labels agree.
+[exit code 0]
+
+$ <python>\python.exe tests/check_dashboard_spec.py
+Structure of dashboard/views.csv
+  PASS  all required columns present (16)
+  PASS  9 views with unique ids: C1, C2, C3, F1, F2, F3, F4, A1, A2
+  PASS  no required cell is empty
+1. Every view supports an audience task
+  PASS  C1 names tasks ['T1']
+  PASS  C2 names tasks ['T1', 'T3']
+  PASS  C3 names tasks ['T1']
+  PASS  F1 names tasks ['T2']
+  PASS  F2 names tasks ['T2']
+  PASS  F3 names tasks ['T2']
+  PASS  F4 names tasks ['T3']
+  PASS  A1 names tasks ['T3', 'T4']
+  PASS  A2 names tasks ['T4']
+  PASS  task T1 is served by ['C1', 'C2', 'C3']
+  PASS  task T2 is served by ['F1', 'F2', 'F3']
+  PASS  task T3 is served by ['C2', 'F4', 'A1']
+  PASS  task T4 is served by ['A1', 'A2']
+2. Chart forms match the comparisons
+  PASS  C1: comparison 'part_to_whole_over_time' -> form 'stacked_columns'
+  PASS  C2: comparison 'magnitude_by_geography' -> form 'choropleth_plus_ranked_bars'
+  PASS  C3: comparison 'share_per_category' -> form 'horizontal_bars'
+  PASS  F1: comparison 'predicted_vs_observed_per_item' -> form 'dumbbell_with_interval'
+  PASS  F2: comparison 'method_vs_method' -> form 'stat_tiles'
+  PASS  F3: comparison 'item_by_time' -> form 'heat_table'
+  PASS  F4: comparison 'two_groups_per_item' -> form 'dumbbell_two_groups'
+  PASS  A1: comparison 'entity_vs_reference_per_item' -> form 'dot_plot_with_reference'
+  PASS  A2: comparison 'lookup' -> form 'matrix_table'
+3. The sequence provides context before conclusions
+  PASS  stages are among ['context', 'finding', 'action']
+  PASS  views run context -> finding -> action in display order: C1(c) C2(c) C3(c) F1(f) F2(f) F3(f) F4(f) A1(a) A2(a)
+  PASS  the first view is a context view
+  PASS  every stage has at least one view
+  PASS  display order is 1..N without gaps
+4. Uncertainty and limitations appear beside the findings
+  PASS  C1 limitation ids exist ['L3', 'L6']
+  PASS  C2 limitation ids exist ['L6', 'L7']
+  PASS  C3 limitation ids exist ['L5']
+  PASS  F1 limitation ids exist ['L1', 'L3', 'L4', 'L8']
+  PASS  F1 names the uncertainty element drawn beside it
+  PASS  F1 carries at least one limitation block
+  PASS  F2 limitation ids exist ['L3', 'L9']
+  PASS  F2 names the uncertainty element drawn beside it
+  PASS  F2 carries at least one limitation block
+  PASS  F3 limitation ids exist ['L3']
+  PASS  F3 names the uncertainty element drawn beside it
+  PASS  F3 carries at least one limitation block
+  PASS  F4 limitation ids exist ['L4']
+  PASS  F4 names the uncertainty element drawn beside it
+  PASS  F4 carries at least one limitation block
+  PASS  A1 limitation ids exist ['L1', 'L7']
+  PASS  A1 names the uncertainty element drawn beside it
+  PASS  A1 carries at least one limitation block
+  PASS  A2 limitation ids exist ['L1', 'L2']
+  PASS  A2 names the uncertainty element drawn beside it
+  PASS  A2 carries at least one limitation block
+  PASS  limitation L1 is placed beside ['F1', 'A1', 'A2']
+  PASS  limitation L2 is placed beside ['A2']
+  PASS  limitation L3 is placed beside ['C1', 'F1', 'F2', 'F3']
+  PASS  limitation L4 is placed beside ['F1', 'F4']
+  PASS  limitation L5 is placed beside ['C3']
+  PASS  limitation L6 is placed beside ['C1', 'C2']
+  PASS  limitation L7 is placed beside ['C2', 'A1']
+  PASS  limitation L8 is placed beside ['F1']
+  PASS  limitation L9 is placed beside ['F2']
+  PASS  limitation L1 is 32 words (limit 40)
+  PASS  limitation L2 is 27 words (limit 40)
+  PASS  limitation L3 is 33 words (limit 40)
+  PASS  limitation L4 is 39 words (limit 40)
+  PASS  limitation L5 is 35 words (limit 40)
+  PASS  limitation L6 is 29 words (limit 40)
+  PASS  limitation L7 is 26 words (limit 40)
+  PASS  limitation L8 is 31 words (limit 40)
+  PASS  limitation L9 is 34 words (limit 40)
+5. Alternative text and forbidden claims
+  PASS  C1 has alt text (187 characters, limit 400)
+  PASS  C1 title and alt text avoid ['most dangerous', 'risk', 'prevent', 'cause']
+  PASS  C2 has alt text (276 characters, limit 400)
+  PASS  C2 title and alt text avoid ['most dangerous', 'risk', 'prevent', 'cause']
+  PASS  C3 has alt text (287 characters, limit 400)
+  PASS  C3 title and alt text avoid ['most dangerous', 'risk', 'prevent', 'cause']
+  PASS  F1 has alt text (270 characters, limit 400)
+  PASS  F1 title and alt text avoid ['most dangerous', 'risk', 'prevent', 'cause']
+  PASS  F2 has alt text (205 characters, limit 400)
+  PASS  F2 title and alt text avoid ['most dangerous', 'risk', 'prevent', 'cause']
+  PASS  F3 has alt text (205 characters, limit 400)
+  PASS  F3 title and alt text avoid ['most dangerous', 'risk', 'prevent', 'cause']
+  PASS  F4 has alt text (258 characters, limit 400)
+  PASS  F4 title and alt text avoid ['most dangerous', 'risk', 'prevent', 'cause']
+  PASS  A1 has alt text (232 characters, limit 400)
+  PASS  A1 title and alt text avoid ['most dangerous', 'risk', 'prevent', 'cause']
+  PASS  A2 has alt text (219 characters, limit 400)
+  PASS  A2 title and alt text avoid ['most dangerous', 'risk', 'prevent', 'cause']
+6. Source fields exist in the SQL views, the schema or the evidence files
+  PASS  C1: view v_ped_transactions has column year
+  PASS  C1: table pedestrian has column year
+  PASS  C1: table crash has column rur_urb
+  PASS  C1: table crash has column func_sys
+  PASS  C1: 02_unit_of_observation.csv has column fl_pedestrian_fatalities
+  PASS  C1: 02_unit_of_observation.csv has column ped_fatalities_urban_nonfreeway_subset
+  PASS  C2: view v_county_rate has column county_fips
+  PASS  C2: view v_county_rate has column county_name
+  PASS  C2: view v_county_rate has column deaths_all
+  PASS  C2: view v_county_rate has column deaths_in_scope
+  PASS  C2: view v_county_rate has column person_years
+  PASS  C2: view v_county_rate has column rate_per_100k_per_year
+  PASS  C2: view v_county_rate has column unstable_rate
+  PASS  C3: view v_ped_transactions has column road_class
+  PASS  C3: view v_ped_transactions has column speed_bin
+  PASS  C3: view v_ped_transactions has column light
+  PASS  C3: view v_ped_transactions has column crossing_location
+  PASS  C3: view v_ped_transactions has column time_of_day
+  PASS  C3: view v_ped_transactions has column year
+  PASS  F1: patterns_topk.csv has column rank
+  PASS  F1: patterns_topk.csv has column itemset
+  PASS  F1: patterns_topk.csv has column fit_support
+  PASS  F1: patterns_topk.csv has column fit_lift
+  PASS  F1: patterns_topk.csv has column obs_support
+  PASS  F1: patterns_topk.csv has column obs_wilson_low
+  PASS  F1: patterns_topk.csv has column obs_wilson_high
+  PASS  F1: patterns_topk.csv has column obs_lift
+  PASS  F1: patterns_topk.csv has column obs_count
+  PASS  F1: patterns_topk.csv has column replicated
+  PASS  F1: patterns_topk.csv has column expected_by_construction
+  PASS  F1: patterns_topk_roadway.csv has column itemset
+  PASS  F1: patterns_rules.csv has column antecedent
+  PASS  F1: patterns_rules.csv has column consequent
+  PASS  F1: patterns_rules.csv has column confidence
+  PASS  F2: results_summary.json has key path results.top_20.mae_pp_candidate
+  PASS  F2: results_summary.json has key path results.top_20.mae_pp_baseline
+  PASS  F2: results_summary.json has key path results.top_20.mae_pp_difference
+  PASS  F2: results_summary.json has key path results.top_20.replication_rate
+  PASS  F2: results_summary.json has key path results.top_20.spearman_rank
+  PASS  F2: results_summary.json has key path results.top_20.coverage
+  PASS  F2: results_summary.json has key path results.top_20.ci95.*
+  PASS  F2: results_summary.json has key path roadway_topk.top_20.mae_pp_candidate
+  PASS  F2: results_summary.json has key path roadway_topk.top_20.mae_pp_baseline
+  PASS  F2: permutation_summary.csv has column statistic
+  PASS  F2: permutation_summary.csv has column observed
+  PASS  F2: permutation_summary.csv has column null_mean
+  PASS  F2: permutation_summary.csv has column null_p95
+  PASS  F2: permutation_summary.csv has column p_value_one_sided
+  PASS  F3: stability_by_year.csv has column rank
+  PASS  F3: stability_by_year.csv has column itemset
+  PASS  F3: stability_by_year.csv has column support_2020
+  PASS  F3: stability_by_year.csv has column support_2021
+  PASS  F3: stability_by_year.csv has column support_2022
+  PASS  F3: stability_by_year.csv has column support_2023
+  PASS  F3: stability_by_year.csv has column support_2024
+  PASS  F3: stability_by_year.csv has column lift_2020
+  PASS  F3: stability_by_year.csv has column lift_2021
+  PASS  F3: stability_by_year.csv has column lift_2022
+  PASS  F3: stability_by_year.csv has column lift_2023
+  PASS  F3: stability_by_year.csv has column lift_2024
+  PASS  F3: stability_by_year.csv has column present_in_all_fit_years
+  PASS  F4: subgroup_county.csv has column group
+  PASS  F4: subgroup_county.csv has column n_rows
+  PASS  F4: subgroup_county.csv has column pattern_rank
+  PASS  F4: subgroup_county.csv has column itemset
+  PASS  F4: subgroup_county.csv has column predicted_candidate
+  PASS  F4: subgroup_county.csv has column observed_support
+  PASS  F4: subgroup_county.csv has column observed_lift
+  PASS  A1: view v_dash_pattern_county has column county_fips
+  PASS  A1: view v_dash_pattern_county has column county_name
+  PASS  A1: view v_dash_pattern_county has column road_class
+  PASS  A1: view v_dash_pattern_county has column speed_bin
+  PASS  A1: view v_dash_pattern_county has column light
+  PASS  A1: view v_dash_pattern_county has column crossing_location
+  PASS  A1: view v_dash_pattern_county has column time_of_day
+  PASS  A1: view v_dash_pattern_county has column deaths
+  PASS  A1: view v_county_rate has column rate_per_100k_per_year
+  PASS  A1: view v_county_rate has column unstable_rate
+  PASS  A1: patterns_topk.csv has column fit_support
+  PASS  A2: countermeasures.csv has column primary_rank
+  PASS  A2: countermeasures.csv has column roadway_rank
+  PASS  A2: countermeasures.csv has column itemset
+  PASS  A2: countermeasures.csv has column lighting
+  PASS  A2: countermeasures.csv has column crosswalk_visibility
+  PASS  A2: countermeasures.csv has column phb_rrfb
+  PASS  A2: countermeasures.csv has column medians_refuge
+  PASS  A2: countermeasures.csv has column road_diet
+  PASS  A2: countermeasures.csv has column speed_management
+  PASS  A2: countermeasures.csv has column lpi
+  PASS  A2: countermeasures.csv has column walkways
+  PASS  A2: patterns_topk_roadway.csv has column itemset
+  PASS  A2: view v_dash_pattern_county has column deaths
+7. Palette contrast (WCAG 2 luminance ratio)
+  PASS  primary ink on surface (text): 19.17:1 >= 4.5:1
+  PASS  secondary ink on surface (axis labels, annotations): 7.73:1 >= 4.5:1
+  PASS  link color on surface (text): 5.06:1 >= 4.5:1
+  PASS  blue series on surface (mark): 4.30:1 >= 3.0:1
+  PASS  orange series on surface (mark): 3.12:1 >= 3.0:1
+  PASS  context gray on surface (mark): 3.50:1 >= 3.0:1
+  PASS  focus ring on surface (2 px offset): 19.17:1 >= 3.0:1
+  PASS  heat-table text on class 1: 9.33:1 >= 4.5:1
+  PASS  heat-table text on class 2: 6.59:1 >= 4.5:1
+  PASS  heat-table text on class 3: 6.63:1 >= 4.5:1
+  PASS  heat-table text on class 4: 11.95:1 >= 4.5:1
+  PASS  map lightest class on surface (ordinal light end): 2.06:1 >= 2.0:1
+  PASS  surface-colored county border on darkest map class: 11.64:1 >= 3.0:1
+  PASS  map class 1 against class 2: 1.42:1 < 3.0:1, mitigated: county borders in the surface color; class value in tooltip and table; the map locates, the ranked bars compare
+  PASS  map class 2 against class 3: 1.48:1 < 3.0:1, mitigated: county borders in the surface color; class value in tooltip and table; the map locates, the ranked bars compare
+  PASS  map class 3 against class 4: 1.50:1 < 3.0:1, mitigated: county borders in the surface color; class value in tooltip and table; the map locates, the ranked bars compare
+  PASS  map class 4 against class 5: 1.80:1 < 3.0:1, mitigated: county borders in the surface color; class value in tooltip and table; the map locates, the ranked bars compare
+  PASS  blue series against orange series (touching marks): 1.38:1 < 3.0:1, mitigated: different shapes (circle, diamond); 2 px surface ring on overlapping marks; legend and table
+  PASS  primary ink on surface (text): the design quotes 19.17:1, computed 19.17:1
+  PASS  secondary ink on surface (axis labels, annotations): the design quotes 7.73:1, computed 7.73:1
+  PASS  link color on surface (text): the design quotes 5.06:1, computed 5.06:1
+  PASS  blue series on surface (mark): the design quotes 4.30:1, computed 4.30:1
+  PASS  orange series on surface (mark): the design quotes 3.12:1, computed 3.12:1
+  PASS  context gray on surface (mark): the design quotes 3.50:1, computed 3.50:1
+  PASS  focus ring on surface (2 px offset): the design quotes 19.17:1, computed 19.17:1
+  PASS  heat-table text on class 1: the design quotes 9.33:1, computed 9.33:1
+  PASS  heat-table text on class 2: the design quotes 6.59:1, computed 6.59:1
+  PASS  heat-table text on class 3: the design quotes 6.63:1, computed 6.63:1
+  PASS  heat-table text on class 4: the design quotes 11.95:1, computed 11.95:1
+  PASS  map lightest class on surface (ordinal light end): the design quotes 2.06:1, computed 2.06:1
+  PASS  surface-colored county border on darkest map class: the design quotes 11.64:1, computed 11.64:1
+  PASS  map class 1 against class 2: the design quotes 1.42:1, computed 1.42:1
+  PASS  map class 2 against class 3: the design quotes 1.48:1, computed 1.48:1
+  PASS  map class 3 against class 4: the design quotes 1.50:1, computed 1.50:1
+  PASS  map class 4 against class 5: the design quotes 1.80:1, computed 1.80:1
+  PASS  blue series against orange series (touching marks): the design quotes 1.38:1, computed 1.38:1
+7b. Palette structure: series colors under colour-vision deficiency, and the ramps
+  PASS  #2a78d6 lightness L = 0.58 within (0.43, 0.77)
+  PASS  #2a78d6 chroma C = 0.163 >= 0.1
+  PASS  #eb6834 lightness L = 0.67 within (0.43, 0.77)
+  PASS  #eb6834 chroma C = 0.175 >= 0.1
+  PASS  #2a78d6 vs #eb6834: CVD separation dE = 24.7 (protan/deutan, OKLab x100) >= 8.0
+  PASS  #2a78d6 vs #eb6834: normal-vision separation dE = 33.6 >= 15.0
+  PASS  context gray #898781 is below the chroma floor (reads as gray, not as a third series)
+  PASS  ramp_map: lightness falls monotonically [0.76, 0.67, 0.58, 0.48, 0.34]
+  PASS  ramp_map: every adjacent step differs by >= 0.06 in lightness
+  PASS  ramp_map: lightest step #86b6ef is 2.06:1 against the surface (>= 2.0:1)
+  PASS  ramp_map: one hue (spread 3.6 degrees)
+  PASS  ramp_heat: lightness falls monotonically [0.76, 0.67, 0.48, 0.34]
+  PASS  ramp_heat: every adjacent step differs by >= 0.06 in lightness
+  PASS  ramp_heat: lightest step #86b6ef is 2.06:1 against the surface (>= 2.0:1)
+  PASS  ramp_heat: one hue (spread 3.6 degrees)
+8. Countermeasure matrix covers the roadway patterns and follows the rules
+  PASS  one row per roadway pattern of either pre-registered list, in order (20 rows)
+  PASS  columns are primary_rank, roadway_rank, itemset and the eight families
+  PASS  primary #2 matches the mapping rules and both ranks
+  PASS  primary #2 has at least one family
+  PASS  primary #3 matches the mapping rules and both ranks
+  PASS  primary #3 has at least one family
+  PASS  primary #4 matches the mapping rules and both ranks
+  PASS  primary #4 has at least one family
+  PASS  primary #5 matches the mapping rules and both ranks
+  PASS  primary #5 has at least one family
+  PASS  primary #6 matches the mapping rules and both ranks
+  PASS  primary #6 has at least one family
+  PASS  primary #7 matches the mapping rules and both ranks
+  PASS  primary #7 has at least one family
+  PASS  primary #8 matches the mapping rules and both ranks
+  PASS  primary #8 has at least one family
+  PASS  primary #9 matches the mapping rules and both ranks
+  PASS  primary #9 has at least one family
+  PASS  primary #10 matches the mapping rules and both ranks
+  PASS  primary #10 has at least one family
+  PASS  primary #12 matches the mapping rules and both ranks
+  PASS  primary #12 has at least one family
+  PASS  primary #13 matches the mapping rules and both ranks
+  PASS  primary #13 has at least one family
+  PASS  primary #14 matches the mapping rules and both ranks
+  PASS  primary #14 has at least one family
+  PASS  primary #15 matches the mapping rules and both ranks
+  PASS  primary #15 has at least one family
+  PASS  primary #16 matches the mapping rules and both ranks
+  PASS  primary #16 has at least one family
+  PASS  primary #17 matches the mapping rules and both ranks
+  PASS  primary #17 has at least one family
+  PASS  primary #18 matches the mapping rules and both ranks
+  PASS  primary #18 has at least one family
+  PASS  primary #19 matches the mapping rules and both ranks
+  PASS  primary #19 has at least one family
+  PASS  primary #20 matches the mapping rules and both ranks
+  PASS  primary #20 has at least one family
+  PASS  roadway #19 matches the mapping rules and both ranks
+  PASS  roadway #19 has at least one family
+  PASS  roadway #20 matches the mapping rules and both ranks
+  PASS  roadway #20 has at least one family
+
+All checks passed: the dashboard specification is consistent with the repository.
+[exit code 0]
+
+$ <python>\python.exe -c import csv,sys
+k=lambda p:{r['file_name']:(r['sha256'],r['bytes']) for r in csv.DictReader(open(p))}
+same=k('pipeline/sources.csv')==k('docs/profile/00_manifest_sha256.csv')
+print('pipeline/sources.csv matches docs/profile/00_manifest_sha256.csv:',same)
+sys.exit(0 if same else 1)
+pipeline/sources.csv matches docs/profile/00_manifest_sha256.csv: True
+[exit code 0]
+

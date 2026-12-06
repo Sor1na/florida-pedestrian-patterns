@@ -1,0 +1,6 @@
+$ dropdb --if-exists ped_cold_fixture
+[exit code 0]
+
+$ createdb ped_cold_fixture
+[exit code 0]
+

@@ -1,0 +1,11 @@
+$ dropdb --if-exists ped_cold_real
+[exit code 0]
+
+$ createdb ped_cold_real
+[exit code 0]
+
+$ psql -X -q -v ON_ERROR_STOP=1 -d ped_cold_real -o nul -f sql/00_build_all.sql
+
+Build finished. Objects created:
+[exit code 0]
+

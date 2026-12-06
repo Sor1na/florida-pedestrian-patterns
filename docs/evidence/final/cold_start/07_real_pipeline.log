@@ -1,0 +1,416 @@
+$ <python>\python.exe pipeline/etl.py run --raw-dir data/raw --log-dir data/interim/cold_start/logs --redact-keys
+2026-12-06T18:08:06.560-05:00 run=- stage=preflight INFO | start (connect, take the run lock, close abandoned runs, open the etl_run row)
+2026-12-06T18:08:06.709-05:00 run=1 stage=preflight INFO | run 1 started 2026-12-06T18:08:06-05:00; git commit ae14a50913898251d4c2ec2e181ab6a0b295b325 (working tree has uncommitted changes)
+2026-12-06T18:08:06.712-05:00 run=1 stage=preflight INFO | inputs: raw dir data/raw; sources <repo>\pipeline\sources.csv; expected counts <repo>\pipeline\expected_counts.csv
+2026-12-06T18:08:06.725-05:00 run=1 stage=preflight INFO | data tables before the run: crash=0, vehicle=0, pedestrian=0, ped_crash_type=0, county_population=0; fingerprint 6891cd577154
+2026-12-06T18:08:06.726-05:00 run=1 stage=preflight INFO | stage preflight finished in 0.17s
+2026-12-06T18:08:06.726-05:00 run=1 stage=verify_sources INFO | start (every input file present; size and SHA-256 equal to sources.csv)
+2026-12-06T18:08:06.730-05:00 run=1 stage=verify_sources INFO | PASS  G1 sources.csv lists FARS 2020-2024 and the Census file: FARS years [2020, 2021, 2022, 2023, 2024]; census yes
+2026-12-06T18:08:06.818-05:00 run=1 stage=verify_sources INFO | PASS  G1 sha256 FARS2020NationalCSV.zip: expected b2806902b3da9b45... (31,016,385 bytes), found b2806902b3da9b45... (31,016,385 bytes)
+2026-12-06T18:08:06.920-05:00 run=1 stage=verify_sources INFO | PASS  G1 sha256 FARS2021NationalCSV.zip: expected 743c19a138846144... (35,190,858 bytes), found 743c19a138846144... (35,190,858 bytes)
+2026-12-06T18:08:07.021-05:00 run=1 stage=verify_sources INFO | PASS  G1 sha256 FARS2022NationalCSV.zip: expected 989448d7a2f39642... (34,689,724 bytes), found 989448d7a2f39642... (34,689,724 bytes)
+2026-12-06T18:08:07.122-05:00 run=1 stage=verify_sources INFO | PASS  G1 sha256 FARS2023NationalCSV.zip: expected edde841eb493e557... (34,174,899 bytes), found edde841eb493e557... (34,174,899 bytes)
+2026-12-06T18:08:07.212-05:00 run=1 stage=verify_sources INFO | PASS  G1 sha256 FARS2024NationalCSV.zip: expected 5112727a8c0dc91f... (32,672,161 bytes), found 5112727a8c0dc91f... (32,672,161 bytes)
+2026-12-06T18:08:07.220-05:00 run=1 stage=verify_sources INFO | PASS  G1 sha256 co-est2025-alldata.csv: expected 4f5a499d851e2cb4... (2,071,735 bytes), found 4f5a499d851e2cb4... (2,071,735 bytes)
+2026-12-06T18:08:07.228-05:00 run=1 stage=verify_sources INFO rows_in=6 rows_out=6 | 6 input files verified against sources.csv and recorded in source_file
+2026-12-06T18:08:07.229-05:00 run=1 stage=verify_sources INFO | stage verify_sources finished in 0.50s; gate G1 passed
+2026-12-06T18:08:07.229-05:00 run=1 stage=extract INFO | start (read the CSV members from the zips (UTF-8, cp1252 fallback); required columns present; keep STATE = 12)
+2026-12-06T18:08:07.821-05:00 run=1 stage=extract INFO | PASS  G2 2020 accident.csv required columns: 16 columns present (cp1252)
+2026-12-06T18:08:07.848-05:00 run=1 stage=extract INFO rows_in=35935 rows_out=3097 | 2020 accident.csv: kept STATE = 12 (encoding cp1252)
+2026-12-06T18:08:09.166-05:00 run=1 stage=extract INFO | PASS  G2 2020 vehicle.csv required columns: 6 columns present (utf-8)
+2026-12-06T18:08:09.196-05:00 run=1 stage=extract INFO rows_in=54552 rows_out=4845 | 2020 vehicle.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:10.584-05:00 run=1 stage=extract INFO | PASS  G2 2020 person.csv required columns: 10 columns present (utf-8)
+2026-12-06T18:08:10.632-05:00 run=1 stage=extract INFO rows_in=86396 rows_out=7785 | 2020 person.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:10.718-05:00 run=1 stage=extract INFO | PASS  G2 2020 pbtype.csv required columns: 9 columns present (cp1252)
+2026-12-06T18:08:10.724-05:00 run=1 stage=extract INFO rows_in=8166 rows_out=936 | 2020 pbtype.csv: kept STATE = 12 (encoding cp1252)
+2026-12-06T18:08:11.207-05:00 run=1 stage=extract INFO | PASS  G2 2021 accident.csv required columns: 16 columns present (utf-8)
+2026-12-06T18:08:11.229-05:00 run=1 stage=extract INFO rows_in=39785 rows_out=3453 | 2021 accident.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:12.706-05:00 run=1 stage=extract INFO | PASS  G2 2021 vehicle.csv required columns: 6 columns present (utf-8)
+2026-12-06T18:08:12.740-05:00 run=1 stage=extract INFO rows_in=61802 rows_out=5485 | 2021 vehicle.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:14.192-05:00 run=1 stage=extract INFO | PASS  G2 2021 person.csv required columns: 10 columns present (utf-8)
+2026-12-06T18:08:14.249-05:00 run=1 stage=extract INFO rows_in=97511 rows_out=8889 | 2021 person.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:14.317-05:00 run=1 stage=extract INFO | PASS  G2 2021 pbtype.csv required columns: 9 columns present (utf-8)
+2026-12-06T18:08:14.323-05:00 run=1 stage=extract INFO rows_in=9140 rows_out=1102 | 2021 pbtype.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:14.787-05:00 run=1 stage=extract INFO | PASS  G2 2022 accident.csv required columns: 16 columns present (utf-8)
+2026-12-06T18:08:14.812-05:00 run=1 stage=extract INFO rows_in=39422 rows_out=3315 | 2022 accident.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:16.513-05:00 run=1 stage=extract INFO | PASS  G2 2022 vehicle.csv required columns: 6 columns present (utf-8)
+2026-12-06T18:08:16.545-05:00 run=1 stage=extract INFO rows_in=60765 rows_out=5234 | 2022 vehicle.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:18.053-05:00 run=1 stage=extract INFO | PASS  G2 2022 person.csv required columns: 10 columns present (utf-8)
+2026-12-06T18:08:18.112-05:00 run=1 stage=extract INFO rows_in=96186 rows_out=8592 | 2022 person.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:18.193-05:00 run=1 stage=extract INFO | PASS  G2 2022 pbtype.csv required columns: 9 columns present (utf-8)
+2026-12-06T18:08:18.200-05:00 run=1 stage=extract INFO rows_in=9495 rows_out=1100 | 2022 pbtype.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:18.652-05:00 run=1 stage=extract INFO | PASS  G2 2023 accident.csv required columns: 16 columns present (utf-8)
+2026-12-06T18:08:18.674-05:00 run=1 stage=extract INFO rows_in=37769 rows_out=3163 | 2023 accident.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:20.264-05:00 run=1 stage=extract INFO | PASS  G2 2023 vehicle.csv required columns: 6 columns present (utf-8)
+2026-12-06T18:08:20.303-05:00 run=1 stage=extract INFO rows_in=58508 rows_out=5019 | 2023 vehicle.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:22.006-05:00 run=1 stage=extract INFO | PASS  G2 2023 person.csv required columns: 10 columns present (utf-8)
+2026-12-06T18:08:22.060-05:00 run=1 stage=extract INFO rows_in=92768 rows_out=8222 | 2023 person.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:22.147-05:00 run=1 stage=extract INFO | PASS  G2 2023 pbtype.csv required columns: 9 columns present (utf-8)
+2026-12-06T18:08:22.155-05:00 run=1 stage=extract INFO rows_in=9239 rows_out=1085 | 2023 pbtype.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:22.645-05:00 run=1 stage=extract INFO | PASS  G2 2024 accident.csv required columns: 16 columns present (utf-8)
+2026-12-06T18:08:22.667-05:00 run=1 stage=extract INFO rows_in=36297 rows_out=2931 | 2024 accident.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:23.921-05:00 run=1 stage=extract INFO | PASS  G2 2024 vehicle.csv required columns: 6 columns present (utf-8)
+2026-12-06T18:08:23.950-05:00 run=1 stage=extract INFO rows_in=56011 rows_out=4620 | 2024 vehicle.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:25.294-05:00 run=1 stage=extract INFO | PASS  G2 2024 person.csv required columns: 10 columns present (utf-8)
+2026-12-06T18:08:25.348-05:00 run=1 stage=extract INFO rows_in=88326 rows_out=7645 | 2024 person.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:25.427-05:00 run=1 stage=extract INFO | PASS  G2 2024 pbtype.csv required columns: 9 columns present (utf-8)
+2026-12-06T18:08:25.436-05:00 run=1 stage=extract INFO rows_in=8940 rows_out=970 | 2024 pbtype.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:25.493-05:00 run=1 stage=extract INFO | PASS  G2 census required columns: 9 columns present (latin-1)
+2026-12-06T18:08:25.499-05:00 run=1 stage=extract INFO rows_in=3195 rows_out=67 | census: kept SUMLEV 050 and STATE 12 (encoding latin-1; the state summary row is dropped)
+2026-12-06T18:08:25.500-05:00 run=1 stage=extract INFO | stage extract finished in 18.27s; gate G2 passed
+2026-12-06T18:08:25.501-05:00 run=1 stage=reconcile_inventory INFO | start (Florida rows per member equal expected_counts.csv)
+2026-12-06T18:08:25.510-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 expected_counts.csv present and complete: 31 totals read from <repo>\pipeline\expected_counts.csv
+2026-12-06T18:08:25.511-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2020 accident Florida rows: expected 3,097, read 3,097
+2026-12-06T18:08:25.511-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2020 vehicle Florida rows: expected 4,845, read 4,845
+2026-12-06T18:08:25.512-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2020 person Florida rows: expected 7,785, read 7,785
+2026-12-06T18:08:25.513-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2020 pbtype Florida rows: expected 936, read 936
+2026-12-06T18:08:25.514-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2021 accident Florida rows: expected 3,453, read 3,453
+2026-12-06T18:08:25.514-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2021 vehicle Florida rows: expected 5,485, read 5,485
+2026-12-06T18:08:25.515-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2021 person Florida rows: expected 8,889, read 8,889
+2026-12-06T18:08:25.515-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2021 pbtype Florida rows: expected 1,102, read 1,102
+2026-12-06T18:08:25.516-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2022 accident Florida rows: expected 3,315, read 3,315
+2026-12-06T18:08:25.516-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2022 vehicle Florida rows: expected 5,234, read 5,234
+2026-12-06T18:08:25.517-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2022 person Florida rows: expected 8,592, read 8,592
+2026-12-06T18:08:25.517-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2022 pbtype Florida rows: expected 1,100, read 1,100
+2026-12-06T18:08:25.518-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2023 accident Florida rows: expected 3,163, read 3,163
+2026-12-06T18:08:25.518-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2023 vehicle Florida rows: expected 5,019, read 5,019
+2026-12-06T18:08:25.518-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2023 person Florida rows: expected 8,222, read 8,222
+2026-12-06T18:08:25.519-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2023 pbtype Florida rows: expected 1,085, read 1,085
+2026-12-06T18:08:25.519-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2024 accident Florida rows: expected 2,931, read 2,931
+2026-12-06T18:08:25.520-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2024 vehicle Florida rows: expected 4,620, read 4,620
+2026-12-06T18:08:25.521-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2024 person Florida rows: expected 7,645, read 7,645
+2026-12-06T18:08:25.521-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 2024 pbtype Florida rows: expected 970, read 970
+2026-12-06T18:08:25.522-05:00 run=1 stage=reconcile_inventory INFO | PASS  G3 census Florida county rows: expected 67, read 67
+2026-12-06T18:08:25.522-05:00 run=1 stage=reconcile_inventory INFO | stage reconcile_inventory finished in 0.02s; gate G3 passed
+2026-12-06T18:08:25.522-05:00 run=1 stage=transform INFO | start (unit of observation; filler coordinates and STR_VEH 0 -> NULL; census to long format)
+2026-12-06T18:08:25.574-05:00 run=1 stage=transform INFO rows_in=7785 rows_out=695 | 2020 person -> pedestrian: PER_TYP = 5 and INJ_SEV = 4
+2026-12-06T18:08:25.597-05:00 run=1 stage=transform INFO rows_in=3097 rows_out=689 | 2020 accident -> crash: crashes with at least one pedestrian fatality; 0 filler coordinate pair(s) (77.7777 / 88.8888 / 99.9999) set to NULL
+2026-12-06T18:08:25.609-05:00 run=1 stage=transform INFO rows_in=4845 rows_out=796 | 2020 vehicle -> vehicle: in-transport vehicles of those crashes
+2026-12-06T18:08:25.627-05:00 run=1 stage=transform INFO rows_in=936 rows_out=695 | 2020 pbtype -> ped_crash_type: typing records of the pedestrian fatalities
+2026-12-06T18:08:25.686-05:00 run=1 stage=transform INFO rows_in=8889 rows_out=819 | 2021 person -> pedestrian: PER_TYP = 5 and INJ_SEV = 4
+2026-12-06T18:08:25.707-05:00 run=1 stage=transform INFO rows_in=3453 rows_out=809 | 2021 accident -> crash: crashes with at least one pedestrian fatality; 2 filler coordinate pair(s) (77.7777 / 88.8888 / 99.9999) set to NULL
+2026-12-06T18:08:25.720-05:00 run=1 stage=transform INFO rows_in=5485 rows_out=919 | 2021 vehicle -> vehicle: in-transport vehicles of those crashes
+2026-12-06T18:08:25.737-05:00 run=1 stage=transform INFO rows_in=1102 rows_out=819 | 2021 pbtype -> ped_crash_type: typing records of the pedestrian fatalities
+2026-12-06T18:08:25.795-05:00 run=1 stage=transform INFO rows_in=8592 rows_out=780 | 2022 person -> pedestrian: PER_TYP = 5 and INJ_SEV = 4
+2026-12-06T18:08:25.816-05:00 run=1 stage=transform INFO rows_in=3315 rows_out=768 | 2022 accident -> crash: crashes with at least one pedestrian fatality; 1 filler coordinate pair(s) (77.7777 / 88.8888 / 99.9999) set to NULL
+2026-12-06T18:08:25.828-05:00 run=1 stage=transform INFO rows_in=5234 rows_out=881 | 2022 vehicle -> vehicle: in-transport vehicles of those crashes
+2026-12-06T18:08:25.845-05:00 run=1 stage=transform INFO rows_in=1100 rows_out=780 | 2022 pbtype -> ped_crash_type: typing records of the pedestrian fatalities
+2026-12-06T18:08:25.901-05:00 run=1 stage=transform INFO rows_in=8222 rows_out=774 | 2023 person -> pedestrian: PER_TYP = 5 and INJ_SEV = 4
+2026-12-06T18:08:25.922-05:00 run=1 stage=transform INFO rows_in=3163 rows_out=768 | 2023 accident -> crash: crashes with at least one pedestrian fatality; 0 filler coordinate pair(s) (77.7777 / 88.8888 / 99.9999) set to NULL
+2026-12-06T18:08:25.935-05:00 run=1 stage=transform INFO rows_in=5019 rows_out=876 | 2023 vehicle -> vehicle: in-transport vehicles of those crashes
+2026-12-06T18:08:25.954-05:00 run=1 stage=transform INFO rows_in=1085 rows_out=774 | 2023 pbtype -> ped_crash_type: typing records of the pedestrian fatalities
+2026-12-06T18:08:26.009-05:00 run=1 stage=transform INFO rows_in=7645 rows_out=668 | 2024 person -> pedestrian: PER_TYP = 5 and INJ_SEV = 4
+2026-12-06T18:08:26.029-05:00 run=1 stage=transform INFO rows_in=2931 rows_out=656 | 2024 accident -> crash: crashes with at least one pedestrian fatality; 0 filler coordinate pair(s) (77.7777 / 88.8888 / 99.9999) set to NULL
+2026-12-06T18:08:26.041-05:00 run=1 stage=transform INFO rows_in=4620 rows_out=728 | 2024 vehicle -> vehicle: in-transport vehicles of those crashes
+2026-12-06T18:08:26.059-05:00 run=1 stage=transform INFO rows_in=970 rows_out=668 | 2024 pbtype -> ped_crash_type: typing records of the pedestrian fatalities
+2026-12-06T18:08:26.074-05:00 run=1 stage=transform INFO rows_in=67 rows_out=335 | census -> county_population: one row per county and year (vintage 2025)
+2026-12-06T18:08:26.075-05:00 run=1 stage=transform INFO | unit totals: crash=3,690, vehicle=4,200, pedestrian=3,736, ped_crash_type=3,736, county_population=335
+2026-12-06T18:08:26.076-05:00 run=1 stage=transform INFO | stage transform finished in 0.55s
+2026-12-06T18:08:26.077-05:00 run=1 stage=join_block_groups INFO | start (EPA spatial join for crash.geoid10 (not implemented yet: always skipped with a warning))
+2026-12-06T18:08:26.077-05:00 run=1 stage=join_block_groups WARN rows_in=3690 rows_out=0 | skipped: the EPA block-group join is not implemented yet, so crash.geoid10 stays NULL for all 3,690 crashes and the walkability item reads 'unknown' (cleaning plan, issue 5)
+2026-12-06T18:08:26.078-05:00 run=1 stage=join_block_groups WARN | stage join_block_groups skipped in 0.00s
+2026-12-06T18:08:26.078-05:00 run=1 stage=validate_records INFO | start (pandera: unique keys, no orphans, types, code lists valid for the year, reference tables; failures -> rejected_record)
+2026-12-06T18:08:28.022-05:00 run=1 stage=validate_records INFO | PASS  G4 raw file accident: 0 failures
+2026-12-06T18:08:28.022-05:00 run=1 stage=validate_records INFO | PASS  G4 raw file vehicle: 0 failures
+2026-12-06T18:08:28.023-05:00 run=1 stage=validate_records INFO | PASS  G4 raw file person: 0 failures
+2026-12-06T18:08:28.023-05:00 run=1 stage=validate_records INFO | PASS  G4 raw file pbtype: 0 failures
+2026-12-06T18:08:28.024-05:00 run=1 stage=validate_records INFO | PASS  G4 record rules crash: 0 failures
+2026-12-06T18:08:28.025-05:00 run=1 stage=validate_records INFO | PASS  G4 record rules vehicle: 0 failures
+2026-12-06T18:08:28.025-05:00 run=1 stage=validate_records INFO | PASS  G4 record rules pedestrian: 0 failures
+2026-12-06T18:08:28.026-05:00 run=1 stage=validate_records INFO | PASS  G4 record rules ped_crash_type: 0 failures
+2026-12-06T18:08:28.026-05:00 run=1 stage=validate_records INFO | PASS  G4 record rules county_population: 0 failures
+2026-12-06T18:08:28.026-05:00 run=1 stage=validate_records INFO rows_in=103185 rows_out=103185 | record-level rules applied to 103,185 rows; 0 record(s) rejected (0 rule failure(s)) into rejected_record
+2026-12-06T18:08:28.027-05:00 run=1 stage=validate_records INFO | stage validate_records finished in 1.95s; gate G4 passed
+2026-12-06T18:08:28.027-05:00 run=1 stage=reconcile_unit INFO | start (pedestrian fatalities and crashes per year equal the published totals)
+2026-12-06T18:08:28.028-05:00 run=1 stage=reconcile_unit INFO | PASS  G5 2020 ped_fatalities: expected (Week 6 profile / published) 695, derived 695
+2026-12-06T18:08:28.029-05:00 run=1 stage=reconcile_unit INFO | PASS  G5 2020 crashes_with_ped_fatality: expected (Week 6 profile / published) 689, derived 689
+2026-12-06T18:08:28.030-05:00 run=1 stage=reconcile_unit INFO | PASS  G5 2021 ped_fatalities: expected (Week 6 profile / published) 819, derived 819
+2026-12-06T18:08:28.031-05:00 run=1 stage=reconcile_unit INFO | PASS  G5 2021 crashes_with_ped_fatality: expected (Week 6 profile / published) 809, derived 809
+2026-12-06T18:08:28.032-05:00 run=1 stage=reconcile_unit INFO | PASS  G5 2022 ped_fatalities: expected (Week 6 profile / published) 780, derived 780
+2026-12-06T18:08:28.033-05:00 run=1 stage=reconcile_unit INFO | PASS  G5 2022 crashes_with_ped_fatality: expected (Week 6 profile / published) 768, derived 768
+2026-12-06T18:08:28.034-05:00 run=1 stage=reconcile_unit INFO | PASS  G5 2023 ped_fatalities: expected (Week 6 profile / published) 774, derived 774
+2026-12-06T18:08:28.035-05:00 run=1 stage=reconcile_unit INFO | PASS  G5 2023 crashes_with_ped_fatality: expected (Week 6 profile / published) 768, derived 768
+2026-12-06T18:08:28.035-05:00 run=1 stage=reconcile_unit INFO | PASS  G5 2024 ped_fatalities: expected (Week 6 profile / published) 668, derived 668
+2026-12-06T18:08:28.036-05:00 run=1 stage=reconcile_unit INFO | PASS  G5 2024 crashes_with_ped_fatality: expected (Week 6 profile / published) 656, derived 656
+2026-12-06T18:08:28.036-05:00 run=1 stage=reconcile_unit INFO | stage reconcile_unit finished in 0.01s; gate G5 passed
+2026-12-06T18:08:28.037-05:00 run=1 stage=load INFO | start (ONE transaction: delete 2020-2024, insert, run the deferred triggers)
+2026-12-06T18:08:28.203-05:00 run=1 stage=load INFO rows_in=0 rows_out=689 | 2020 crash: deleted 0 row(s) of the previous load, inserted 689
+2026-12-06T18:08:28.210-05:00 run=1 stage=load INFO rows_in=0 rows_out=809 | 2021 crash: deleted 0 row(s) of the previous load, inserted 809
+2026-12-06T18:08:28.211-05:00 run=1 stage=load INFO rows_in=0 rows_out=768 | 2022 crash: deleted 0 row(s) of the previous load, inserted 768
+2026-12-06T18:08:28.212-05:00 run=1 stage=load INFO rows_in=0 rows_out=768 | 2023 crash: deleted 0 row(s) of the previous load, inserted 768
+2026-12-06T18:08:28.213-05:00 run=1 stage=load INFO rows_in=0 rows_out=656 | 2024 crash: deleted 0 row(s) of the previous load, inserted 656
+2026-12-06T18:08:28.277-05:00 run=1 stage=load INFO rows_in=0 rows_out=796 | 2020 vehicle: deleted 0 row(s) of the previous load, inserted 796
+2026-12-06T18:08:28.281-05:00 run=1 stage=load INFO rows_in=0 rows_out=919 | 2021 vehicle: deleted 0 row(s) of the previous load, inserted 919
+2026-12-06T18:08:28.282-05:00 run=1 stage=load INFO rows_in=0 rows_out=881 | 2022 vehicle: deleted 0 row(s) of the previous load, inserted 881
+2026-12-06T18:08:28.283-05:00 run=1 stage=load INFO rows_in=0 rows_out=876 | 2023 vehicle: deleted 0 row(s) of the previous load, inserted 876
+2026-12-06T18:08:28.284-05:00 run=1 stage=load INFO rows_in=0 rows_out=728 | 2024 vehicle: deleted 0 row(s) of the previous load, inserted 728
+2026-12-06T18:08:28.386-05:00 run=1 stage=load INFO rows_in=0 rows_out=695 | 2020 pedestrian: deleted 0 row(s) of the previous load, inserted 695
+2026-12-06T18:08:28.390-05:00 run=1 stage=load INFO rows_in=0 rows_out=819 | 2021 pedestrian: deleted 0 row(s) of the previous load, inserted 819
+2026-12-06T18:08:28.391-05:00 run=1 stage=load INFO rows_in=0 rows_out=780 | 2022 pedestrian: deleted 0 row(s) of the previous load, inserted 780
+2026-12-06T18:08:28.398-05:00 run=1 stage=load INFO rows_in=0 rows_out=774 | 2023 pedestrian: deleted 0 row(s) of the previous load, inserted 774
+2026-12-06T18:08:28.399-05:00 run=1 stage=load INFO rows_in=0 rows_out=668 | 2024 pedestrian: deleted 0 row(s) of the previous load, inserted 668
+2026-12-06T18:08:28.513-05:00 run=1 stage=load INFO rows_in=0 rows_out=695 | 2020 ped_crash_type: deleted 0 row(s) of the previous load, inserted 695
+2026-12-06T18:08:28.608-05:00 run=1 stage=load INFO rows_in=0 rows_out=819 | 2021 ped_crash_type: deleted 0 row(s) of the previous load, inserted 819
+2026-12-06T18:08:28.609-05:00 run=1 stage=load INFO rows_in=0 rows_out=780 | 2022 ped_crash_type: deleted 0 row(s) of the previous load, inserted 780
+2026-12-06T18:08:28.610-05:00 run=1 stage=load INFO rows_in=0 rows_out=774 | 2023 ped_crash_type: deleted 0 row(s) of the previous load, inserted 774
+2026-12-06T18:08:28.611-05:00 run=1 stage=load INFO rows_in=0 rows_out=668 | 2024 ped_crash_type: deleted 0 row(s) of the previous load, inserted 668
+2026-12-06T18:08:28.623-05:00 run=1 stage=load INFO rows_in=0 rows_out=67 | 2020 county_population: deleted 0 row(s) of the previous load, inserted 67
+2026-12-06T18:08:28.624-05:00 run=1 stage=load INFO rows_in=0 rows_out=67 | 2021 county_population: deleted 0 row(s) of the previous load, inserted 67
+2026-12-06T18:08:28.625-05:00 run=1 stage=load INFO rows_in=0 rows_out=67 | 2022 county_population: deleted 0 row(s) of the previous load, inserted 67
+2026-12-06T18:08:28.626-05:00 run=1 stage=load INFO rows_in=0 rows_out=67 | 2023 county_population: deleted 0 row(s) of the previous load, inserted 67
+2026-12-06T18:08:28.627-05:00 run=1 stage=load INFO rows_in=0 rows_out=67 | 2024 county_population: deleted 0 row(s) of the previous load, inserted 67
+2026-12-06T18:08:28.709-05:00 run=1 stage=load INFO | deferred cardinality triggers passed (every crash has a pedestrian and a vehicle); transaction still open
+2026-12-06T18:08:28.710-05:00 run=1 stage=load INFO | stage load finished in 0.67s
+2026-12-06T18:08:28.711-05:00 run=1 stage=verify_load INFO | start (post-load checks inside the same transaction; if all blocking checks pass, etl_run = succeeded and COMMIT)
+2026-12-06T18:08:28.713-05:00 run=1 stage=verify_load INFO | PASS  G6 crash rows per year = rows prepared: 2020: 689, 2021: 809, 2022: 768, 2023: 768, 2024: 656
+2026-12-06T18:08:28.718-05:00 run=1 stage=verify_load INFO | PASS  G6 crash no duplicate keys: 0 duplicate key(s)
+2026-12-06T18:08:28.720-05:00 run=1 stage=verify_load INFO | PASS  G6 vehicle rows per year = rows prepared: 2020: 796, 2021: 919, 2022: 881, 2023: 876, 2024: 728
+2026-12-06T18:08:28.724-05:00 run=1 stage=verify_load INFO | PASS  G6 vehicle no duplicate keys: 0 duplicate key(s)
+2026-12-06T18:08:28.726-05:00 run=1 stage=verify_load INFO | PASS  G6 pedestrian rows per year = rows prepared: 2020: 695, 2021: 819, 2022: 780, 2023: 774, 2024: 668
+2026-12-06T18:08:28.730-05:00 run=1 stage=verify_load INFO | PASS  G6 pedestrian no duplicate keys: 0 duplicate key(s)
+2026-12-06T18:08:28.732-05:00 run=1 stage=verify_load INFO | PASS  G6 ped_crash_type rows per year = rows prepared: 2020: 695, 2021: 819, 2022: 780, 2023: 774, 2024: 668
+2026-12-06T18:08:28.735-05:00 run=1 stage=verify_load INFO | PASS  G6 ped_crash_type no duplicate keys: 0 duplicate key(s)
+2026-12-06T18:08:28.737-05:00 run=1 stage=verify_load INFO | PASS  G6 county_population rows per year = rows prepared: 2020: 67, 2021: 67, 2022: 67, 2023: 67, 2024: 67
+2026-12-06T18:08:28.740-05:00 run=1 stage=verify_load INFO | PASS  G6 county_population no duplicate keys: 0 duplicate key(s)
+2026-12-06T18:08:28.741-05:00 run=1 stage=verify_load INFO | PASS  G6 2020 pedestrian rows = expected total: expected 695, table 695
+2026-12-06T18:08:28.744-05:00 run=1 stage=verify_load INFO | PASS  G6 2021 pedestrian rows = expected total: expected 819, table 819
+2026-12-06T18:08:28.745-05:00 run=1 stage=verify_load INFO | PASS  G6 2022 pedestrian rows = expected total: expected 780, table 780
+2026-12-06T18:08:28.746-05:00 run=1 stage=verify_load INFO | PASS  G6 2023 pedestrian rows = expected total: expected 774, table 774
+2026-12-06T18:08:28.748-05:00 run=1 stage=verify_load INFO | PASS  G6 2024 pedestrian rows = expected total: expected 668, table 668
+2026-12-06T18:08:28.754-05:00 run=1 stage=verify_load INFO | PASS  G6 v_dq_count_mismatch returns no rows: 0 row(s)
+2026-12-06T18:08:28.776-05:00 run=1 stage=verify_load INFO | PASS  G6 v_dq_unlabeled_code returns no rows: 0 row(s)
+2026-12-06T18:08:28.778-05:00 run=1 stage=verify_load INFO | PASS  G6 v_dq_population_gap returns no rows: 0 row(s)
+2026-12-06T18:08:28.781-05:00 run=1 stage=verify_load INFO | PASS  G6 v_dq_county_block_group_mismatch returns no rows: 0 row(s)
+2026-12-06T18:08:28.784-05:00 run=1 stage=verify_load INFO | PASS  G6 v_dq_missing_typing returns no rows (warning only): 0 row(s)
+2026-12-06T18:08:28.785-05:00 run=1 stage=verify_load INFO | PASS  G6 v_dq_no_striking_vehicle returns no rows (warning only): 0 row(s)
+2026-12-06T18:08:28.789-05:00 run=1 stage=verify_load INFO | PASS  G6 every crash has >= 1 pedestrian and >= 1 vehicle: 0 crash(es) without
+2026-12-06T18:08:28.794-05:00 run=1 stage=verify_load INFO | PASS  G6 county rates cover every death: 3,736 in v_county_rate, 3,736 pedestrian rows
+2026-12-06T18:08:28.798-05:00 run=1 stage=verify_load INFO | PASS  G6 lineage: 5 FARS source_file rows for this run, 2024 release recorded: 5 FARS file(s); 2024 release = Annual Report File
+2026-12-06T18:08:28.800-05:00 run=1 stage=verify_load WARN | WARN  G6 share of crashes with a block group >= 90% (warning only): 0.0% (EPA join not run yet)
+2026-12-06T18:08:28.803-05:00 run=1 stage=verify_load INFO | RUR_URB not reported, % of deaths by year (cleaning plan, issue 2): 2020: 0.1, 2021: 0.1, 2022: 0.4, 2023: 1.4, 2024: 4.6
+2026-12-06T18:08:28.809-05:00 run=1 stage=verify_load INFO | all post-load checks passed: load transaction COMMITTED, etl_run status = succeeded
+2026-12-06T18:08:28.809-05:00 run=1 stage=verify_load INFO | stage verify_load finished in 0.10s; gate G6 passed
+2026-12-06T18:08:28.810-05:00 run=1 stage=finalize INFO | start (report only: row counts, content fingerprints, lineage lines)
+2026-12-06T18:08:28.849-05:00 run=1 stage=finalize INFO rows_out=3690 | crash: 3,690 rows, content md5 6f7bbfc5ac89efcb0f148ae37c786f46
+2026-12-06T18:08:28.850-05:00 run=1 stage=finalize INFO rows_out=4200 | vehicle: 4,200 rows, content md5 7462a426d60619c88ab3351d3071cfe4
+2026-12-06T18:08:28.851-05:00 run=1 stage=finalize INFO rows_out=3736 | pedestrian: 3,736 rows, content md5 fd23fa3bde6bbd46fc5e2980376442fc
+2026-12-06T18:08:28.851-05:00 run=1 stage=finalize INFO rows_out=3736 | ped_crash_type: 3,736 rows, content md5 ba2d7c5a74411347df676d534ff2a0c7
+2026-12-06T18:08:28.852-05:00 run=1 stage=finalize INFO rows_out=335 | county_population: 335 rows, content md5 cd9a51b9495c18d79f85c59f0a4cec72
+2026-12-06T18:08:28.852-05:00 run=1 stage=finalize INFO | fingerprint of the data tables after the run: 785c4dcfe4f357904b944ee0003a51a1
+2026-12-06T18:08:28.853-05:00 run=1 stage=finalize INFO | lineage 2020: FARS2020NationalCSV.zip sha256 b2806902b3da (Final) -> person 86,396 national -> 7,785 Florida -> 695 pedestrian fatalities loaded
+2026-12-06T18:08:28.854-05:00 run=1 stage=finalize INFO | lineage 2021: FARS2021NationalCSV.zip sha256 743c19a13884 (Final) -> person 97,511 national -> 8,889 Florida -> 819 pedestrian fatalities loaded
+2026-12-06T18:08:28.855-05:00 run=1 stage=finalize INFO | lineage 2022: FARS2022NationalCSV.zip sha256 989448d7a2f3 (Final) -> person 96,186 national -> 8,592 Florida -> 780 pedestrian fatalities loaded
+2026-12-06T18:08:28.856-05:00 run=1 stage=finalize INFO | lineage 2023: FARS2023NationalCSV.zip sha256 edde841eb493 (Final) -> person 92,768 national -> 8,222 Florida -> 774 pedestrian fatalities loaded
+2026-12-06T18:08:28.857-05:00 run=1 stage=finalize INFO | lineage 2024: FARS2024NationalCSV.zip sha256 5112727a8c0d (Annual Report File) -> person 88,326 national -> 7,645 Florida -> 668 pedestrian fatalities loaded
+2026-12-06T18:08:28.857-05:00 run=1 stage=finalize INFO | stage finalize finished in 0.05s
+2026-12-06T18:08:28.858-05:00 run=1 stage=end INFO | RUN 1 SUCCEEDED; log file data\interim\cold_start\logs\run_0001_20261206T180806.log
+[exit code 0]
+
+$ <python>\python.exe pipeline/etl.py run --raw-dir data/raw --log-dir data/interim/cold_start/logs --redact-keys
+2026-12-06T18:08:30.903-05:00 run=- stage=preflight INFO | start (connect, take the run lock, close abandoned runs, open the etl_run row)
+2026-12-06T18:08:31.066-05:00 run=2 stage=preflight INFO | run 2 started 2026-12-06T18:08:31-05:00; git commit ae14a50913898251d4c2ec2e181ab6a0b295b325 (working tree has uncommitted changes)
+2026-12-06T18:08:31.068-05:00 run=2 stage=preflight INFO | inputs: raw dir data/raw; sources <repo>\pipeline\sources.csv; expected counts <repo>\pipeline\expected_counts.csv
+2026-12-06T18:08:31.116-05:00 run=2 stage=preflight INFO | data tables before the run: crash=3690, vehicle=4200, pedestrian=3736, ped_crash_type=3736, county_population=335; fingerprint 785c4dcfe4f3
+2026-12-06T18:08:31.117-05:00 run=2 stage=preflight INFO | stage preflight finished in 0.21s
+2026-12-06T18:08:31.117-05:00 run=2 stage=verify_sources INFO | start (every input file present; size and SHA-256 equal to sources.csv)
+2026-12-06T18:08:31.119-05:00 run=2 stage=verify_sources INFO | PASS  G1 sources.csv lists FARS 2020-2024 and the Census file: FARS years [2020, 2021, 2022, 2023, 2024]; census yes
+2026-12-06T18:08:31.214-05:00 run=2 stage=verify_sources INFO | PASS  G1 sha256 FARS2020NationalCSV.zip: expected b2806902b3da9b45... (31,016,385 bytes), found b2806902b3da9b45... (31,016,385 bytes)
+2026-12-06T18:08:31.325-05:00 run=2 stage=verify_sources INFO | PASS  G1 sha256 FARS2021NationalCSV.zip: expected 743c19a138846144... (35,190,858 bytes), found 743c19a138846144... (35,190,858 bytes)
+2026-12-06T18:08:31.429-05:00 run=2 stage=verify_sources INFO | PASS  G1 sha256 FARS2022NationalCSV.zip: expected 989448d7a2f39642... (34,689,724 bytes), found 989448d7a2f39642... (34,689,724 bytes)
+2026-12-06T18:08:31.529-05:00 run=2 stage=verify_sources INFO | PASS  G1 sha256 FARS2023NationalCSV.zip: expected edde841eb493e557... (34,174,899 bytes), found edde841eb493e557... (34,174,899 bytes)
+2026-12-06T18:08:31.632-05:00 run=2 stage=verify_sources INFO | PASS  G1 sha256 FARS2024NationalCSV.zip: expected 5112727a8c0dc91f... (32,672,161 bytes), found 5112727a8c0dc91f... (32,672,161 bytes)
+2026-12-06T18:08:31.640-05:00 run=2 stage=verify_sources INFO | PASS  G1 sha256 co-est2025-alldata.csv: expected 4f5a499d851e2cb4... (2,071,735 bytes), found 4f5a499d851e2cb4... (2,071,735 bytes)
+2026-12-06T18:08:31.645-05:00 run=2 stage=verify_sources INFO rows_in=6 rows_out=6 | 6 input files verified against sources.csv and recorded in source_file
+2026-12-06T18:08:31.645-05:00 run=2 stage=verify_sources INFO | stage verify_sources finished in 0.53s; gate G1 passed
+2026-12-06T18:08:31.646-05:00 run=2 stage=extract INFO | start (read the CSV members from the zips (UTF-8, cp1252 fallback); required columns present; keep STATE = 12)
+2026-12-06T18:08:32.207-05:00 run=2 stage=extract INFO | PASS  G2 2020 accident.csv required columns: 16 columns present (cp1252)
+2026-12-06T18:08:32.232-05:00 run=2 stage=extract INFO rows_in=35935 rows_out=3097 | 2020 accident.csv: kept STATE = 12 (encoding cp1252)
+2026-12-06T18:08:33.868-05:00 run=2 stage=extract INFO | PASS  G2 2020 vehicle.csv required columns: 6 columns present (utf-8)
+2026-12-06T18:08:33.902-05:00 run=2 stage=extract INFO rows_in=54552 rows_out=4845 | 2020 vehicle.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:35.418-05:00 run=2 stage=extract INFO | PASS  G2 2020 person.csv required columns: 10 columns present (utf-8)
+2026-12-06T18:08:35.471-05:00 run=2 stage=extract INFO rows_in=86396 rows_out=7785 | 2020 person.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:35.563-05:00 run=2 stage=extract INFO | PASS  G2 2020 pbtype.csv required columns: 9 columns present (cp1252)
+2026-12-06T18:08:35.569-05:00 run=2 stage=extract INFO rows_in=8166 rows_out=936 | 2020 pbtype.csv: kept STATE = 12 (encoding cp1252)
+2026-12-06T18:08:36.176-05:00 run=2 stage=extract INFO | PASS  G2 2021 accident.csv required columns: 16 columns present (utf-8)
+2026-12-06T18:08:36.227-05:00 run=2 stage=extract INFO rows_in=39785 rows_out=3453 | 2021 accident.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:37.918-05:00 run=2 stage=extract INFO | PASS  G2 2021 vehicle.csv required columns: 6 columns present (utf-8)
+2026-12-06T18:08:37.952-05:00 run=2 stage=extract INFO rows_in=61802 rows_out=5485 | 2021 vehicle.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:39.635-05:00 run=2 stage=extract INFO | PASS  G2 2021 person.csv required columns: 10 columns present (utf-8)
+2026-12-06T18:08:39.696-05:00 run=2 stage=extract INFO rows_in=97511 rows_out=8889 | 2021 person.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:39.786-05:00 run=2 stage=extract INFO | PASS  G2 2021 pbtype.csv required columns: 9 columns present (utf-8)
+2026-12-06T18:08:39.793-05:00 run=2 stage=extract INFO rows_in=9140 rows_out=1102 | 2021 pbtype.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:40.362-05:00 run=2 stage=extract INFO | PASS  G2 2022 accident.csv required columns: 16 columns present (utf-8)
+2026-12-06T18:08:40.388-05:00 run=2 stage=extract INFO rows_in=39422 rows_out=3315 | 2022 accident.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:41.823-05:00 run=2 stage=extract INFO | PASS  G2 2022 vehicle.csv required columns: 6 columns present (utf-8)
+2026-12-06T18:08:41.857-05:00 run=2 stage=extract INFO rows_in=60765 rows_out=5234 | 2022 vehicle.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:43.248-05:00 run=2 stage=extract INFO | PASS  G2 2022 person.csv required columns: 10 columns present (utf-8)
+2026-12-06T18:08:43.298-05:00 run=2 stage=extract INFO rows_in=96186 rows_out=8592 | 2022 person.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:43.370-05:00 run=2 stage=extract INFO | PASS  G2 2022 pbtype.csv required columns: 9 columns present (utf-8)
+2026-12-06T18:08:43.376-05:00 run=2 stage=extract INFO rows_in=9495 rows_out=1100 | 2022 pbtype.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:43.813-05:00 run=2 stage=extract INFO | PASS  G2 2023 accident.csv required columns: 16 columns present (utf-8)
+2026-12-06T18:08:43.834-05:00 run=2 stage=extract INFO rows_in=37769 rows_out=3163 | 2023 accident.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:45.314-05:00 run=2 stage=extract INFO | PASS  G2 2023 vehicle.csv required columns: 6 columns present (utf-8)
+2026-12-06T18:08:45.345-05:00 run=2 stage=extract INFO rows_in=58508 rows_out=5019 | 2023 vehicle.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:46.995-05:00 run=2 stage=extract INFO | PASS  G2 2023 person.csv required columns: 10 columns present (utf-8)
+2026-12-06T18:08:47.049-05:00 run=2 stage=extract INFO rows_in=92768 rows_out=8222 | 2023 person.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:47.130-05:00 run=2 stage=extract INFO | PASS  G2 2023 pbtype.csv required columns: 9 columns present (utf-8)
+2026-12-06T18:08:47.137-05:00 run=2 stage=extract INFO rows_in=9239 rows_out=1085 | 2023 pbtype.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:47.571-05:00 run=2 stage=extract INFO | PASS  G2 2024 accident.csv required columns: 16 columns present (utf-8)
+2026-12-06T18:08:47.596-05:00 run=2 stage=extract INFO rows_in=36297 rows_out=2931 | 2024 accident.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:48.864-05:00 run=2 stage=extract INFO | PASS  G2 2024 vehicle.csv required columns: 6 columns present (utf-8)
+2026-12-06T18:08:48.901-05:00 run=2 stage=extract INFO rows_in=56011 rows_out=4620 | 2024 vehicle.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:50.298-05:00 run=2 stage=extract INFO | PASS  G2 2024 person.csv required columns: 10 columns present (utf-8)
+2026-12-06T18:08:50.350-05:00 run=2 stage=extract INFO rows_in=88326 rows_out=7645 | 2024 person.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:50.418-05:00 run=2 stage=extract INFO | PASS  G2 2024 pbtype.csv required columns: 9 columns present (utf-8)
+2026-12-06T18:08:50.424-05:00 run=2 stage=extract INFO rows_in=8940 rows_out=970 | 2024 pbtype.csv: kept STATE = 12 (encoding utf-8)
+2026-12-06T18:08:50.466-05:00 run=2 stage=extract INFO | PASS  G2 census required columns: 9 columns present (latin-1)
+2026-12-06T18:08:50.472-05:00 run=2 stage=extract INFO rows_in=3195 rows_out=67 | census: kept SUMLEV 050 and STATE 12 (encoding latin-1; the state summary row is dropped)
+2026-12-06T18:08:50.473-05:00 run=2 stage=extract INFO | stage extract finished in 18.83s; gate G2 passed
+2026-12-06T18:08:50.474-05:00 run=2 stage=reconcile_inventory INFO | start (Florida rows per member equal expected_counts.csv)
+2026-12-06T18:08:50.475-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 expected_counts.csv present and complete: 31 totals read from <repo>\pipeline\expected_counts.csv
+2026-12-06T18:08:50.475-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2020 accident Florida rows: expected 3,097, read 3,097
+2026-12-06T18:08:50.476-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2020 vehicle Florida rows: expected 4,845, read 4,845
+2026-12-06T18:08:50.476-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2020 person Florida rows: expected 7,785, read 7,785
+2026-12-06T18:08:50.477-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2020 pbtype Florida rows: expected 936, read 936
+2026-12-06T18:08:50.477-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2021 accident Florida rows: expected 3,453, read 3,453
+2026-12-06T18:08:50.478-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2021 vehicle Florida rows: expected 5,485, read 5,485
+2026-12-06T18:08:50.478-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2021 person Florida rows: expected 8,889, read 8,889
+2026-12-06T18:08:50.479-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2021 pbtype Florida rows: expected 1,102, read 1,102
+2026-12-06T18:08:50.479-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2022 accident Florida rows: expected 3,315, read 3,315
+2026-12-06T18:08:50.480-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2022 vehicle Florida rows: expected 5,234, read 5,234
+2026-12-06T18:08:50.480-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2022 person Florida rows: expected 8,592, read 8,592
+2026-12-06T18:08:50.480-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2022 pbtype Florida rows: expected 1,100, read 1,100
+2026-12-06T18:08:50.481-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2023 accident Florida rows: expected 3,163, read 3,163
+2026-12-06T18:08:50.481-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2023 vehicle Florida rows: expected 5,019, read 5,019
+2026-12-06T18:08:50.482-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2023 person Florida rows: expected 8,222, read 8,222
+2026-12-06T18:08:50.482-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2023 pbtype Florida rows: expected 1,085, read 1,085
+2026-12-06T18:08:50.483-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2024 accident Florida rows: expected 2,931, read 2,931
+2026-12-06T18:08:50.483-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2024 vehicle Florida rows: expected 4,620, read 4,620
+2026-12-06T18:08:50.484-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2024 person Florida rows: expected 7,645, read 7,645
+2026-12-06T18:08:50.484-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 2024 pbtype Florida rows: expected 970, read 970
+2026-12-06T18:08:50.484-05:00 run=2 stage=reconcile_inventory INFO | PASS  G3 census Florida county rows: expected 67, read 67
+2026-12-06T18:08:50.485-05:00 run=2 stage=reconcile_inventory INFO | stage reconcile_inventory finished in 0.01s; gate G3 passed
+2026-12-06T18:08:50.485-05:00 run=2 stage=transform INFO | start (unit of observation; filler coordinates and STR_VEH 0 -> NULL; census to long format)
+2026-12-06T18:08:50.534-05:00 run=2 stage=transform INFO rows_in=7785 rows_out=695 | 2020 person -> pedestrian: PER_TYP = 5 and INJ_SEV = 4
+2026-12-06T18:08:50.555-05:00 run=2 stage=transform INFO rows_in=3097 rows_out=689 | 2020 accident -> crash: crashes with at least one pedestrian fatality; 0 filler coordinate pair(s) (77.7777 / 88.8888 / 99.9999) set to NULL
+2026-12-06T18:08:50.566-05:00 run=2 stage=transform INFO rows_in=4845 rows_out=796 | 2020 vehicle -> vehicle: in-transport vehicles of those crashes
+2026-12-06T18:08:50.583-05:00 run=2 stage=transform INFO rows_in=936 rows_out=695 | 2020 pbtype -> ped_crash_type: typing records of the pedestrian fatalities
+2026-12-06T18:08:50.642-05:00 run=2 stage=transform INFO rows_in=8889 rows_out=819 | 2021 person -> pedestrian: PER_TYP = 5 and INJ_SEV = 4
+2026-12-06T18:08:50.666-05:00 run=2 stage=transform INFO rows_in=3453 rows_out=809 | 2021 accident -> crash: crashes with at least one pedestrian fatality; 2 filler coordinate pair(s) (77.7777 / 88.8888 / 99.9999) set to NULL
+2026-12-06T18:08:50.682-05:00 run=2 stage=transform INFO rows_in=5485 rows_out=919 | 2021 vehicle -> vehicle: in-transport vehicles of those crashes
+2026-12-06T18:08:50.701-05:00 run=2 stage=transform INFO rows_in=1102 rows_out=819 | 2021 pbtype -> ped_crash_type: typing records of the pedestrian fatalities
+2026-12-06T18:08:50.762-05:00 run=2 stage=transform INFO rows_in=8592 rows_out=780 | 2022 person -> pedestrian: PER_TYP = 5 and INJ_SEV = 4
+2026-12-06T18:08:50.785-05:00 run=2 stage=transform INFO rows_in=3315 rows_out=768 | 2022 accident -> crash: crashes with at least one pedestrian fatality; 1 filler coordinate pair(s) (77.7777 / 88.8888 / 99.9999) set to NULL
+2026-12-06T18:08:50.797-05:00 run=2 stage=transform INFO rows_in=5234 rows_out=881 | 2022 vehicle -> vehicle: in-transport vehicles of those crashes
+2026-12-06T18:08:50.816-05:00 run=2 stage=transform INFO rows_in=1100 rows_out=780 | 2022 pbtype -> ped_crash_type: typing records of the pedestrian fatalities
+2026-12-06T18:08:50.866-05:00 run=2 stage=transform INFO rows_in=8222 rows_out=774 | 2023 person -> pedestrian: PER_TYP = 5 and INJ_SEV = 4
+2026-12-06T18:08:50.887-05:00 run=2 stage=transform INFO rows_in=3163 rows_out=768 | 2023 accident -> crash: crashes with at least one pedestrian fatality; 0 filler coordinate pair(s) (77.7777 / 88.8888 / 99.9999) set to NULL
+2026-12-06T18:08:50.899-05:00 run=2 stage=transform INFO rows_in=5019 rows_out=876 | 2023 vehicle -> vehicle: in-transport vehicles of those crashes
+2026-12-06T18:08:50.916-05:00 run=2 stage=transform INFO rows_in=1085 rows_out=774 | 2023 pbtype -> ped_crash_type: typing records of the pedestrian fatalities
+2026-12-06T18:08:50.968-05:00 run=2 stage=transform INFO rows_in=7645 rows_out=668 | 2024 person -> pedestrian: PER_TYP = 5 and INJ_SEV = 4
+2026-12-06T18:08:50.988-05:00 run=2 stage=transform INFO rows_in=2931 rows_out=656 | 2024 accident -> crash: crashes with at least one pedestrian fatality; 0 filler coordinate pair(s) (77.7777 / 88.8888 / 99.9999) set to NULL
+2026-12-06T18:08:51.000-05:00 run=2 stage=transform INFO rows_in=4620 rows_out=728 | 2024 vehicle -> vehicle: in-transport vehicles of those crashes
+2026-12-06T18:08:51.015-05:00 run=2 stage=transform INFO rows_in=970 rows_out=668 | 2024 pbtype -> ped_crash_type: typing records of the pedestrian fatalities
+2026-12-06T18:08:51.030-05:00 run=2 stage=transform INFO rows_in=67 rows_out=335 | census -> county_population: one row per county and year (vintage 2025)
+2026-12-06T18:08:51.031-05:00 run=2 stage=transform INFO | unit totals: crash=3,690, vehicle=4,200, pedestrian=3,736, ped_crash_type=3,736, county_population=335
+2026-12-06T18:08:51.032-05:00 run=2 stage=transform INFO | stage transform finished in 0.55s
+2026-12-06T18:08:51.033-05:00 run=2 stage=join_block_groups INFO | start (EPA spatial join for crash.geoid10 (not implemented yet: always skipped with a warning))
+2026-12-06T18:08:51.033-05:00 run=2 stage=join_block_groups WARN rows_in=3690 rows_out=0 | skipped: the EPA block-group join is not implemented yet, so crash.geoid10 stays NULL for all 3,690 crashes and the walkability item reads 'unknown' (cleaning plan, issue 5)
+2026-12-06T18:08:51.034-05:00 run=2 stage=join_block_groups WARN | stage join_block_groups skipped in 0.00s
+2026-12-06T18:08:51.034-05:00 run=2 stage=validate_records INFO | start (pandera: unique keys, no orphans, types, code lists valid for the year, reference tables; failures -> rejected_record)
+2026-12-06T18:08:52.723-05:00 run=2 stage=validate_records INFO | PASS  G4 raw file accident: 0 failures
+2026-12-06T18:08:52.724-05:00 run=2 stage=validate_records INFO | PASS  G4 raw file vehicle: 0 failures
+2026-12-06T18:08:52.724-05:00 run=2 stage=validate_records INFO | PASS  G4 raw file person: 0 failures
+2026-12-06T18:08:52.725-05:00 run=2 stage=validate_records INFO | PASS  G4 raw file pbtype: 0 failures
+2026-12-06T18:08:52.725-05:00 run=2 stage=validate_records INFO | PASS  G4 record rules crash: 0 failures
+2026-12-06T18:08:52.726-05:00 run=2 stage=validate_records INFO | PASS  G4 record rules vehicle: 0 failures
+2026-12-06T18:08:52.726-05:00 run=2 stage=validate_records INFO | PASS  G4 record rules pedestrian: 0 failures
+2026-12-06T18:08:52.727-05:00 run=2 stage=validate_records INFO | PASS  G4 record rules ped_crash_type: 0 failures
+2026-12-06T18:08:52.728-05:00 run=2 stage=validate_records INFO | PASS  G4 record rules county_population: 0 failures
+2026-12-06T18:08:52.728-05:00 run=2 stage=validate_records INFO rows_in=103185 rows_out=103185 | record-level rules applied to 103,185 rows; 0 record(s) rejected (0 rule failure(s)) into rejected_record
+2026-12-06T18:08:52.728-05:00 run=2 stage=validate_records INFO | stage validate_records finished in 1.69s; gate G4 passed
+2026-12-06T18:08:52.729-05:00 run=2 stage=reconcile_unit INFO | start (pedestrian fatalities and crashes per year equal the published totals)
+2026-12-06T18:08:52.730-05:00 run=2 stage=reconcile_unit INFO | PASS  G5 2020 ped_fatalities: expected (Week 6 profile / published) 695, derived 695
+2026-12-06T18:08:52.732-05:00 run=2 stage=reconcile_unit INFO | PASS  G5 2020 crashes_with_ped_fatality: expected (Week 6 profile / published) 689, derived 689
+2026-12-06T18:08:52.733-05:00 run=2 stage=reconcile_unit INFO | PASS  G5 2021 ped_fatalities: expected (Week 6 profile / published) 819, derived 819
+2026-12-06T18:08:52.734-05:00 run=2 stage=reconcile_unit INFO | PASS  G5 2021 crashes_with_ped_fatality: expected (Week 6 profile / published) 809, derived 809
+2026-12-06T18:08:52.735-05:00 run=2 stage=reconcile_unit INFO | PASS  G5 2022 ped_fatalities: expected (Week 6 profile / published) 780, derived 780
+2026-12-06T18:08:52.736-05:00 run=2 stage=reconcile_unit INFO | PASS  G5 2022 crashes_with_ped_fatality: expected (Week 6 profile / published) 768, derived 768
+2026-12-06T18:08:52.736-05:00 run=2 stage=reconcile_unit INFO | PASS  G5 2023 ped_fatalities: expected (Week 6 profile / published) 774, derived 774
+2026-12-06T18:08:52.737-05:00 run=2 stage=reconcile_unit INFO | PASS  G5 2023 crashes_with_ped_fatality: expected (Week 6 profile / published) 768, derived 768
+2026-12-06T18:08:52.738-05:00 run=2 stage=reconcile_unit INFO | PASS  G5 2024 ped_fatalities: expected (Week 6 profile / published) 668, derived 668
+2026-12-06T18:08:52.739-05:00 run=2 stage=reconcile_unit INFO | PASS  G5 2024 crashes_with_ped_fatality: expected (Week 6 profile / published) 656, derived 656
+2026-12-06T18:08:52.739-05:00 run=2 stage=reconcile_unit INFO | stage reconcile_unit finished in 0.01s; gate G5 passed
+2026-12-06T18:08:52.739-05:00 run=2 stage=load INFO | start (ONE transaction: delete 2020-2024, insert, run the deferred triggers)
+2026-12-06T18:08:53.128-05:00 run=2 stage=load INFO rows_in=689 rows_out=689 | 2020 crash: deleted 689 row(s) of the previous load, inserted 689
+2026-12-06T18:08:53.133-05:00 run=2 stage=load INFO rows_in=809 rows_out=809 | 2021 crash: deleted 809 row(s) of the previous load, inserted 809
+2026-12-06T18:08:53.134-05:00 run=2 stage=load INFO rows_in=768 rows_out=768 | 2022 crash: deleted 768 row(s) of the previous load, inserted 768
+2026-12-06T18:08:53.135-05:00 run=2 stage=load INFO rows_in=768 rows_out=768 | 2023 crash: deleted 768 row(s) of the previous load, inserted 768
+2026-12-06T18:08:53.136-05:00 run=2 stage=load INFO rows_in=656 rows_out=656 | 2024 crash: deleted 656 row(s) of the previous load, inserted 656
+2026-12-06T18:08:53.197-05:00 run=2 stage=load INFO rows_in=796 rows_out=796 | 2020 vehicle: deleted 796 row(s) of the previous load, inserted 796
+2026-12-06T18:08:53.199-05:00 run=2 stage=load INFO rows_in=919 rows_out=919 | 2021 vehicle: deleted 919 row(s) of the previous load, inserted 919
+2026-12-06T18:08:53.200-05:00 run=2 stage=load INFO rows_in=881 rows_out=881 | 2022 vehicle: deleted 881 row(s) of the previous load, inserted 881
+2026-12-06T18:08:53.201-05:00 run=2 stage=load INFO rows_in=876 rows_out=876 | 2023 vehicle: deleted 876 row(s) of the previous load, inserted 876
+2026-12-06T18:08:53.202-05:00 run=2 stage=load INFO rows_in=728 rows_out=728 | 2024 vehicle: deleted 728 row(s) of the previous load, inserted 728
+2026-12-06T18:08:53.300-05:00 run=2 stage=load INFO rows_in=695 rows_out=695 | 2020 pedestrian: deleted 695 row(s) of the previous load, inserted 695
+2026-12-06T18:08:53.306-05:00 run=2 stage=load INFO rows_in=819 rows_out=819 | 2021 pedestrian: deleted 819 row(s) of the previous load, inserted 819
+2026-12-06T18:08:53.307-05:00 run=2 stage=load INFO rows_in=780 rows_out=780 | 2022 pedestrian: deleted 780 row(s) of the previous load, inserted 780
+2026-12-06T18:08:53.308-05:00 run=2 stage=load INFO rows_in=774 rows_out=774 | 2023 pedestrian: deleted 774 row(s) of the previous load, inserted 774
+2026-12-06T18:08:53.309-05:00 run=2 stage=load INFO rows_in=668 rows_out=668 | 2024 pedestrian: deleted 668 row(s) of the previous load, inserted 668
+2026-12-06T18:08:53.457-05:00 run=2 stage=load INFO rows_in=695 rows_out=695 | 2020 ped_crash_type: deleted 695 row(s) of the previous load, inserted 695
+2026-12-06T18:08:53.460-05:00 run=2 stage=load INFO rows_in=819 rows_out=819 | 2021 ped_crash_type: deleted 819 row(s) of the previous load, inserted 819
+2026-12-06T18:08:53.461-05:00 run=2 stage=load INFO rows_in=780 rows_out=780 | 2022 ped_crash_type: deleted 780 row(s) of the previous load, inserted 780
+2026-12-06T18:08:53.462-05:00 run=2 stage=load INFO rows_in=774 rows_out=774 | 2023 ped_crash_type: deleted 774 row(s) of the previous load, inserted 774
+2026-12-06T18:08:53.463-05:00 run=2 stage=load INFO rows_in=668 rows_out=668 | 2024 ped_crash_type: deleted 668 row(s) of the previous load, inserted 668
+2026-12-06T18:08:53.472-05:00 run=2 stage=load INFO rows_in=67 rows_out=67 | 2020 county_population: deleted 67 row(s) of the previous load, inserted 67
+2026-12-06T18:08:53.473-05:00 run=2 stage=load INFO rows_in=67 rows_out=67 | 2021 county_population: deleted 67 row(s) of the previous load, inserted 67
+2026-12-06T18:08:53.474-05:00 run=2 stage=load INFO rows_in=67 rows_out=67 | 2022 county_population: deleted 67 row(s) of the previous load, inserted 67
+2026-12-06T18:08:53.474-05:00 run=2 stage=load INFO rows_in=67 rows_out=67 | 2023 county_population: deleted 67 row(s) of the previous load, inserted 67
+2026-12-06T18:08:53.475-05:00 run=2 stage=load INFO rows_in=67 rows_out=67 | 2024 county_population: deleted 67 row(s) of the previous load, inserted 67
+2026-12-06T18:08:53.764-05:00 run=2 stage=load INFO | deferred cardinality triggers passed (every crash has a pedestrian and a vehicle); transaction still open
+2026-12-06T18:08:53.765-05:00 run=2 stage=load INFO | stage load finished in 1.03s
+2026-12-06T18:08:53.766-05:00 run=2 stage=verify_load INFO | start (post-load checks inside the same transaction; if all blocking checks pass, etl_run = succeeded and COMMIT)
+2026-12-06T18:08:53.768-05:00 run=2 stage=verify_load INFO | PASS  G6 crash rows per year = rows prepared: 2020: 689, 2021: 809, 2022: 768, 2023: 768, 2024: 656
+2026-12-06T18:08:53.774-05:00 run=2 stage=verify_load INFO | PASS  G6 crash no duplicate keys: 0 duplicate key(s)
+2026-12-06T18:08:53.776-05:00 run=2 stage=verify_load INFO | PASS  G6 vehicle rows per year = rows prepared: 2020: 796, 2021: 919, 2022: 881, 2023: 876, 2024: 728
+2026-12-06T18:08:53.780-05:00 run=2 stage=verify_load INFO | PASS  G6 vehicle no duplicate keys: 0 duplicate key(s)
+2026-12-06T18:08:53.783-05:00 run=2 stage=verify_load INFO | PASS  G6 pedestrian rows per year = rows prepared: 2020: 695, 2021: 819, 2022: 780, 2023: 774, 2024: 668
+2026-12-06T18:08:53.786-05:00 run=2 stage=verify_load INFO | PASS  G6 pedestrian no duplicate keys: 0 duplicate key(s)
+2026-12-06T18:08:53.788-05:00 run=2 stage=verify_load INFO | PASS  G6 ped_crash_type rows per year = rows prepared: 2020: 695, 2021: 819, 2022: 780, 2023: 774, 2024: 668
+2026-12-06T18:08:53.792-05:00 run=2 stage=verify_load INFO | PASS  G6 ped_crash_type no duplicate keys: 0 duplicate key(s)
+2026-12-06T18:08:53.793-05:00 run=2 stage=verify_load INFO | PASS  G6 county_population rows per year = rows prepared: 2020: 67, 2021: 67, 2022: 67, 2023: 67, 2024: 67
+2026-12-06T18:08:53.795-05:00 run=2 stage=verify_load INFO | PASS  G6 county_population no duplicate keys: 0 duplicate key(s)
+2026-12-06T18:08:53.796-05:00 run=2 stage=verify_load INFO | PASS  G6 2020 pedestrian rows = expected total: expected 695, table 695
+2026-12-06T18:08:53.797-05:00 run=2 stage=verify_load INFO | PASS  G6 2021 pedestrian rows = expected total: expected 819, table 819
+2026-12-06T18:08:53.798-05:00 run=2 stage=verify_load INFO | PASS  G6 2022 pedestrian rows = expected total: expected 780, table 780
+2026-12-06T18:08:53.799-05:00 run=2 stage=verify_load INFO | PASS  G6 2023 pedestrian rows = expected total: expected 774, table 774
+2026-12-06T18:08:53.800-05:00 run=2 stage=verify_load INFO | PASS  G6 2024 pedestrian rows = expected total: expected 668, table 668
+2026-12-06T18:08:53.805-05:00 run=2 stage=verify_load INFO | PASS  G6 v_dq_count_mismatch returns no rows: 0 row(s)
+2026-12-06T18:08:53.826-05:00 run=2 stage=verify_load INFO | PASS  G6 v_dq_unlabeled_code returns no rows: 0 row(s)
+2026-12-06T18:08:53.828-05:00 run=2 stage=verify_load INFO | PASS  G6 v_dq_population_gap returns no rows: 0 row(s)
+2026-12-06T18:08:53.831-05:00 run=2 stage=verify_load INFO | PASS  G6 v_dq_county_block_group_mismatch returns no rows: 0 row(s)
+2026-12-06T18:08:53.836-05:00 run=2 stage=verify_load INFO | PASS  G6 v_dq_missing_typing returns no rows (warning only): 0 row(s)
+2026-12-06T18:08:53.838-05:00 run=2 stage=verify_load INFO | PASS  G6 v_dq_no_striking_vehicle returns no rows (warning only): 0 row(s)
+2026-12-06T18:08:53.844-05:00 run=2 stage=verify_load INFO | PASS  G6 every crash has >= 1 pedestrian and >= 1 vehicle: 0 crash(es) without
+2026-12-06T18:08:53.849-05:00 run=2 stage=verify_load INFO | PASS  G6 county rates cover every death: 3,736 in v_county_rate, 3,736 pedestrian rows
+2026-12-06T18:08:53.853-05:00 run=2 stage=verify_load INFO | PASS  G6 lineage: 5 FARS source_file rows for this run, 2024 release recorded: 5 FARS file(s); 2024 release = Annual Report File
+2026-12-06T18:08:53.854-05:00 run=2 stage=verify_load WARN | WARN  G6 share of crashes with a block group >= 90% (warning only): 0.0% (EPA join not run yet)
+2026-12-06T18:08:53.857-05:00 run=2 stage=verify_load INFO | RUR_URB not reported, % of deaths by year (cleaning plan, issue 2): 2020: 0.1, 2021: 0.1, 2022: 0.4, 2023: 1.4, 2024: 4.6
+2026-12-06T18:08:53.862-05:00 run=2 stage=verify_load INFO | all post-load checks passed: load transaction COMMITTED, etl_run status = succeeded
+2026-12-06T18:08:53.863-05:00 run=2 stage=verify_load INFO | stage verify_load finished in 0.10s; gate G6 passed
+2026-12-06T18:08:53.863-05:00 run=2 stage=finalize INFO | start (report only: row counts, content fingerprints, lineage lines)
+2026-12-06T18:08:53.902-05:00 run=2 stage=finalize INFO rows_out=3690 | crash: 3,690 rows, content md5 6f7bbfc5ac89efcb0f148ae37c786f46
+2026-12-06T18:08:53.903-05:00 run=2 stage=finalize INFO rows_out=4200 | vehicle: 4,200 rows, content md5 7462a426d60619c88ab3351d3071cfe4
+2026-12-06T18:08:53.904-05:00 run=2 stage=finalize INFO rows_out=3736 | pedestrian: 3,736 rows, content md5 fd23fa3bde6bbd46fc5e2980376442fc
+2026-12-06T18:08:53.904-05:00 run=2 stage=finalize INFO rows_out=3736 | ped_crash_type: 3,736 rows, content md5 ba2d7c5a74411347df676d534ff2a0c7
+2026-12-06T18:08:53.905-05:00 run=2 stage=finalize INFO rows_out=335 | county_population: 335 rows, content md5 cd9a51b9495c18d79f85c59f0a4cec72
+2026-12-06T18:08:53.905-05:00 run=2 stage=finalize INFO | fingerprint of the data tables after the run: 785c4dcfe4f357904b944ee0003a51a1 (identical to before the run: the rerun changed nothing)
+2026-12-06T18:08:53.906-05:00 run=2 stage=finalize INFO | lineage 2020: FARS2020NationalCSV.zip sha256 b2806902b3da (Final) -> person 86,396 national -> 7,785 Florida -> 695 pedestrian fatalities loaded
+2026-12-06T18:08:53.907-05:00 run=2 stage=finalize INFO | lineage 2021: FARS2021NationalCSV.zip sha256 743c19a13884 (Final) -> person 97,511 national -> 8,889 Florida -> 819 pedestrian fatalities loaded
+2026-12-06T18:08:53.907-05:00 run=2 stage=finalize INFO | lineage 2022: FARS2022NationalCSV.zip sha256 989448d7a2f3 (Final) -> person 96,186 national -> 8,592 Florida -> 780 pedestrian fatalities loaded
+2026-12-06T18:08:53.908-05:00 run=2 stage=finalize INFO | lineage 2023: FARS2023NationalCSV.zip sha256 edde841eb493 (Final) -> person 92,768 national -> 8,222 Florida -> 774 pedestrian fatalities loaded
+2026-12-06T18:08:53.909-05:00 run=2 stage=finalize INFO | lineage 2024: FARS2024NationalCSV.zip sha256 5112727a8c0d (Annual Report File) -> person 88,326 national -> 7,645 Florida -> 668 pedestrian fatalities loaded
+2026-12-06T18:08:53.909-05:00 run=2 stage=finalize INFO | stage finalize finished in 0.05s
+2026-12-06T18:08:53.910-05:00 run=2 stage=end INFO | RUN 2 SUCCEEDED; log file data\interim\cold_start\logs\run_0002_20261206T180831.log
+[exit code 0]
+

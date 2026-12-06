@@ -133,7 +133,7 @@ The headline numbers a correct rebuild reproduces: 695 / 819 / 780 / 774 / 668 d
 
 ## Tests and continuous integration
 
-GitHub Actions ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs on every pull request and every push to `main`, against a fresh PostgreSQL 16, with synthetic inputs only: the sample-record and code-list checks, the dashboard specification check, the pin check of the real inputs against the profile manifest, the database build with its 56 constraint tests, the six pipeline scenarios, both record traces, the three experiment stages, the dashboard build with its check, and the security check. What each test covers and where its evidence is: [`docs/DELIVERABLES.md`](docs/DELIVERABLES.md), section 3.
+GitHub Actions ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs on every pull request and every push to `main`, against a fresh PostgreSQL 16, with synthetic inputs only: the sample-record and code-list checks, the dashboard specification check, the pin check of the real inputs against the profile manifest, the database build with its 56 constraint tests, the six pipeline scenarios, both record traces, the three experiment stages, the dashboard build with its check, the security check, and the check that the file inventory matches the tracked files. What each test covers and where its evidence is: [`docs/DELIVERABLES.md`](docs/DELIVERABLES.md), section 3.
 
 ## Data, ethics, and limits in brief
 

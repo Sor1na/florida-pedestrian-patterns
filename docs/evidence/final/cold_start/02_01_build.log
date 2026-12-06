@@ -1,0 +1,23 @@
+$ psql -X -q -v ON_ERROR_STOP=1 -d ped_cold_fixture -f sql/00_build_all.sql
+
+Build finished. Objects created:
+ objects | how_many 
+---------+----------
+ indexes |       29
+ tables  |       16
+ views   |       10
+(3 rows)
+
+     constraints      | how_many 
+----------------------+----------
+ 1 PRIMARY KEY        |       16
+ 2 FOREIGN KEY        |       14
+ 3 UNIQUE             |        5
+ 4 CHECK              |       61
+ 5 EXCLUDE            |        1
+ 6 constraint trigger |        3
+ 7 NOT NULL columns   |       95
+(7 rows)
+
+[exit code 0]
+

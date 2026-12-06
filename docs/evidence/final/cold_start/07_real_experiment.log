@@ -1,0 +1,81 @@
+$ <python>\python.exe analysis/experiment.py prepare --evidence-dir data/interim/cold_start/repro/week10 --locked data/interim/cold_start/repro/locked_params.json --transactions data/interim/cold_start/repro/transactions.csv
+2026-12-06T18:08:55.860-05:00 | stage prepare; argv: prepare --evidence-dir data/interim/cold_start/repro/week10 --locked data/interim/cold_start/repro/locked_params.json --transactions data/interim/cold_start/repro/transactions.csv
+2026-12-06T18:08:55.902-05:00 | python 3.14.3 on Windows-10-10.0.19045-SP0; pandas 3.0.6; numpy 2.4.4; scipy 1.17.1; mlxtend 0.25.0
+2026-12-06T18:08:55.902-05:00 | PostgreSQL server_version 16.15; database ped_cold_real
+2026-12-06T18:08:55.902-05:00 | git commit ae14a50913898251d4c2ec2e181ab6a0b295b325; dirty=True; config experiment_config.json sha256 26ecf2041b4f42e44d2bedd8aa757e7c24be48567093fc3ee07274b81faf3909
+2026-12-06T18:08:56.066-05:00 | wrote 3053 rows to data\interim\cold_start\repro\transactions.csv; sha256 1894047c890e50264c05abc8c922feec88a7898c5790300240c2c6c4bc3f4069
+2026-12-06T18:08:56.097-05:00 | content hash of the rows (order-independent) 1894047c890e50264c05abc8c922feec88a7898c5790300240c2c6c4bc3f4069
+2026-12-06T18:08:56.100-05:00 |   rows in 2020: 588
+2026-12-06T18:08:56.100-05:00 |   rows in 2021: 674
+2026-12-06T18:08:56.100-05:00 |   rows in 2022: 644
+2026-12-06T18:08:56.100-05:00 |   rows in 2023: 625
+2026-12-06T18:08:56.100-05:00 |   rows in 2024: 522
+2026-12-06T18:08:56.142-05:00 | five most populous counties by 2020-2024 person-years: Miami-Dade (86) 13705287; Broward (11) 9859698; Palm Beach (99) 7665735; Hillsborough (57) 7604046; Orange (95) 7349462
+[exit code 0]
+
+$ <python>\python.exe analysis/experiment.py tune --evidence-dir data/interim/cold_start/repro/week10 --locked data/interim/cold_start/repro/locked_params.json --transactions data/interim/cold_start/repro/transactions.csv
+2026-12-06T18:08:57.796-05:00 | stage tune; argv: tune --evidence-dir data/interim/cold_start/repro/week10 --locked data/interim/cold_start/repro/locked_params.json --transactions data/interim/cold_start/repro/transactions.csv
+2026-12-06T18:08:57.838-05:00 | python 3.14.3 on Windows-10-10.0.19045-SP0; pandas 3.0.6; numpy 2.4.4; scipy 1.17.1; mlxtend 0.25.0
+2026-12-06T18:08:57.838-05:00 | PostgreSQL server_version 16.15; database ped_cold_real
+2026-12-06T18:08:57.838-05:00 | git commit ae14a50913898251d4c2ec2e181ab6a0b295b325; dirty=True; config experiment_config.json sha256 26ecf2041b4f42e44d2bedd8aa757e7c24be48567093fc3ee07274b81faf3909
+2026-12-06T18:08:57.954-05:00 | read 2531 rows from the database with year <= 2023; max year read 2023
+2026-12-06T18:08:57.960-05:00 | train [2020, 2021, 2022]: 1906 rows; validation 2023: 625 rows
+2026-12-06T18:08:59.787-05:00 | tuning grid (train -> validation, K = 20):
+2026-12-06T18:08:59.787-05:00 |  min_support  min_lift  n_patterns  k_evaluated  n_topk_expected_by_construction  mae_pp_candidate  mae_pp_baseline  replication_rate  selected
+2026-12-06T18:08:59.787-05:00 |       0.0300    1.0000         125           20                                2            0.7997           2.8340            0.9000     False
+2026-12-06T18:08:59.787-05:00 |       0.0300    1.2000          71           20                                2            0.7997           2.8340            0.9000     False
+2026-12-06T18:08:59.787-05:00 |       0.0300    1.5000          29           20                                2            0.7997           2.8340            0.9000      True
+2026-12-06T18:08:59.787-05:00 |       0.0500    1.0000          80           20                                2            1.0438           2.7010            0.8500     False
+2026-12-06T18:08:59.787-05:00 |       0.0500    1.2000          41           20                                2            1.0438           2.7010            0.8500     False
+2026-12-06T18:08:59.787-05:00 |       0.0500    1.5000          14           14                                2            0.8051           3.0040            0.7857     False
+2026-12-06T18:08:59.787-05:00 |       0.0800    1.0000          46           20                                2            1.5241           2.6913            0.8000     False
+2026-12-06T18:08:59.787-05:00 |       0.0800    1.2000          20           20                                2            1.5241           2.6913            0.8000     False
+2026-12-06T18:08:59.787-05:00 |       0.0800    1.5000           2            2                                0            0.8444           2.8547            0.5000     False
+2026-12-06T18:08:59.815-05:00 | selected min_support=0.03, min_lift=1.5; wrote locked_params.json
+[exit code 0]
+
+$ <python>\python.exe analysis/experiment.py test --evidence-dir data/interim/cold_start/repro/week11 --locked data/interim/cold_start/repro/locked_params.json --transactions data/interim/cold_start/repro/transactions.csv
+2026-12-06T18:09:01.437-05:00 | stage test; argv: test --evidence-dir data/interim/cold_start/repro/week11 --locked data/interim/cold_start/repro/locked_params.json --transactions data/interim/cold_start/repro/transactions.csv
+2026-12-06T18:09:01.476-05:00 | python 3.14.3 on Windows-10-10.0.19045-SP0; pandas 3.0.6; numpy 2.4.4; scipy 1.17.1; mlxtend 0.25.0
+2026-12-06T18:09:01.476-05:00 | PostgreSQL server_version 16.15; database ped_cold_real
+2026-12-06T18:09:01.476-05:00 | git commit ae14a50913898251d4c2ec2e181ab6a0b295b325; dirty=True; config experiment_config.json sha256 26ecf2041b4f42e44d2bedd8aa757e7c24be48567093fc3ee07274b81faf3909
+2026-12-06T18:09:02.607-05:00 | transactions transactions.csv sha256 1894047c890e50264c05abc8c922feec88a7898c5790300240c2c6c4bc3f4069 (3053 rows); locked params: min_support 0.03, min_lift 1.5, K 20, locked at commit ae14a50913898251d4c2ec2e181ab6a0b295b325
+2026-12-06T18:09:02.607-05:00 | seeds: bootstrap 20262024 (B=1000), permutation 20262025 (N=500)
+2026-12-06T18:09:02.612-05:00 | fit [2020, 2021, 2022, 2023]: 2531 rows; test 2024 (Annual Report File (provisional)): 522 rows
+2026-12-06T18:09:02.842-05:00 | patterns passing on the fit years: 28; expected_by_construction: 2; roadway list: 26; expected_by_construction among the primary top-20: 2
+2026-12-06T18:09:02.962-05:00 | results K=20 (evaluated 20): MAE_pp candidate 0.821 [0.655, 1.520], baseline 2.569 [2.036, 3.241], difference -1.748 [-2.359, -0.627]; replication 0.850 [0.600, 0.900]; coverage 0.454 [0.414, 0.495]; Spearman 0.919; bias candidate 0.369, baseline -2.569
+2026-12-06T18:09:03.038-05:00 | results K=10 (evaluated 10): MAE_pp candidate 0.804 [0.558, 1.528], baseline 3.021 [2.287, 3.883], difference -2.217 [-3.123, -0.861]; replication 0.900 [0.500, 0.900]; coverage 0.213 [0.181, 0.247]; Spearman 0.867; bias candidate 0.505, baseline -3.021
+2026-12-06T18:09:03.151-05:00 | roadway_topk K=20 (evaluated 20): MAE_pp candidate 0.837 [0.665, 1.510], baseline 2.217 [1.745, 2.872], difference -1.380 [-1.982, -0.371]; replication 0.800 [0.550, 0.900]; coverage 0.464 [0.424, 0.508]; Spearman 0.905; bias candidate 0.462, baseline -2.217
+2026-12-06T18:09:03.226-05:00 | roadway_topk K=10 (evaluated 10): MAE_pp candidate 0.785 [0.523, 1.599], baseline 2.698 [1.932, 3.552], difference -1.913 [-2.800, -0.439]; replication 0.900 [0.500, 0.900]; coverage 0.203 [0.172, 0.237]; Spearman 0.867; bias candidate 0.486, baseline -2.698
+2026-12-06T18:09:07.131-05:00 |   permutation 50/500: 3.9 s
+2026-12-06T18:09:11.177-05:00 |   permutation 100/500: 8.0 s
+2026-12-06T18:09:15.371-05:00 |   permutation 150/500: 12.1 s
+2026-12-06T18:09:19.280-05:00 |   permutation 200/500: 16.1 s
+2026-12-06T18:09:23.191-05:00 |   permutation 250/500: 20.0 s
+2026-12-06T18:09:27.091-05:00 |   permutation 300/500: 23.9 s
+2026-12-06T18:09:31.244-05:00 |   permutation 350/500: 28.0 s
+2026-12-06T18:09:35.076-05:00 |   permutation 400/500: 31.8 s
+2026-12-06T18:09:38.861-05:00 |   permutation 450/500: 35.6 s
+2026-12-06T18:09:42.666-05:00 |   permutation 500/500: 39.4 s
+2026-12-06T18:09:42.674-05:00 | permutation null (500 resamples, 39.4 s):
+2026-12-06T18:09:42.674-05:00 |        statistic  observed  null_mean  null_p95  null_percentile_of_observed  count_null_ge_observed  n_resamples  p_value_one_sided
+2026-12-06T18:09:42.674-05:00 |       n_patterns   28.0000     0.0020    0.0000                     100.0000                       0          500             0.0020
+2026-12-06T18:09:42.674-05:00 |         max_lift    5.8860     1.5214    1.5214                       0.2000                       0          500             0.0020
+2026-12-06T18:09:42.674-05:00 | replication_rate    0.8500     0.1043    0.2000                     100.0000                       0          500             0.0020
+2026-12-06T18:09:42.894-05:00 | primary: county group 'five most populous' (233 test rows): MAE_pp candidate 1.940, baseline 2.230
+2026-12-06T18:09:42.961-05:00 | primary: county group 'other counties' (289 test rows): MAE_pp candidate 1.326, baseline 3.311
+2026-12-06T18:09:43.015-05:00 | primary: alcohol sensitivity: 253 of 522 test rows 'no alcohol reported'; alcohol unknown share 0.441 (not a clean split)
+2026-12-06T18:09:43.239-05:00 | roadway: county group 'five most populous' (233 test rows): MAE_pp candidate 2.114, baseline 1.846
+2026-12-06T18:09:43.309-05:00 | roadway: county group 'other counties' (289 test rows): MAE_pp candidate 1.244, baseline 3.095
+2026-12-06T18:09:43.367-05:00 | roadway: alcohol sensitivity: 253 of 522 test rows 'no alcohol reported'; alcohol unknown share 0.441 (not a clean split)
+2026-12-06T18:09:43.431-05:00 | worst candidate residuals:
+2026-12-06T18:09:43.431-05:00 |  worst_rank  rank                                                                                                              itemset  residual_candidate_pp  residual_baseline_pp
+2026-12-06T18:09:43.431-05:00 |           1    10                                                                            speed_bin=30 mph or less & light=daylight                 -1.496                -4.318
+2026-12-06T18:09:43.431-05:00 |           2    11                                                                           light=daylight & time_of_day=morning (6-9)                 -1.492                -3.659
+2026-12-06T18:09:43.431-05:00 |           3    15 speed_bin=45-50 mph & light=dark, not lighted & crossing_location=not at intersection & time_of_day=late night (0-5)                  1.224                -0.578
+2026-12-06T18:09:43.431-05:00 |           4    16                     road_class=principal arterial & speed_bin=55 mph or more & crossing_location=not at intersection                  1.216                -1.691
+2026-12-06T18:09:43.431-05:00 |           5    17                             light=dark, lighted & crossing_location=intersection-related & time_of_day=night (20-23)                  1.093                -0.305
+2026-12-06T18:09:43.431-05:00 | patterns where the baseline beats the candidate: 2
+2026-12-06T18:09:43.595-05:00 | test finished in 41.0 s; outputs in data\interim\cold_start\repro\week11
+[exit code 0]
+

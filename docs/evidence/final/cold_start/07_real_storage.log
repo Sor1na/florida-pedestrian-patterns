@@ -1,0 +1,212 @@
+$ psql -X -d ped_cold_real -f tools/measure_storage_and_queries.sql
+Timing is off.
+                           version                           
+-------------------------------------------------------------
+ PostgreSQL 16.15, compiled by Visual C++ build 1944, 64-bit
+
+   database    | size_on_disk |  bytes   
+---------------+--------------+----------
+ ped_cold_real | 13 MB        | 13220887
+
+       table       | rows | table_size | index_size |  total  
+-------------------+------+------------+------------+---------
+ crash             | 3690 | 744 kB     | 280 kB     | 1024 kB
+ pedestrian        | 3736 | 416 kB     | 496 kB     | 912 kB
+ ped_crash_type    | 3736 | 416 kB     | 336 kB     | 752 kB
+ vehicle           | 4200 | 400 kB     | 280 kB     | 680 kB
+ county_population |  335 | 64 kB      | 40 kB      | 104 kB
+ validation_result |  188 | 56 kB      | 48 kB      | 104 kB
+ etl_log           |  198 | 64 kB      | 32 kB      | 96 kB
+ data_dictionary   |  148 | 56 kB      | 16 kB      | 72 kB
+ pbcat_type        |   55 | 16 kB      | 48 kB      | 64 kB
+ source_file       |   12 | 16 kB      | 32 kB      | 48 kB
+ county            |   67 | 16 kB      | 32 kB      | 48 kB
+ pbcat_group       |   16 | 16 kB      | 32 kB      | 48 kB
+ code_lookup       |   98 | 16 kB      | 24 kB      | 40 kB
+ etl_run           |    2 | 16 kB      | 16 kB      | 32 kB
+ block_group       |    0 | 8192 bytes | 16 kB      | 24 kB
+ rejected_record   |    0 | 8192 bytes | 8192 bytes | 16 kB
+
+ runs | etl_log_rows | validation_rows | source_file_rows | rejected_rows 
+------+--------------+-----------------+------------------+---------------
+    2 |          198 |             188 |               12 |             0
+
+
+--- v_ped_transactions: full scan (what the mining step reads) ---
+                                                                                QUERY PLAN                                                                                
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Hash Left Join  (cost=560.97..1298.95 rows=3050 width=465) (actual time=4.013..11.900 rows=3053 loops=1)
+   Hash Cond: (c.geoid10 = bg.geoid10)
+   Buffers: shared hit=264
+   ->  Hash Left Join  (cost=533.65..745.12 rows=3050 width=105) (actual time=3.946..8.899 rows=3053 loops=1)
+         Hash Cond: ((p.year = v.year) AND (p.st_case = v.st_case) AND (p.str_veh = v.veh_no))
+         Buffers: shared hit=264
+         ->  Hash Join  (cost=372.15..559.60 rows=3050 width=101) (actual time=2.790..6.813 rows=3053 loops=1)
+               Hash Cond: (c.county = co.county_fips)
+               Buffers: shared hit=218
+               ->  Hash Left Join  (cost=369.64..548.58 rows=3050 width=94) (actual time=2.761..6.142 rows=3053 loops=1)
+                     Hash Cond: (t.pedctype = pt.pedctype)
+                     Buffers: shared hit=217
+                     ->  Hash Left Join  (cost=348.61..485.61 rows=3050 width=64) (actual time=2.692..5.286 rows=3053 loops=1)
+                           Hash Cond: ((p.year = t.year) AND (p.st_case = t.st_case) AND (p.veh_no = t.veh_no) AND (p.per_no = t.per_no))
+                           Buffers: shared hit=184
+                           ->  Hash Join  (cost=188.53..293.50 rows=3050 width=60) (actual time=1.560..3.028 rows=3053 loops=1)
+                                 Hash Cond: ((p.year = c.year) AND (p.st_case = c.st_case))
+                                 Buffers: shared hit=136
+                                 ->  Seq Scan on pedestrian p  (cost=0.00..85.36 rows=3736 width=16) (actual time=0.015..0.259 rows=3736 loops=1)
+                                       Buffers: shared hit=48
+                                 ->  Hash  (cost=143.35..143.35 rows=3012 width=50) (actual time=1.526..1.527 rows=3026 loops=1)
+                                       Buckets: 4096  Batches: 1  Memory Usage: 210kB
+                                       Buffers: shared hit=88
+                                       ->  Seq Scan on crash c  (cost=0.00..143.35 rows=3012 width=50) (actual time=0.092..0.974 rows=3026 loops=1)
+                                             Filter: ((func_sys <> ALL ('{1,2}'::integer[])) AND (rur_urb = 2))
+                                             Rows Removed by Filter: 664
+                                             Buffers: shared hit=88
+                           ->  Hash  (cost=85.36..85.36 rows=3736 width=16) (actual time=1.113..1.113 rows=3736 loops=1)
+                                 Buckets: 4096  Batches: 1  Memory Usage: 215kB
+                                 Buffers: shared hit=48
+                                 ->  Seq Scan on ped_crash_type t  (cost=0.00..85.36 rows=3736 width=16) (actual time=0.015..0.472 rows=3736 loops=1)
+                                       Buffers: shared hit=48
+                     ->  Hash  (cost=20.34..20.34 rows=55 width=34) (actual time=0.065..0.065 rows=55 loops=1)
+                           Buckets: 1024  Batches: 1  Memory Usage: 12kB
+                           Buffers: shared hit=33
+                           ->  Nested Loop Left Join  (cost=0.16..20.34 rows=55 width=34) (actual time=0.022..0.056 rows=55 loops=1)
+                                 Buffers: shared hit=33
+                                 ->  Seq Scan on pbcat_type pt  (cost=0.00..1.55 rows=55 width=4) (actual time=0.007..0.010 rows=55 loops=1)
+                                       Buffers: shared hit=1
+                                 ->  Memoize  (cost=0.16..1.05 rows=1 width=34) (actual time=0.001..0.001 rows=1 loops=55)
+                                       Cache Key: pt.pedcgp
+                                       Cache Mode: logical
+                                       Hits: 39  Misses: 16  Evictions: 0  Overflows: 0  Memory Usage: 2kB
+                                       Buffers: shared hit=32
+                                       ->  Index Scan using pbcat_group_pk on pbcat_group g  (cost=0.15..1.04 rows=1 width=34) (actual time=0.001..0.001 rows=1 loops=16)
+                                             Index Cond: (pedcgp = pt.pedcgp)
+                                             Buffers: shared hit=32
+               ->  Hash  (cost=1.67..1.67 rows=67 width=9) (actual time=0.025..0.025 rows=67 loops=1)
+                     Buckets: 1024  Batches: 1  Memory Usage: 11kB
+                     Buffers: shared hit=1
+                     ->  Seq Scan on county co  (cost=0.00..1.67 rows=67 width=9) (actual time=0.011..0.016 rows=67 loops=1)
+                           Buffers: shared hit=1
+         ->  Hash  (cost=88.00..88.00 rows=4200 width=14) (actual time=1.123..1.124 rows=4200 loops=1)
+               Buckets: 8192  Batches: 1  Memory Usage: 253kB
+               Buffers: shared hit=46
+               ->  Seq Scan on vehicle v  (cost=0.00..88.00 rows=4200 width=14) (actual time=0.013..0.470 rows=4200 loops=1)
+                     Buffers: shared hit=46
+   ->  Hash  (cost=17.70..17.70 rows=770 width=44) (actual time=0.006..0.006 rows=0 loops=1)
+         Buckets: 1024  Batches: 1  Memory Usage: 8kB
+         ->  Seq Scan on block_group bg  (cost=0.00..17.70 rows=770 width=44) (actual time=0.005..0.005 rows=0 loops=1)
+ Planning:
+   Buffers: shared hit=474
+ Planning Time: 3.635 ms
+ Execution Time: 12.285 ms
+
+
+--- v_county_rate: 67 county rates (Objective 3) ---
+                                                                     QUERY PLAN                                                                     
+----------------------------------------------------------------------------------------------------------------------------------------------------
+ Hash Left Join  (cost=346.04..349.09 rows=67 width=74) (actual time=2.607..2.661 rows=67 loops=1)
+   Hash Cond: (co.county_fips = pop.county_fips)
+   Buffers: shared hit=141
+   ->  Hash Left Join  (cost=334.00..335.86 rows=67 width=25) (actual time=2.485..2.501 rows=67 loops=1)
+         Hash Cond: (co.county_fips = d.county_fips)
+         Buffers: shared hit=137
+         ->  Seq Scan on county co  (cost=0.00..1.67 rows=67 width=9) (actual time=0.008..0.010 rows=67 loops=1)
+               Buffers: shared hit=1
+         ->  Hash  (cost=333.20..333.20 rows=64 width=18) (actual time=2.467..2.468 rows=64 loops=1)
+               Buckets: 1024  Batches: 1  Memory Usage: 12kB
+               Buffers: shared hit=136
+               ->  Subquery Scan on d  (cost=331.92..333.20 rows=64 width=18) (actual time=2.445..2.457 rows=64 loops=1)
+                     Buffers: shared hit=136
+                     ->  HashAggregate  (cost=331.92..332.56 rows=64 width=18) (actual time=2.443..2.451 rows=64 loops=1)
+                           Group Key: c.county
+                           Batches: 1  Memory Usage: 24kB
+                           Buffers: shared hit=136
+                           ->  Hash Join  (cost=180.25..285.22 rows=3736 width=6) (actual time=0.909..1.853 rows=3736 loops=1)
+                                 Hash Cond: ((p.year = c.year) AND (p.st_case = c.st_case))
+                                 Buffers: shared hit=136
+                                 ->  Seq Scan on pedestrian p  (cost=0.00..85.36 rows=3736 width=6) (actual time=0.013..0.187 rows=3736 loops=1)
+                                       Buffers: shared hit=48
+                                 ->  Hash  (cost=124.90..124.90 rows=3690 width=12) (actual time=0.880..0.881 rows=3690 loops=1)
+                                       Buckets: 4096  Batches: 1  Memory Usage: 191kB
+                                       Buffers: shared hit=88
+                                       ->  Seq Scan on crash c  (cost=0.00..124.90 rows=3690 width=12) (actual time=0.019..0.413 rows=3690 loops=1)
+                                             Buffers: shared hit=88
+   ->  Hash  (cost=11.20..11.20 rows=67 width=18) (actual time=0.100..0.100 rows=67 loops=1)
+         Buckets: 1024  Batches: 1  Memory Usage: 12kB
+         Buffers: shared hit=4
+         ->  Subquery Scan on pop  (cost=9.86..11.20 rows=67 width=18) (actual time=0.077..0.088 rows=67 loops=1)
+               Buffers: shared hit=4
+               ->  HashAggregate  (cost=9.86..10.53 rows=67 width=18) (actual time=0.077..0.084 rows=67 loops=1)
+                     Group Key: county_population.county_fips
+                     Batches: 1  Memory Usage: 24kB
+                     Buffers: shared hit=4
+                     ->  Seq Scan on county_population  (cost=0.00..7.35 rows=335 width=6) (actual time=0.005..0.020 rows=335 loops=1)
+                           Buffers: shared hit=4
+ Planning:
+   Buffers: shared hit=43
+ Planning Time: 0.412 ms
+ Execution Time: 2.761 ms
+
+
+--- v_dash_pattern_county: what the dashboard role reads ---
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       QUERY PLAN                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ HashAggregate  (cost=964.28..1215.90 rows=3050 width=177) (actual time=9.705..10.001 rows=1889 loops=1)
+   Group Key: c.county, co.name, CASE c.func_sys WHEN 3 THEN 'principal arterial'::text WHEN 4 THEN 'minor arterial'::text WHEN 5 THEN 'collector'::text WHEN 6 THEN 'collector'::text WHEN 7 THEN 'local road'::text ELSE 'unknown'::text END, CASE WHEN ((v.vspd_lim IS NULL) OR (v.vspd_lim = ANY ('{98,99}'::integer[]))) THEN 'unknown'::text WHEN (v.vspd_lim = 0) THEN 'no statutory limit'::text WHEN (v.vspd_lim <= 30) THEN '30 mph or less'::text WHEN (v.vspd_lim <= 40) THEN '35-40 mph'::text WHEN (v.vspd_lim <= 50) THEN '45-50 mph'::text ELSE '55 mph or more'::text END, CASE c.lgt_cond WHEN 1 THEN 'daylight'::text WHEN 2 THEN 'dark, not lighted'::text WHEN 3 THEN 'dark, lighted'::text WHEN 4 THEN 'dawn or dusk'::text WHEN 5 THEN 'dawn or dusk'::text WHEN 6 THEN 'dark, lighting unknown'::text ELSE 'unknown'::text END, CASE t.pedloc WHEN 1 THEN 'at intersection'::text WHEN 2 THEN 'intersection-related'::text WHEN 3 THEN 'not at intersection'::text WHEN 4 THEN 'non-trafficway'::text ELSE 'unknown'::text END, CASE WHEN (c.hour = 99) THEN 'unknown'::text WHEN ((c.hour >= 6) AND (c.hour <= 9)) THEN 'morning (6-9)'::text WHEN ((c.hour >= 10) AND (c.hour <= 15)) THEN 'midday (10-15)'::text WHEN ((c.hour >= 16) AND (c.hour <= 19)) THEN 'evening (16-19)'::text WHEN ((c.hour >= 20) AND (c.hour <= 23)) THEN 'night (20-23)'::text ELSE 'late night (0-5)'::text END
+   Batches: 1  Memory Usage: 625kB
+   Buffers: shared hit=231
+   ->  Hash Left Join  (cost=512.62..903.28 rows=3050 width=169) (actual time=3.140..7.808 rows=3053 loops=1)
+         Hash Cond: ((p.year = t.year) AND (p.st_case = t.st_case) AND (p.veh_no = t.veh_no) AND (p.per_no = t.per_no))
+         Buffers: shared hit=231
+         ->  Hash Left Join  (cost=352.54..490.05 rows=3050 width=27) (actual time=2.149..4.859 rows=3053 loops=1)
+               Hash Cond: ((p.year = v.year) AND (p.st_case = v.st_case) AND (p.str_veh = v.veh_no))
+               Buffers: shared hit=183
+               ->  Hash Join  (cost=191.04..304.53 rows=3050 width=27) (actual time=1.202..3.090 rows=3053 loops=1)
+                     Hash Cond: (c.county = co.county_fips)
+                     Buffers: shared hit=137
+                     ->  Hash Join  (cost=188.53..293.50 rows=3050 width=20) (actual time=1.174..2.528 rows=3053 loops=1)
+                           Hash Cond: ((p.year = c.year) AND (p.st_case = c.st_case))
+                           Buffers: shared hit=136
+                           ->  Seq Scan on pedestrian p  (cost=0.00..85.36 rows=3736 width=12) (actual time=0.010..0.266 rows=3736 loops=1)
+                                 Buffers: shared hit=48
+                           ->  Hash  (cost=143.35..143.35 rows=3012 width=46) (actual time=1.150..1.150 rows=3026 loops=1)
+                                 Buckets: 4096  Batches: 1  Memory Usage: 174kB
+                                 Buffers: shared hit=88
+                                 ->  Seq Scan on crash c  (cost=0.00..143.35 rows=3012 width=46) (actual time=0.016..0.682 rows=3026 loops=1)
+                                       Filter: ((func_sys <> ALL ('{1,2}'::integer[])) AND (rur_urb = 2))
+                                       Rows Removed by Filter: 664
+                                       Buffers: shared hit=88
+                     ->  Hash  (cost=1.67..1.67 rows=67 width=9) (actual time=0.021..0.021 rows=67 loops=1)
+                           Buckets: 1024  Batches: 1  Memory Usage: 11kB
+                           Buffers: shared hit=1
+                           ->  Seq Scan on county co  (cost=0.00..1.67 rows=67 width=9) (actual time=0.008..0.013 rows=67 loops=1)
+                                 Buffers: shared hit=1
+               ->  Hash  (cost=88.00..88.00 rows=4200 width=10) (actual time=0.919..0.919 rows=4200 loops=1)
+                     Buckets: 8192  Batches: 1  Memory Usage: 237kB
+                     Buffers: shared hit=46
+                     ->  Seq Scan on vehicle v  (cost=0.00..88.00 rows=4200 width=10) (actual time=0.012..0.388 rows=4200 loops=1)
+                           Buffers: shared hit=46
+         ->  Hash  (cost=85.36..85.36 rows=3736 width=14) (actual time=0.976..0.976 rows=3736 loops=1)
+               Buckets: 4096  Batches: 1  Memory Usage: 200kB
+               Buffers: shared hit=48
+               ->  Seq Scan on ped_crash_type t  (cost=0.00..85.36 rows=3736 width=14) (actual time=0.013..0.417 rows=3736 loops=1)
+                     Buffers: shared hit=48
+ Planning:
+   Buffers: shared hit=40
+ Planning Time: 1.176 ms
+ Execution Time: 10.336 ms
+
+
+--- fingerprint of every stored data row (what preflight and finalize compute) ---
+                                                        QUERY PLAN                                                        
+--------------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=344.40..344.42 rows=1 width=32) (actual time=6.229..6.230 rows=1 loops=1)
+   ->  Sort  (cost=307.04..316.38 rows=3736 width=46) (actual time=5.372..5.475 rows=3736 loops=1)
+         Sort Key: ((t.*)::text)
+         Sort Method: quicksort  Memory: 476kB
+         ->  Seq Scan on pedestrian t  (cost=0.00..85.36 rows=3736 width=46) (actual time=0.027..4.754 rows=3736 loops=1)
+ Planning Time: 0.089 ms
+ Execution Time: 6.350 ms
+
+[exit code 0]
+

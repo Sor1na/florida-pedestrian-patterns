@@ -13,7 +13,7 @@ For whoever runs, checks or extends this project next: what state it is in, what
 | Experiment (prepare, tune, test) | complete; the held-out year was read once | fifteen result tables reproduced identically in the cold-start test |
 | Dashboard (nine views) | built from the Week 12 design | `tests/check_dashboard_spec.py`, `tests/check_dashboard_build.py` |
 | Report, executive summary, documentation | final | [`DELIVERABLES.md`](DELIVERABLES.md) |
-| Continuous integration | green on synthetic inputs | `.github/workflows/ci.yml` |
+| Continuous integration | green on synthetic inputs for everything up to Week 13; the three steps added with this package (dashboard build and check, security check, inventory check) passed on the author's machine and first run on GitHub when the package is pushed | `.github/workflows/ci.yml` |
 
 The system is a single-machine, single-user, run-on-demand tool. Nothing is deployed, scheduled or hosted, and nothing depends on a paid service or an account.
 
@@ -73,6 +73,7 @@ Ordered by how much they limit what the results can be used for.
 - **Pins, not trust.** Inputs are pinned by SHA-256; expected totals are in `pipeline/expected_counts.csv`; experiment settings are in one committed JSON file whose hash is in every log.
 - **Nothing is fixed by hand.** A rejected record changes a rule or a source file in a reviewed commit; it is never patched in the database.
 - **Binning lives in views.** Changing a bin is one line in `sql/04_views.sql` and needs no reload — and, after this project's test, it needs a written reason.
+- **The inventory is part of every commit.** `docs/evidence/final/deliverable_inventory.csv` lists every tracked file with its SHA-256, and CI fails when it is stale. Before committing: `git add -A`, then `python tools/deliverable_inventory.py`, then `git add` the CSV.
 - **Documents are Markdown, PDFs are generated** (`python tools/md_to_pdf.py docs/<name>.md`). Edit the `.md`, regenerate the `.pdf`, commit both.
 - **Texts in views are specifications.** `dashboard/views.csv` and `limitations.csv` are checked against the built page; change the CSV and the page together.
 

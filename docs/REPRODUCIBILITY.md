@@ -59,7 +59,7 @@ python tools/cold_start.py --real
 
 **Evidence.** [`evidence/final/cold_start/SUMMARY.md`](evidence/final/cold_start/SUMMARY.md) (environment, one row per step, one row per comparison), [`comparison.csv`](evidence/final/cold_start/comparison.csv) (the committed and the reproduced value side by side), and one log per step. Paths of the machine are replaced by `<repo>`, `<python>` and `<home>`; the real-data logs are written with `--redact-keys`.
 
-**Result.** Every step ran, and every comparison is `identical`. In particular:
+**Result.** All 19 steps ran, and all 75 comparisons are `identical` (26 on synthetic inputs, 49 on the real files). The test ran on commit `ae14a50`; the commits after it add this evidence and documents and change no code, input or result file. In particular:
 
 | What | Committed | Reproduced on 2026-12-06 |
 |---|---|---|
@@ -85,11 +85,11 @@ The committed pipeline evidence on synthetic inputs (Weeks 7–8) was produced o
 
 ## 4. Measurements that replace the Week 9 estimates
 
-The Week 9 architecture memo labelled four figures as estimates. Three are now measured on the real load (PostgreSQL 16.15, Windows 10; [`evidence/final/cold_start/07_real_storage.log`](evidence/final/cold_start/07_real_storage.log)):
+The Week 9 architecture memo labelled four figures as estimates. Three are now measured on the real load, after the run and the rerun of the cold start (PostgreSQL 16.15, Windows 10; [`evidence/final/cold_start/07_real_storage.log`](evidence/final/cold_start/07_real_storage.log)):
 
 | Quantity | Week 9 estimate | Measured |
 |---|---|---|
-| Database on disk after one load | under 10 MB added by data and indexes | 11.5 MB in total, of which the built schema with seeds is 9.1 MB; the four data tables with their indexes are 1.8 MB (crash 552 kB, pedestrian 496 kB, typing 424 kB, vehicle 360 kB) |
+| Database on disk | under 10 MB added by data and indexes | 13 MB in total after a run and a rerun, most of it the built schema, its seeds and the system catalogs; the four data tables with their indexes are 3.4 MB (crash 1,024 kB, pedestrian 912 kB, typing 752 kB, vehicle 680 kB). About half of that is the row versions the rerun replaced, which PostgreSQL reclaims at the next vacuum: after a single load the same four tables measured 1.8 MB (a separate measurement, not in the log) |
 | Full scan of `v_ped_transactions` (3,053 rows, five joins) | under 50 ms | about 12 ms |
 | Peak memory of `pipeline/etl.py run` | 0.3–0.6 GB | **about 1.2 GB** (peak working set of the Python process, read from the operating system while the run was in progress). The estimate was low by a factor of two: whole national CSV members are parsed before the Florida filter. It does not change the architecture decision; it is listed as known issue 7. |
 | EPA block-group join | 1–3 minutes | not measured: the join was not built |

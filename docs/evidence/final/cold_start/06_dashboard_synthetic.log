@@ -1,0 +1,207 @@
+$ <python>\python.exe dashboard/build_dashboard.py --profile db --evidence-dir docs/evidence/week11_synthetic --out data/interim/cold_start/dashboard_synthetic
+database ped_cold_week7; evidence docs/evidence/week11_synthetic; yearly totals from database (pedestrian joined to crash, counts per year)
+wrote <repo>\data\interim\cold_start\dashboard_synthetic\index.html (504,958 bytes) and 9 tables in <repo>\data\interim\cold_start\dashboard_synthetic\data
+texts equal to the design wording: 8 of 32; differ: C1.title, C1.alt, C1.annotation, C2.alt, C2.annotation, C3.alt, C3.annotation, F1.title, F1.alt, F1.annotation, F2.title, F2.alt, F2.annotation, F3.title, F3.alt, F3.annotation, F4.title, F4.alt, F4.annotation, L3, L4, L5, L6, L8
+[exit code 0]
+
+$ <python>\python.exe tests/check_dashboard_build.py --dir data/interim/cold_start/dashboard_synthetic --evidence-dir docs/evidence/week11_synthetic
+0. Files
+  PASS  index.html exists in <repo>\data\interim\cold_start\dashboard_synthetic
+  PASS  data/build_manifest.json exists
+   built from database ped_cold_week7, evidence docs/evidence/week11_synthetic; checking against <repo>\docs\evidence\week11_synthetic
+1. No network requests
+  PASS  no script, link, img, iframe or media element loads a remote URL
+  PASS  the stylesheet imports nothing and loads no remote url()
+  PASS  the script makes no fetch, XMLHttpRequest, WebSocket, beacon or dynamic import
+  PASS  one inline script, no external script
+  PASS  no external stylesheet
+2. Nine views in the designed order, each complete
+  PASS  views in order ['C1', 'C2', 'C3', 'F1', 'F2', 'F3', 'F4', 'A1', 'A2']
+  PASS  stage headings run context -> finding -> action (['context', 'finding', 'action'])
+  PASS  C1 has an h3 sentence title
+  PASS  C1 has a non-empty alternative-text paragraph
+  PASS  C1 chart follows its finding paragraph
+  PASS  C1 chart is one tab stop (role group) named by its title and described by the paragraph
+  PASS  C1 has an annotation
+  PASS  C1 has a table with a caption and scoped th headers
+  PASS  C1 has a Download CSV button for c1_deaths_by_year.csv
+  PASS  C1 carries limitation blocks ['L3', 'L6'] beside it (found ['L3', 'L6'])
+  PASS  C1 has the short source line
+  PASS  C2 has an h3 sentence title
+  PASS  C2 has a non-empty alternative-text paragraph
+  PASS  C2 chart follows its finding paragraph
+  PASS  C2 chart is one tab stop (role group) named by its title and described by the paragraph
+  PASS  C2 has an annotation
+  PASS  C2 has a table with a caption and scoped th headers
+  PASS  C2 has a Download CSV button for c2_county_rates.csv
+  PASS  C2 carries limitation blocks ['L6', 'L7'] beside it (found ['L6', 'L7'])
+  PASS  C2 has the short source line
+  PASS  C3 has an h3 sentence title
+  PASS  C3 has a non-empty alternative-text paragraph
+  PASS  C3 chart follows its finding paragraph
+  PASS  C3 chart is one tab stop (role group) named by its title and described by the paragraph
+  PASS  C3 has an annotation
+  PASS  C3 has a table with a caption and scoped th headers
+  PASS  C3 has a Download CSV button for c3_single_conditions.csv
+  PASS  C3 carries limitation blocks ['L5'] beside it (found ['L5'])
+  PASS  C3 has the short source line
+  PASS  F1 has an h3 sentence title
+  PASS  F1 has a non-empty alternative-text paragraph
+  PASS  F1 chart follows its finding paragraph
+  PASS  F1 chart is one tab stop (role group) named by its title and described by the paragraph
+  PASS  F1 has an annotation
+  PASS  F1 has a table with a caption and scoped th headers
+  PASS  F1 has a Download CSV button for f1_patterns.csv
+  PASS  F1 carries limitation blocks ['L1', 'L3', 'L4', 'L8'] beside it (found ['L1', 'L3', 'L4', 'L8'])
+  PASS  F1 has the short source line
+  PASS  F2 has an h3 sentence title
+  PASS  F2 has a non-empty alternative-text paragraph
+  PASS  F2 chart follows its finding paragraph
+  PASS  F2 chart is one tab stop (role group) named by its title and described by the paragraph
+  PASS  F2 has an annotation
+  PASS  F2 has a table with a caption and scoped th headers
+  PASS  F2 has a Download CSV button for f2_trust.csv
+  PASS  F2 carries limitation blocks ['L3', 'L9'] beside it (found ['L3', 'L9'])
+  PASS  F2 has the short source line
+  PASS  F3 has an h3 sentence title
+  PASS  F3 has a non-empty alternative-text paragraph
+  PASS  F3 chart follows its finding paragraph
+  PASS  F3 chart is one tab stop (role group) named by its title and described by the paragraph
+  PASS  F3 has an annotation
+  PASS  F3 has a table with a caption and scoped th headers
+  PASS  F3 has a Download CSV button for f3_stability.csv
+  PASS  F3 carries limitation blocks ['L3'] beside it (found ['L3'])
+  PASS  F3 has the short source line
+  PASS  F4 has an h3 sentence title
+  PASS  F4 has a non-empty alternative-text paragraph
+  PASS  F4 chart follows its finding paragraph
+  PASS  F4 chart is one tab stop (role group) named by its title and described by the paragraph
+  PASS  F4 has an annotation
+  PASS  F4 has a table with a caption and scoped th headers
+  PASS  F4 has a Download CSV button for f4_county_groups.csv
+  PASS  F4 carries limitation blocks ['L4'] beside it (found ['L4'])
+  PASS  F4 has the short source line
+  PASS  A1 has an h3 sentence title
+  PASS  A1 has a non-empty alternative-text paragraph
+  PASS  A1 chart follows its finding paragraph
+  PASS  A1 chart is one tab stop (role group) named by its title and described by the paragraph
+  PASS  A1 has an annotation
+  PASS  A1 has a table with a caption and scoped th headers
+  PASS  A1 has a Download CSV button for a1_county_by_pattern.csv
+  PASS  A1 carries limitation blocks ['L1', 'L7'] beside it (found ['L1', 'L7'])
+  PASS  A1 has the short source line
+  PASS  A2 has an h3 sentence title
+  PASS  A2 has a non-empty alternative-text paragraph
+  PASS  A2 has an annotation
+  PASS  A2 has a table with a caption and scoped th headers
+  PASS  A2 has a Download CSV button for a2_countermeasures.csv
+  PASS  A2 carries limitation blocks ['L1', 'L2'] beside it (found ['L1', 'L2'])
+  PASS  A2 has the short source line
+3. Limitation text
+  PASS  L1 text has the design's wording (numbers masked)
+  PASS  L2 text has the design's wording (numbers masked)
+  PASS  L3 text has the design's wording (numbers masked)
+  PASS  L4 text has the design's wording (numbers masked)
+  PASS  L5 text has the design's wording (numbers masked)
+  PASS  L6 text has the design's wording (numbers masked)
+  PASS  L7 text has the design's wording (numbers masked)
+  PASS  L8 text has the design's wording (numbers masked)
+  PASS  L9 text has the design's wording (numbers masked)
+  PASS  L9 is also in the methods footer
+4. Colors only from the palette
+  PASS  every hex color in the page is a palette color (12 used)
+  PASS  no short hex, rgb() or hsl() colors
+  PASS  --series-1 = #2a78d6 (series 1)
+  PASS  --series-2 = #eb6834 (series 2)
+  PASS  --context = #898781 (context gray)
+  PASS  --ink = #0b0b0b (primary ink)
+  PASS  --ink-2 = #52514e (secondary ink)
+  PASS  --surface = #fcfcfb (surface)
+  PASS  --ramp-1..5 equal the map ramp
+  PASS  --heat-1..4 equal the heat-table ramp
+  PASS  color-scheme light, reduced-motion and print rules are declared
+  PASS  focus ring: 2 px primary ink with a 2 px offset
+5. Forbidden words absent from titles and alternative text
+  PASS  323 titles and alternative texts avoid ['most dangerous', 'risk', 'prevent', 'cause']
+6. Embedded data equal the files in data/
+  PASS  the page embeds exactly the 9 CSV files
+  PASS  embedded a1_county_by_pattern.csv is byte-identical
+  PASS  embedded a2_countermeasures.csv is byte-identical
+  PASS  embedded c1_deaths_by_year.csv is byte-identical
+  PASS  embedded c2_county_rates.csv is byte-identical
+  PASS  embedded c3_single_conditions.csv is byte-identical
+  PASS  embedded f1_patterns.csv is byte-identical
+  PASS  embedded f2_trust.csv is byte-identical
+  PASS  embedded f3_stability.csv is byte-identical
+  PASS  embedded f4_county_groups.csv is byte-identical
+  PASS  a1_county_by_pattern.csv has a units row for every column
+  PASS  a2_countermeasures.csv has a units row for every column
+  PASS  c1_deaths_by_year.csv has a units row for every column
+  PASS  c2_county_rates.csv has a units row for every column
+  PASS  c3_single_conditions.csv has a units row for every column
+  PASS  f1_patterns.csv has a units row for every column
+  PASS  f2_trust.csv has a units row for every column
+  PASS  f3_stability.csv has a units row for every column
+  PASS  f4_county_groups.csv has a units row for every column
+7. F1-F4 equal the evidence in docs\evidence\week11_synthetic
+  PASS  F1 primary: 20 patterns equal patterns_topk.csv (counts, shares, lifts, Wilson bounds, flags)
+  PASS  F1 primary: denominators 417 and 82 equal results_summary.json
+  PASS  F1 primary: rule-as-sentence uses the highest-confidence rule of patterns_rules.csv
+  PASS  F2 primary: errors, replication, Spearman, coverage and intervals equal results_summary.json[results]
+  PASS  F3 primary: yearly shares, lifts, counts and the all-years flag equal stability_by_year.csv
+  PASS  F4 primary: group shares, counts, lifts and predictions equal subgroup_county.csv
+  PASS  A1 primary: statewide counts 2020-2024 equal fit_count + obs_count of patterns_topk.csv
+  PASS  F1 roadway: 20 patterns equal patterns_topk_roadway.csv (counts, shares, lifts, Wilson bounds, flags)
+  PASS  F1 roadway: denominators 417 and 82 equal results_summary.json
+  PASS  F1 roadway: rule-as-sentence uses the highest-confidence rule of patterns_rules_roadway.csv
+  PASS  F2 roadway: errors, replication, Spearman, coverage and intervals equal results_summary.json[roadway_topk]
+  PASS  F3 roadway: yearly shares, lifts, counts and the all-years flag equal stability_by_year_roadway.csv
+  PASS  F4 roadway: group shares, counts, lifts and predictions equal subgroup_county_roadway.csv
+  PASS  A1 roadway: statewide counts 2020-2024 equal fit_count + obs_count of patterns_topk_roadway.csv
+  PASS  F2 permutation rows equal permutation_summary.csv
+  PASS  the static F1 table prints every share, interval and count of patterns_topk.csv
+  PASS  the F2 annotation quotes the list's error from results_summary.json
+  PASS  C1 in-scope counts agree with the experiment's fit and test rows
+8. Every share has its count; the under-20 guard holds
+  PASS  c3_single_conditions.csv: every share has its count
+  PASS  f1_patterns.csv: every share has its count
+  PASS  f4_county_groups.csv: every share has its count
+  PASS  a1_county_by_pattern.csv: every share has its count
+  PASS  f3_stability.csv: every share has its count
+  PASS  A1: no share or interval for the 60 areas under 20 in-scope deaths
+  PASS  A1: every other area has share = count / in-scope deaths
+  PASS  A1: the texts of every small area say 'too few to rank' and quote no share
+  PASS  C2: 67 counties, unstable exactly when fewer than 20 deaths
+9. No person-level field
+  PASS  no CSV column is a person-level field (91 distinct columns)
+  PASS  no key of the embedded data is a person-level field
+  PASS  no output mentions st_case, per_no, latitude, longitud, tway_id or veh_no
+10. Manifest hashes
+  PASS  data/a1_county_by_pattern.csv matches its SHA-256 in the manifest
+  PASS  data/a2_countermeasures.csv matches its SHA-256 in the manifest
+  PASS  data/c1_deaths_by_year.csv matches its SHA-256 in the manifest
+  PASS  data/c2_county_rates.csv matches its SHA-256 in the manifest
+  PASS  data/c3_single_conditions.csv matches its SHA-256 in the manifest
+  PASS  data/f1_patterns.csv matches its SHA-256 in the manifest
+  PASS  data/f2_trust.csv matches its SHA-256 in the manifest
+  PASS  data/f3_stability.csv matches its SHA-256 in the manifest
+  PASS  data/f4_county_groups.csv matches its SHA-256 in the manifest
+  PASS  index.html matches its SHA-256 in the manifest
+  PASS  the manifest lists every output
+  PASS  input docs/evidence/week11_synthetic/patterns_rules.csv is unchanged since the build
+  PASS  input docs/evidence/week11_synthetic/patterns_rules_roadway.csv is unchanged since the build
+  PASS  input docs/evidence/week11_synthetic/patterns_topk.csv is unchanged since the build
+  PASS  input docs/evidence/week11_synthetic/patterns_topk_roadway.csv is unchanged since the build
+  PASS  input docs/evidence/week11_synthetic/permutation_summary.csv is unchanged since the build
+  PASS  input docs/evidence/week11_synthetic/results_summary.json is unchanged since the build
+  PASS  input docs/evidence/week11_synthetic/sensitivity_alcohol.csv is unchanged since the build
+  PASS  input docs/evidence/week11_synthetic/stability_by_year.csv is unchanged since the build
+  PASS  input docs/evidence/week11_synthetic/stability_by_year_roadway.csv is unchanged since the build
+  PASS  input docs/evidence/week11_synthetic/subgroup_county.csv is unchanged since the build
+  PASS  input docs/evidence/week11_synthetic/subgroup_county_roadway.csv is unchanged since the build
+  PASS  input docs/evidence/week11_synthetic/unknown_share_by_year.csv is unchanged since the build
+
+183 checks: 183 passed, 0 failed.
+All checks passed: the built dashboard matches the design and the evidence.
+[exit code 0]
+

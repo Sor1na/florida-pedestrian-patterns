@@ -1,0 +1,12 @@
+$ <python>\python.exe pipeline/run_scenarios.py --synthetic --db ped_cold_week7
+wrote <repo>\docs\evidence\week7_synthetic\01_first_run.log
+wrote <repo>\docs\evidence\week7_synthetic\02_rerun_same_inputs.log
+wrote <repo>\docs\evidence\week7_synthetic\03_failure_tampered_file.log
+wrote <repo>\docs\evidence\week7_synthetic\04_failure_bad_records.log
+wrote <repo>\docs\evidence\week7_synthetic\05_interrupted_run.log
+wrote <repo>\docs\evidence\week7_synthetic\06_restart_after_interrupt.log
+wrote <repo>\docs\evidence\week7_synthetic\07_run_history.log
+per-run log files copied to <repo>\docs\evidence\week7_synthetic\runs
+scenario checks: 19 passed, 0 failed
+[exit code 0]
+
