@@ -1,0 +1,82 @@
+list,rank,itemset,county_group,group_deaths,deaths_with_pattern,share,wilson_low,wilson_high,lift,statewide_fit_share
+primary or roadway top-20,rank on the list,items,five most populous / other counties,in-scope deaths 2024 in the group,count,proportion of the group's in-scope deaths 2024,Wilson 95% lower bound,Wilson 95% upper bound,ratio (group's own single-item shares),proportion of in-scope deaths 2020-2023 statewide
+primary,1,light=daylight & time_of_day=midday (10-15),five most populous,233,20,0.085837,0.056252,0.128857,6.131579,0.077045
+primary,2,light=daylight & crossing_location=not at intersection & time_of_day=midday (10-15),five most populous,233,12,0.051502,0.029704,0.087850,5.357467,0.052153
+primary,3,road_class=local road & speed_bin=30 mph or less,five most populous,233,12,0.051502,0.029704,0.087850,3.434889,0.055314
+primary,4,road_class=principal arterial & light=daylight & time_of_day=midday (10-15),five most populous,233,3,0.012876,0.004388,0.037165,2.080570,0.032398
+primary,5,"road_class=principal arterial & speed_bin=55 mph or more & light=dark, not lighted & crossing_location=not at intersection",five most populous,233,2,0.008584,0.002357,0.030751,4.568791,0.042276
+primary,6,road_class=local road & speed_bin=30 mph or less & crossing_location=not at intersection,five most populous,233,7,0.030043,0.014627,0.060703,2.917867,0.037139
+primary,7,"road_class=principal arterial & speed_bin=55 mph or more & light=dark, not lighted",five most populous,233,3,0.012876,0.004388,0.037165,4.706051,0.046227
+primary,8,"speed_bin=55 mph or more & light=dark, not lighted & crossing_location=not at intersection",five most populous,233,2,0.008584,0.002357,0.030751,2.019680,0.049783
+primary,9,"road_class=minor arterial & speed_bin=35-40 mph & light=dark, lighted & time_of_day=night (20-23)",five most populous,233,10,0.042918,0.023477,0.077187,2.255664,0.035164
+primary,10,speed_bin=30 mph or less & light=daylight,five most populous,233,17,0.072961,0.046049,0.113726,2.817212,0.050178
+primary,11,light=daylight & time_of_day=morning (6-9),five most populous,233,9,0.038627,0.020452,0.071767,2.299342,0.038720
+primary,12,"speed_bin=55 mph or more & light=dark, not lighted",five most populous,233,3,0.012876,0.004388,0.037165,2.080357,0.054129
+primary,13,road_class=local road & light=daylight,five most populous,233,5,0.021459,0.009200,0.049242,1.393541,0.031213
+primary,14,"road_class=principal arterial & speed_bin=45-50 mph & light=dark, lighted & time_of_day=night (20-23)",five most populous,233,22,0.094421,0.063182,0.138816,2.756059,0.086132
+primary,15,"speed_bin=45-50 mph & light=dark, not lighted & crossing_location=not at intersection & time_of_day=late night (0-5)",five most populous,233,3,0.012876,0.004388,0.037165,0.781333,0.037139
+primary,16,road_class=principal arterial & speed_bin=55 mph or more & crossing_location=not at intersection,five most populous,233,4,0.017167,0.006696,0.043302,1.882420,0.060055
+primary,17,"light=dark, lighted & crossing_location=intersection-related & time_of_day=night (20-23)",five most populous,233,5,0.021459,0.009200,0.049242,1.030054,0.032003
+primary,18,"road_class=principal arterial & speed_bin=45-50 mph & light=dark, lighted & time_of_day=late night (0-5)",five most populous,233,13,0.055794,0.032893,0.093105,1.987826,0.038325
+primary,19,road_class=collector & speed_bin=35-40 mph & crossing_location=not at intersection,five most populous,233,8,0.034335,0.017499,0.066277,0.939907,0.043461
+primary,20,road_class=principal arterial & speed_bin=55 mph or more,five most populous,233,6,0.025751,0.011854,0.055032,1.938974,0.071513
+primary,1,light=daylight & time_of_day=midday (10-15),other counties,289,17,0.058824,0.037047,0.092174,6.148936,0.077045
+primary,2,light=daylight & crossing_location=not at intersection & time_of_day=midday (10-15),other counties,289,12,0.041522,0.023910,0.071164,6.089238,0.052153
+primary,3,road_class=local road & speed_bin=30 mph or less,other counties,289,12,0.041522,0.023910,0.071164,3.147005,0.055314
+primary,4,road_class=principal arterial & light=daylight & time_of_day=midday (10-15),other counties,289,9,0.031142,0.016469,0.058116,6.719909,0.032398
+primary,5,"road_class=principal arterial & speed_bin=55 mph or more & light=dark, not lighted & crossing_location=not at intersection",other counties,289,15,0.051903,0.031703,0.083859,3.418904,0.042276
+primary,6,road_class=local road & speed_bin=30 mph or less & crossing_location=not at intersection,other counties,289,9,0.031142,0.016469,0.058116,3.311230,0.037139
+primary,7,"road_class=principal arterial & speed_bin=55 mph or more & light=dark, not lighted",other counties,289,17,0.058824,0.037047,0.092174,2.761938,0.046227
+primary,8,"speed_bin=55 mph or more & light=dark, not lighted & crossing_location=not at intersection",other counties,289,21,0.072664,0.048015,0.108525,2.318703,0.049783
+primary,9,"road_class=minor arterial & speed_bin=35-40 mph & light=dark, lighted & time_of_day=night (20-23)",other counties,289,6,0.020761,0.009549,0.044547,1.889314,0.035164
+primary,10,speed_bin=30 mph or less & light=daylight,other counties,289,17,0.058824,0.037047,0.092174,2.750840,0.050178
+primary,11,light=daylight & time_of_day=morning (6-9),other counties,289,19,0.065744,0.042489,0.100392,3.245272,0.038720
+primary,12,"speed_bin=55 mph or more & light=dark, not lighted",other counties,289,23,0.079585,0.053615,0.116585,1.810185,0.054129
+primary,13,road_class=local road & light=daylight,other counties,289,12,0.041522,0.023910,0.071164,2.544387,0.031213
+primary,14,"road_class=principal arterial & speed_bin=45-50 mph & light=dark, lighted & time_of_day=night (20-23)",other counties,289,20,0.069204,0.045242,0.104468,1.962923,0.086132
+primary,15,"speed_bin=45-50 mph & light=dark, not lighted & crossing_location=not at intersection & time_of_day=late night (0-5)",other counties,289,10,0.034602,0.018902,0.062512,1.636865,0.037139
+primary,16,road_class=principal arterial & speed_bin=55 mph or more & crossing_location=not at intersection,other counties,289,21,0.072664,0.048015,0.108525,1.689341,0.060055
+primary,17,"light=dark, lighted & crossing_location=intersection-related & time_of_day=night (20-23)",other counties,289,6,0.020761,0.009549,0.044547,1.568980,0.032003
+primary,18,"road_class=principal arterial & speed_bin=45-50 mph & light=dark, lighted & time_of_day=late night (0-5)",other counties,289,11,0.038062,0.021384,0.066860,2.215057,0.038325
+primary,19,road_class=collector & speed_bin=35-40 mph & crossing_location=not at intersection,other counties,289,18,0.062284,0.039757,0.096294,1.689341,0.043461
+primary,20,road_class=principal arterial & speed_bin=55 mph or more,other counties,289,27,0.093426,0.065003,0.132515,1.548214,0.071513
+roadway,1,light=daylight & crossing_location=not at intersection & time_of_day=midday (10-15),five most populous,233,12,0.051502,0.029704,0.087850,5.357467,0.052153
+roadway,2,road_class=local road & speed_bin=30 mph or less,five most populous,233,12,0.051502,0.029704,0.087850,3.434889,0.055314
+roadway,3,road_class=principal arterial & light=daylight & time_of_day=midday (10-15),five most populous,233,3,0.012876,0.004388,0.037165,2.080570,0.032398
+roadway,4,"road_class=principal arterial & speed_bin=55 mph or more & light=dark, not lighted & crossing_location=not at intersection",five most populous,233,2,0.008584,0.002357,0.030751,4.568791,0.042276
+roadway,5,road_class=local road & speed_bin=30 mph or less & crossing_location=not at intersection,five most populous,233,7,0.030043,0.014627,0.060703,2.917867,0.037139
+roadway,6,"road_class=principal arterial & speed_bin=55 mph or more & light=dark, not lighted",five most populous,233,3,0.012876,0.004388,0.037165,4.706051,0.046227
+roadway,7,"speed_bin=55 mph or more & light=dark, not lighted & crossing_location=not at intersection",five most populous,233,2,0.008584,0.002357,0.030751,2.019680,0.049783
+roadway,8,"road_class=minor arterial & speed_bin=35-40 mph & light=dark, lighted & time_of_day=night (20-23)",five most populous,233,10,0.042918,0.023477,0.077187,2.255664,0.035164
+roadway,9,speed_bin=30 mph or less & light=daylight,five most populous,233,17,0.072961,0.046049,0.113726,2.817212,0.050178
+roadway,10,"speed_bin=55 mph or more & light=dark, not lighted",five most populous,233,3,0.012876,0.004388,0.037165,2.080357,0.054129
+roadway,11,road_class=local road & light=daylight,five most populous,233,5,0.021459,0.009200,0.049242,1.393541,0.031213
+roadway,12,"road_class=principal arterial & speed_bin=45-50 mph & light=dark, lighted & time_of_day=night (20-23)",five most populous,233,22,0.094421,0.063182,0.138816,2.756059,0.086132
+roadway,13,"speed_bin=45-50 mph & light=dark, not lighted & crossing_location=not at intersection & time_of_day=late night (0-5)",five most populous,233,3,0.012876,0.004388,0.037165,0.781333,0.037139
+roadway,14,road_class=principal arterial & speed_bin=55 mph or more & crossing_location=not at intersection,five most populous,233,4,0.017167,0.006696,0.043302,1.882420,0.060055
+roadway,15,"light=dark, lighted & crossing_location=intersection-related & time_of_day=night (20-23)",five most populous,233,5,0.021459,0.009200,0.049242,1.030054,0.032003
+roadway,16,"road_class=principal arterial & speed_bin=45-50 mph & light=dark, lighted & time_of_day=late night (0-5)",five most populous,233,13,0.055794,0.032893,0.093105,1.987826,0.038325
+roadway,17,road_class=collector & speed_bin=35-40 mph & crossing_location=not at intersection,five most populous,233,8,0.034335,0.017499,0.066277,0.939907,0.043461
+roadway,18,road_class=principal arterial & speed_bin=55 mph or more,five most populous,233,6,0.025751,0.011854,0.055032,1.938974,0.071513
+roadway,19,"speed_bin=45-50 mph & light=dark, not lighted & time_of_day=late night (0-5)",five most populous,233,3,0.012876,0.004388,0.037165,0.536537,0.043856
+roadway,20,"road_class=collector & light=dark, not lighted & crossing_location=not at intersection",five most populous,233,7,0.030043,0.014627,0.060703,1.302162,0.042671
+roadway,1,light=daylight & crossing_location=not at intersection & time_of_day=midday (10-15),other counties,289,12,0.041522,0.023910,0.071164,6.089238,0.052153
+roadway,2,road_class=local road & speed_bin=30 mph or less,other counties,289,12,0.041522,0.023910,0.071164,3.147005,0.055314
+roadway,3,road_class=principal arterial & light=daylight & time_of_day=midday (10-15),other counties,289,9,0.031142,0.016469,0.058116,6.719909,0.032398
+roadway,4,"road_class=principal arterial & speed_bin=55 mph or more & light=dark, not lighted & crossing_location=not at intersection",other counties,289,15,0.051903,0.031703,0.083859,3.418904,0.042276
+roadway,5,road_class=local road & speed_bin=30 mph or less & crossing_location=not at intersection,other counties,289,9,0.031142,0.016469,0.058116,3.311230,0.037139
+roadway,6,"road_class=principal arterial & speed_bin=55 mph or more & light=dark, not lighted",other counties,289,17,0.058824,0.037047,0.092174,2.761938,0.046227
+roadway,7,"speed_bin=55 mph or more & light=dark, not lighted & crossing_location=not at intersection",other counties,289,21,0.072664,0.048015,0.108525,2.318703,0.049783
+roadway,8,"road_class=minor arterial & speed_bin=35-40 mph & light=dark, lighted & time_of_day=night (20-23)",other counties,289,6,0.020761,0.009549,0.044547,1.889314,0.035164
+roadway,9,speed_bin=30 mph or less & light=daylight,other counties,289,17,0.058824,0.037047,0.092174,2.750840,0.050178
+roadway,10,"speed_bin=55 mph or more & light=dark, not lighted",other counties,289,23,0.079585,0.053615,0.116585,1.810185,0.054129
+roadway,11,road_class=local road & light=daylight,other counties,289,12,0.041522,0.023910,0.071164,2.544387,0.031213
+roadway,12,"road_class=principal arterial & speed_bin=45-50 mph & light=dark, lighted & time_of_day=night (20-23)",other counties,289,20,0.069204,0.045242,0.104468,1.962923,0.086132
+roadway,13,"speed_bin=45-50 mph & light=dark, not lighted & crossing_location=not at intersection & time_of_day=late night (0-5)",other counties,289,10,0.034602,0.018902,0.062512,1.636865,0.037139
+roadway,14,road_class=principal arterial & speed_bin=55 mph or more & crossing_location=not at intersection,other counties,289,21,0.072664,0.048015,0.108525,1.689341,0.060055
+roadway,15,"light=dark, lighted & crossing_location=intersection-related & time_of_day=night (20-23)",other counties,289,6,0.020761,0.009549,0.044547,1.568980,0.032003
+roadway,16,"road_class=principal arterial & speed_bin=45-50 mph & light=dark, lighted & time_of_day=late night (0-5)",other counties,289,11,0.038062,0.021384,0.066860,2.215057,0.038325
+roadway,17,road_class=collector & speed_bin=35-40 mph & crossing_location=not at intersection,other counties,289,18,0.062284,0.039757,0.096294,1.689341,0.043461
+roadway,18,road_class=principal arterial & speed_bin=55 mph or more,other counties,289,27,0.093426,0.065003,0.132515,1.548214,0.071513
+roadway,19,"speed_bin=45-50 mph & light=dark, not lighted & time_of_day=late night (0-5)",other counties,289,11,0.038062,0.021384,0.066860,1.283438,0.043856
+roadway,20,"road_class=collector & light=dark, not lighted & crossing_location=not at intersection",other counties,289,19,0.065744,0.042489,0.100392,1.398583,0.042671

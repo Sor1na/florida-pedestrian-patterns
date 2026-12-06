@@ -1,0 +1,30 @@
+variable,value,display_order,deaths,share,denominator
+item variable,item value,order on the chart,count of in-scope deaths 2020-2023,proportion of in-scope deaths 2020-2023,in-scope deaths 2020-2023
+road_class,principal arterial,1,1321,0.521928,2531
+road_class,minor arterial,2,674,0.266298,2531
+road_class,collector,3,311,0.122876,2531
+road_class,local road,4,225,0.088898,2531
+road_class,unknown,5,0,0.000000,2531
+speed_bin,30 mph or less,1,327,0.129198,2531
+speed_bin,35-40 mph,2,743,0.293560,2531
+speed_bin,45-50 mph,3,1085,0.428684,2531
+speed_bin,55 mph or more,4,208,0.082181,2531
+speed_bin,no statutory limit,5,11,0.004346,2531
+speed_bin,unknown,6,157,0.062031,2531
+light,"dark, lighted",1,1207,0.476887,2531
+light,"dark, not lighted",2,748,0.295535,2531
+light,daylight,3,430,0.169893,2531
+light,dawn or dusk,4,103,0.040695,2531
+light,"dark, lighting unknown",5,36,0.014224,2531
+light,unknown,6,7,0.002766,2531
+crossing_location,not at intersection,1,1828,0.722244,2531
+crossing_location,at intersection,2,441,0.174239,2531
+crossing_location,intersection-related,3,244,0.096405,2531
+crossing_location,non-trafficway,4,15,0.005927,2531
+crossing_location,unknown,5,3,0.001185,2531
+time_of_day,late night (0-5),1,529,0.209008,2531
+time_of_day,morning (6-9),2,254,0.100356,2531
+time_of_day,midday (10-15),3,195,0.077045,2531
+time_of_day,evening (16-19),4,561,0.221652,2531
+time_of_day,night (20-23),5,992,0.391940,2531
+time_of_day,unknown,6,0,0.000000,2531

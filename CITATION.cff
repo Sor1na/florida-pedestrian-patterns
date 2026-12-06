@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below, and cite the data sources listed in docs/SOURCES.md."
+type: software
+title: "Built for Cars, Deadly for Walkers: Mining the roadway conditions behind Florida's pedestrian deaths, 2020-2024"
+abstract: >-
+  Capstone project, B.S. Data Science, Eastern Florida State College, Fall 2026. A PostgreSQL
+  database of Florida pedestrian fatalities from NHTSA FARS 2020-2024, a validated and rerunnable
+  pipeline, a pre-registered association-mining experiment tested once on the held-out year 2024,
+  and a dashboard of the resulting condition combinations. The repository holds code, synthetic
+  test data, aggregate results and documentation; it holds no person-level FARS rows.
+authors:
+  - family-names: Shkirpan
+    given-names: Yelysei
+    affiliation: Eastern Florida State College
+repository-code: "https://github.com/Sor1na/florida-pedestrian-patterns"
+url: "https://github.com/Sor1na/florida-pedestrian-patterns"
+version: "1.0.0"
+date-released: "2026-12-06"
+keywords:
+  - pedestrian safety
+  - FARS
+  - association analysis
+  - frequent itemsets
+  - PostgreSQL
+  - reproducible research
+references:
+  - type: data
+    title: "Fatality Analysis Reporting System (FARS): National CSV files 2020-2024 (2024: Annual Report File)"
+    authors:
+      - name: National Highway Traffic Safety Administration
+    year: 2026
+    url: "https://static.nhtsa.gov/nhtsa/downloads/FARS/"
+  - type: data
+    title: "County population totals and components of change: 2020-2025 (Vintage 2025)"
+    authors:
+      - name: U.S. Census Bureau
+    year: 2026
+    url: "https://www.census.gov/data/tables/time-series/demo/popest/2020s-counties-total.html"

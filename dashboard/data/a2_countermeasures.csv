@@ -1,0 +1,40 @@
+list,rank,itemset,statewide_fit_share,lighting,crosswalk_visibility,phb_rrfb,medians_refuge,road_diet,speed_management,lpi,walkways
+primary or roadway top-20,rank on the list,items,proportion of in-scope deaths 2020-2023 statewide,"1 = the family addresses one of the pattern's conditions (candidate, not an estimate)","1 = the family addresses one of the pattern's conditions (candidate, not an estimate)","1 = the family addresses one of the pattern's conditions (candidate, not an estimate)","1 = the family addresses one of the pattern's conditions (candidate, not an estimate)","1 = the family addresses one of the pattern's conditions (candidate, not an estimate)","1 = the family addresses one of the pattern's conditions (candidate, not an estimate)","1 = the family addresses one of the pattern's conditions (candidate, not an estimate)","1 = the family addresses one of the pattern's conditions (candidate, not an estimate)"
+primary,2,light=daylight & crossing_location=not at intersection & time_of_day=midday (10-15),0.052153,0,1,1,0,0,0,0,0
+primary,3,road_class=local road & speed_bin=30 mph or less,0.055314,0,1,0,0,0,0,0,1
+primary,4,road_class=principal arterial & light=daylight & time_of_day=midday (10-15),0.032398,0,0,1,1,0,0,0,0
+primary,5,"road_class=principal arterial & speed_bin=55 mph or more & light=dark, not lighted & crossing_location=not at intersection",0.042276,1,1,1,1,0,1,0,0
+primary,6,road_class=local road & speed_bin=30 mph or less & crossing_location=not at intersection,0.037139,0,1,1,0,0,0,0,1
+primary,7,"road_class=principal arterial & speed_bin=55 mph or more & light=dark, not lighted",0.046227,1,0,1,1,0,1,0,0
+primary,8,"speed_bin=55 mph or more & light=dark, not lighted & crossing_location=not at intersection",0.049783,1,1,1,1,0,1,0,0
+primary,9,"road_class=minor arterial & speed_bin=35-40 mph & light=dark, lighted & time_of_day=night (20-23)",0.035164,0,0,1,1,1,0,0,0
+primary,10,speed_bin=30 mph or less & light=daylight,0.050178,0,1,0,0,0,0,0,1
+primary,12,"speed_bin=55 mph or more & light=dark, not lighted",0.054129,1,0,0,1,0,1,0,0
+primary,13,road_class=local road & light=daylight,0.031213,0,1,0,0,0,0,0,1
+primary,14,"road_class=principal arterial & speed_bin=45-50 mph & light=dark, lighted & time_of_day=night (20-23)",0.086132,0,0,1,1,1,1,0,0
+primary,15,"speed_bin=45-50 mph & light=dark, not lighted & crossing_location=not at intersection & time_of_day=late night (0-5)",0.037139,1,1,1,1,0,1,0,0
+primary,16,road_class=principal arterial & speed_bin=55 mph or more & crossing_location=not at intersection,0.060055,0,1,1,1,0,1,0,0
+primary,17,"light=dark, lighted & crossing_location=intersection-related & time_of_day=night (20-23)",0.032003,0,1,0,0,0,0,1,0
+primary,18,"road_class=principal arterial & speed_bin=45-50 mph & light=dark, lighted & time_of_day=late night (0-5)",0.038325,0,0,1,1,1,1,0,0
+primary,19,road_class=collector & speed_bin=35-40 mph & crossing_location=not at intersection,0.043461,0,1,1,0,0,0,0,1
+primary,20,road_class=principal arterial & speed_bin=55 mph or more,0.071513,0,0,1,1,0,1,0,0
+roadway,1,light=daylight & crossing_location=not at intersection & time_of_day=midday (10-15),0.052153,0,1,1,0,0,0,0,0
+roadway,2,road_class=local road & speed_bin=30 mph or less,0.055314,0,1,0,0,0,0,0,1
+roadway,3,road_class=principal arterial & light=daylight & time_of_day=midday (10-15),0.032398,0,0,1,1,0,0,0,0
+roadway,4,"road_class=principal arterial & speed_bin=55 mph or more & light=dark, not lighted & crossing_location=not at intersection",0.042276,1,1,1,1,0,1,0,0
+roadway,5,road_class=local road & speed_bin=30 mph or less & crossing_location=not at intersection,0.037139,0,1,1,0,0,0,0,1
+roadway,6,"road_class=principal arterial & speed_bin=55 mph or more & light=dark, not lighted",0.046227,1,0,1,1,0,1,0,0
+roadway,7,"speed_bin=55 mph or more & light=dark, not lighted & crossing_location=not at intersection",0.049783,1,1,1,1,0,1,0,0
+roadway,8,"road_class=minor arterial & speed_bin=35-40 mph & light=dark, lighted & time_of_day=night (20-23)",0.035164,0,0,1,1,1,0,0,0
+roadway,9,speed_bin=30 mph or less & light=daylight,0.050178,0,1,0,0,0,0,0,1
+roadway,10,"speed_bin=55 mph or more & light=dark, not lighted",0.054129,1,0,0,1,0,1,0,0
+roadway,11,road_class=local road & light=daylight,0.031213,0,1,0,0,0,0,0,1
+roadway,12,"road_class=principal arterial & speed_bin=45-50 mph & light=dark, lighted & time_of_day=night (20-23)",0.086132,0,0,1,1,1,1,0,0
+roadway,13,"speed_bin=45-50 mph & light=dark, not lighted & crossing_location=not at intersection & time_of_day=late night (0-5)",0.037139,1,1,1,1,0,1,0,0
+roadway,14,road_class=principal arterial & speed_bin=55 mph or more & crossing_location=not at intersection,0.060055,0,1,1,1,0,1,0,0
+roadway,15,"light=dark, lighted & crossing_location=intersection-related & time_of_day=night (20-23)",0.032003,0,1,0,0,0,0,1,0
+roadway,16,"road_class=principal arterial & speed_bin=45-50 mph & light=dark, lighted & time_of_day=late night (0-5)",0.038325,0,0,1,1,1,1,0,0
+roadway,17,road_class=collector & speed_bin=35-40 mph & crossing_location=not at intersection,0.043461,0,1,1,0,0,0,0,1
+roadway,18,road_class=principal arterial & speed_bin=55 mph or more,0.071513,0,0,1,1,0,1,0,0
+roadway,19,"speed_bin=45-50 mph & light=dark, not lighted & time_of_day=late night (0-5)",0.043856,1,0,1,1,0,1,0,0
+roadway,20,"road_class=collector & light=dark, not lighted & crossing_location=not at intersection",0.042671,1,1,1,0,0,0,0,1

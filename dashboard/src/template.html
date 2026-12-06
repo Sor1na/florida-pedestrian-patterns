@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!-- Page skeleton of the dashboard. dashboard/build_dashboard.py fills the {{...}} slots, inlines
+     style.css, app.js and the data, and writes dashboard/index.html. Edit this file, not index.html. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'">
+<title>Built for Cars, Deadly for Walkers: Florida pedestrian deaths {{YEARS}}</title>
+<style>
+{{STYLE}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#view-F1">Skip to the twenty combinations</a>
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="tex-surface" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="var(--surface)" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="tex-ramp-1" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="var(--ramp-2)" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="tex-ramp-2" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="var(--ramp-3)" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="tex-ramp-3" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="var(--ramp-4)" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="tex-ramp-4" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="var(--ramp-5)" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="tex-ramp-5" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="var(--surface)" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+</svg>
+<header class="page-header">
+  <p class="kicker">Florida pedestrian deaths, {{YEARS}} · FARS · capstone dashboard</p>
+  <h1>Built for Cars, Deadly for Walkers</h1>
+  <p class="takeaway" id="takeaway">{{TAKEAWAY}}</p>
+  <nav aria-label="Stages of the page">
+    <ul>
+      <li><a href="#stage-context">Context: how many and where (C1–C3)</a></li>
+      <li><a href="#stage-finding">Finding: the twenty combinations (F1–F4)</a></li>
+      <li><a href="#stage-action">Action: your county (A1–A2)</a></li>
+      <li><a href="#page-footer">Source and methods</a></li>
+    </ul>
+  </nav>
+</header>
+
+<form class="filters" id="filters" aria-label="Filters for the pattern and county views" onsubmit="return false">
+  <fieldset>
+    <legend>Pattern list</legend>
+    <label><input type="radio" name="list" value="primary" checked> Primary top-20</label>
+    <label><input type="radio" name="list" value="roadway"> Roadway top-20</label>
+  </fieldset>
+  <fieldset>
+    <legend>Sort the combinations</legend>
+    <label><input type="radio" name="sort" value="lift" checked> By lift (2020–2023)</label>
+    <label><input type="radio" name="sort" value="fit"> By 2020–2023 share</label>
+    <label><input type="radio" name="sort" value="obs"> By 2024 share</label>
+  </fieldset>
+  <div class="field">
+    <label for="county">County for A1 and A2</label>
+    <select id="county" name="county">{{AREA_OPTIONS}}</select>
+  </div>
+  <div class="field">
+    <label class="check"><input type="checkbox" id="rule" name="rule"> Show combinations as rules with confidence</label>
+    <button type="button" id="reset">Reset to defaults</button>
+  </div>
+  <p class="filter-note" id="filter-state" aria-live="polite"></p>
+</form>
+
+<main id="main">
+{{VIEWS}}
+</main>
+
+<footer id="page-footer" class="page-footer">
+  <h2>Source, denominators and methods</h2>
+  <p class="source-note">{{SOURCE_NOTE}}</p>
+  <h3>Denominators</h3>
+  <ul>
+    <li>Every share names its denominator in the axis title or the column header: in-scope (urban, non-freeway) deaths of the stated years, or of the stated county or county group.</li>
+    <li>Deaths with an unknown value stay in every denominator, so a share is always "of all in-scope deaths", not "of deaths with a known speed".</li>
+    <li>County rates use all pedestrian deaths and the county's person-years (the sum of the five July 1 resident estimates); the patterns use in-scope deaths only, so the two are never divided into each other.</li>
+    <li>Counts are exact: there is no sampling here, only a provisional year that is still being corrected. Intervals on shares are Wilson 95% intervals; intervals on errors are cluster-bootstrap 95% intervals.</li>
+  </ul>
+  <h3>Methods</h3>
+  <p>The twenty combinations of each list were mined once on 2020–2023 with thresholds locked before 2024 was read (support at least 3%, lift at least 1.5, at most four items) and tested once on the 2024 file. Nothing on this page re-mines: there is no year filter, no threshold slider and no filter on person attributes, so every pattern shown is a pre-registered one. The roadway list, pre-specified before the test, leaves out the two daylight-with-time pairs that are true because of the sun. The countermeasure matrix (A2) applies eight written rules and is a checklist for a site review, not a result of the mining.</p>
+  <p class="limitation-footer"><span class="lim-id">L9</span> {{L9}}</p>
+  <h3>Where the numbers come from</h3>
+  <p>The project database (views <code>v_county_rate</code>, <code>v_dash_pattern_county</code> and two counts over <code>v_ped_transactions</code>); evidence <code>{{EVIDENCE_DIR}}/</code>. Every table on this page can be downloaded as CSV; the second row of each file gives the units. Build {{BUILD_DATE}}; hashes of every input and output are in <code>data/build_manifest.json</code>.</p>
+  <p>Repository documents: <a href="../docs/Week12_Dashboard_Design_Shkirpan.md">dashboard design (Week 12)</a>, <a href="../docs/Week11_Evaluation_Shkirpan.md">evaluation (Week 11)</a>, <a href="../docs/Week10_Experiment_Design_Shkirpan.md">experiment design (Week 10)</a>, <a href="README.md">how this page is built</a>. Online: <a href="https://github.com/Sor1na/florida-pedestrian-patterns">github.com/Sor1na/florida-pedestrian-patterns</a>.</p>
+</footer>
+<script type="application/json" id="dash-data">{{DATA}}</script>
+<script>
+{{SCRIPT}}
+</script>
+</body>
+</html>

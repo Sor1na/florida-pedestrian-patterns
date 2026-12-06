@@ -1,0 +1,7 @@
+year,fars_release,deaths_all,deaths_in_scope,deaths_out_of_scope,rural,interstate_or_freeway,urban_rural_not_coded,provisional
+calendar year,text,count of pedestrian deaths,"count, urban non-freeway",count,"count, rural roads","count, urban interstates and freeways","count, urban/rural status not coded",yes/no
+2020,Final,695,588,107,59,47,1,no
+2021,Final,819,674,145,72,72,1,no
+2022,Final,780,644,136,68,65,3,no
+2023,Final,774,625,149,92,46,11,no
+2024,Annual Report File (provisional),668,522,146,73,42,31,yes

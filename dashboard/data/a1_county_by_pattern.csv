@@ -1,0 +1,2802 @@
+list,area,area_name,area_deaths_in_scope,rank,deaths_with_pattern,share,wilson_low,wilson_high,statewide_fit_share,too_few_to_rank
+primary or roadway top-20,"state, big5, other or county FIPS",text,in-scope deaths 2020-2024,rank on the list,count of in-scope deaths 2020-2024,proportion of the area's in-scope deaths (blank below 20),Wilson 95% lower bound (blank below 20),Wilson 95% upper bound (blank below 20),proportion of in-scope deaths 2020-2023 statewide,yes = fewer than 20 in-scope deaths
+primary,state,Statewide (all 67 counties),3053,1,232,0.075991,0.067115,0.085932,0.077045,no
+primary,state,Statewide (all 67 counties),3053,2,156,0.051097,0.043835,0.059488,0.052153,no
+primary,state,Statewide (all 67 counties),3053,3,164,0.053718,0.046266,0.062291,0.055314,no
+primary,state,Statewide (all 67 counties),3053,4,94,0.030789,0.025227,0.037531,0.032398,no
+primary,state,Statewide (all 67 counties),3053,5,124,0.040616,0.034172,0.048215,0.042276,no
+primary,state,Statewide (all 67 counties),3053,6,110,0.036030,0.029981,0.043245,0.037139,no
+primary,state,Statewide (all 67 counties),3053,7,137,0.044874,0.038085,0.052807,0.046227,no
+primary,state,Statewide (all 67 counties),3053,8,149,0.048804,0.041713,0.057030,0.049783,no
+primary,state,Statewide (all 67 counties),3053,9,105,0.034392,0.028491,0.041464,0.035164,no
+primary,state,Statewide (all 67 counties),3053,10,161,0.052735,0.045354,0.061240,0.050178,no
+primary,state,Statewide (all 67 counties),3053,11,126,0.041271,0.034772,0.048922,0.038720,no
+primary,state,Statewide (all 67 counties),3053,12,163,0.053390,0.045962,0.061941,0.054129,no
+primary,state,Statewide (all 67 counties),3053,13,96,0.031444,0.025819,0.038248,0.031213,no
+primary,state,Statewide (all 67 counties),3053,14,260,0.085162,0.075775,0.095592,0.086132,no
+primary,state,Statewide (all 67 counties),3053,15,107,0.035047,0.029086,0.042177,0.037139,no
+primary,state,Statewide (all 67 counties),3053,16,177,0.057976,0.050228,0.066834,0.060055,no
+primary,state,Statewide (all 67 counties),3053,17,92,0.030134,0.024636,0.036814,0.032003,no
+primary,state,Statewide (all 67 counties),3053,18,121,0.039633,0.033271,0.047152,0.038325,no
+primary,state,Statewide (all 67 counties),3053,19,136,0.044546,0.037783,0.052455,0.043461,no
+primary,state,Statewide (all 67 counties),3053,20,214,0.070095,0.061569,0.079702,0.071513,no
+primary,big5,The five most populous counties,1370,1,121,0.088321,0.074423,0.104521,0.077045,no
+primary,big5,The five most populous counties,1370,2,67,0.048905,0.038693,0.061640,0.052153,no
+primary,big5,The five most populous counties,1370,3,83,0.060584,0.049138,0.074487,0.055314,no
+primary,big5,The five most populous counties,1370,4,44,0.032117,0.024011,0.042839,0.032398,no
+primary,big5,The five most populous counties,1370,5,18,0.013139,0.008327,0.020673,0.042276,no
+primary,big5,The five most populous counties,1370,6,54,0.039416,0.030334,0.051073,0.037139,no
+primary,big5,The five most populous counties,1370,7,20,0.014599,0.009470,0.022442,0.046227,no
+primary,big5,The five most populous counties,1370,8,21,0.015328,0.010047,0.023320,0.049783,no
+primary,big5,The five most populous counties,1370,9,63,0.045985,0.036107,0.058403,0.035164,no
+primary,big5,The five most populous counties,1370,10,89,0.064964,0.053091,0.079269,0.050178,no
+primary,big5,The five most populous counties,1370,11,55,0.040146,0.030972,0.051891,0.038720,no
+primary,big5,The five most populous counties,1370,12,23,0.016788,0.011213,0.025066,0.054129,no
+primary,big5,The five most populous counties,1370,13,44,0.032117,0.024011,0.042839,0.031213,no
+primary,big5,The five most populous counties,1370,14,127,0.092701,0.078462,0.109217,0.086132,no
+primary,big5,The five most populous counties,1370,15,31,0.022628,0.015986,0.031939,0.037139,no
+primary,big5,The five most populous counties,1370,16,27,0.019708,0.013579,0.028523,0.060055,no
+primary,big5,The five most populous counties,1370,17,37,0.027007,0.019657,0.037003,0.032003,no
+primary,big5,The five most populous counties,1370,18,60,0.043796,0.034175,0.055967,0.038325,no
+primary,big5,The five most populous counties,1370,19,54,0.039416,0.030334,0.051073,0.043461,no
+primary,big5,The five most populous counties,1370,20,33,0.024088,0.017202,0.033634,0.071513,no
+primary,other,The other 62 counties,1683,1,111,0.065954,0.055056,0.078828,0.077045,no
+primary,other,The other 62 counties,1683,2,89,0.052882,0.043172,0.064628,0.052153,no
+primary,other,The other 62 counties,1683,3,81,0.048128,0.038892,0.059423,0.055314,no
+primary,other,The other 62 counties,1683,4,50,0.029709,0.022607,0.038953,0.032398,no
+primary,other,The other 62 counties,1683,5,106,0.062983,0.052342,0.075614,0.042276,no
+primary,other,The other 62 counties,1683,6,56,0.033274,0.025712,0.042961,0.037139,no
+primary,other,The other 62 counties,1683,7,117,0.069519,0.058322,0.082676,0.046227,no
+primary,other,The other 62 counties,1683,8,128,0.076055,0.064333,0.089707,0.049783,no
+primary,other,The other 62 counties,1683,9,42,0.024955,0.018515,0.033559,0.035164,no
+primary,other,The other 62 counties,1683,10,72,0.042781,0.034109,0.053535,0.050178,no
+primary,other,The other 62 counties,1683,11,71,0.042187,0.033580,0.052878,0.038720,no
+primary,other,The other 62 counties,1683,12,140,0.083185,0.070921,0.097347,0.054129,no
+primary,other,The other 62 counties,1683,13,52,0.030897,0.023639,0.040292,0.031213,no
+primary,other,The other 62 counties,1683,14,133,0.079026,0.067074,0.092894,0.086132,no
+primary,other,The other 62 counties,1683,15,76,0.045157,0.036230,0.056157,0.037139,no
+primary,other,The other 62 counties,1683,16,150,0.089127,0.076433,0.103691,0.060055,no
+primary,other,The other 62 counties,1683,17,55,0.032680,0.025193,0.042295,0.032003,no
+primary,other,The other 62 counties,1683,18,61,0.036245,0.028320,0.046282,0.038325,no
+primary,other,The other 62 counties,1683,19,82,0.048723,0.039425,0.060075,0.043461,no
+primary,other,The other 62 counties,1683,20,181,0.107546,0.093628,0.123251,0.071513,no
+primary,001,Alachua County,30,1,2,0.066667,0.018477,0.213235,0.077045,no
+primary,001,Alachua County,30,2,1,0.033333,0.005909,0.166704,0.052153,no
+primary,001,Alachua County,30,3,1,0.033333,0.005909,0.166704,0.055314,no
+primary,001,Alachua County,30,4,1,0.033333,0.005909,0.166704,0.032398,no
+primary,001,Alachua County,30,5,1,0.033333,0.005909,0.166704,0.042276,no
+primary,001,Alachua County,30,6,1,0.033333,0.005909,0.166704,0.037139,no
+primary,001,Alachua County,30,7,1,0.033333,0.005909,0.166704,0.046227,no
+primary,001,Alachua County,30,8,3,0.100000,0.034600,0.256211,0.049783,no
+primary,001,Alachua County,30,9,1,0.033333,0.005909,0.166704,0.035164,no
+primary,001,Alachua County,30,10,1,0.033333,0.005909,0.166704,0.050178,no
+primary,001,Alachua County,30,11,1,0.033333,0.005909,0.166704,0.038720,no
+primary,001,Alachua County,30,12,3,0.100000,0.034600,0.256211,0.054129,no
+primary,001,Alachua County,30,13,0,0.000000,0.000000,0.113513,0.031213,no
+primary,001,Alachua County,30,14,1,0.033333,0.005909,0.166704,0.086132,no
+primary,001,Alachua County,30,15,0,0.000000,0.000000,0.113513,0.037139,no
+primary,001,Alachua County,30,16,1,0.033333,0.005909,0.166704,0.060055,no
+primary,001,Alachua County,30,17,0,0.000000,0.000000,0.113513,0.032003,no
+primary,001,Alachua County,30,18,1,0.033333,0.005909,0.166704,0.038325,no
+primary,001,Alachua County,30,19,2,0.066667,0.018477,0.213235,0.043461,no
+primary,001,Alachua County,30,20,1,0.033333,0.005909,0.166704,0.071513,no
+primary,003,Baker County,1,1,0,,,,0.077045,yes
+primary,003,Baker County,1,2,0,,,,0.052153,yes
+primary,003,Baker County,1,3,0,,,,0.055314,yes
+primary,003,Baker County,1,4,0,,,,0.032398,yes
+primary,003,Baker County,1,5,0,,,,0.042276,yes
+primary,003,Baker County,1,6,0,,,,0.037139,yes
+primary,003,Baker County,1,7,0,,,,0.046227,yes
+primary,003,Baker County,1,8,0,,,,0.049783,yes
+primary,003,Baker County,1,9,0,,,,0.035164,yes
+primary,003,Baker County,1,10,0,,,,0.050178,yes
+primary,003,Baker County,1,11,0,,,,0.038720,yes
+primary,003,Baker County,1,12,0,,,,0.054129,yes
+primary,003,Baker County,1,13,0,,,,0.031213,yes
+primary,003,Baker County,1,14,0,,,,0.086132,yes
+primary,003,Baker County,1,15,0,,,,0.037139,yes
+primary,003,Baker County,1,16,0,,,,0.060055,yes
+primary,003,Baker County,1,17,0,,,,0.032003,yes
+primary,003,Baker County,1,18,0,,,,0.038325,yes
+primary,003,Baker County,1,19,0,,,,0.043461,yes
+primary,003,Baker County,1,20,0,,,,0.071513,yes
+primary,005,Bay County,30,1,1,0.033333,0.005909,0.166704,0.077045,no
+primary,005,Bay County,30,2,1,0.033333,0.005909,0.166704,0.052153,no
+primary,005,Bay County,30,3,0,0.000000,0.000000,0.113513,0.055314,no
+primary,005,Bay County,30,4,0,0.000000,0.000000,0.113513,0.032398,no
+primary,005,Bay County,30,5,4,0.133333,0.053097,0.296813,0.042276,no
+primary,005,Bay County,30,6,0,0.000000,0.000000,0.113513,0.037139,no
+primary,005,Bay County,30,7,4,0.133333,0.053097,0.296813,0.046227,no
+primary,005,Bay County,30,8,5,0.166667,0.073365,0.335644,0.049783,no
+primary,005,Bay County,30,9,0,0.000000,0.000000,0.113513,0.035164,no
+primary,005,Bay County,30,10,0,0.000000,0.000000,0.113513,0.050178,no
+primary,005,Bay County,30,11,0,0.000000,0.000000,0.113513,0.038720,no
+primary,005,Bay County,30,12,5,0.166667,0.073365,0.335644,0.054129,no
+primary,005,Bay County,30,13,0,0.000000,0.000000,0.113513,0.031213,no
+primary,005,Bay County,30,14,1,0.033333,0.005909,0.166704,0.086132,no
+primary,005,Bay County,30,15,3,0.100000,0.034600,0.256211,0.037139,no
+primary,005,Bay County,30,16,4,0.133333,0.053097,0.296813,0.060055,no
+primary,005,Bay County,30,17,2,0.066667,0.018477,0.213235,0.032003,no
+primary,005,Bay County,30,18,0,0.000000,0.000000,0.113513,0.038325,no
+primary,005,Bay County,30,19,1,0.033333,0.005909,0.166704,0.043461,no
+primary,005,Bay County,30,20,4,0.133333,0.053097,0.296813,0.071513,no
+primary,007,Bradford County,2,1,0,,,,0.077045,yes
+primary,007,Bradford County,2,2,0,,,,0.052153,yes
+primary,007,Bradford County,2,3,0,,,,0.055314,yes
+primary,007,Bradford County,2,4,0,,,,0.032398,yes
+primary,007,Bradford County,2,5,1,,,,0.042276,yes
+primary,007,Bradford County,2,6,0,,,,0.037139,yes
+primary,007,Bradford County,2,7,1,,,,0.046227,yes
+primary,007,Bradford County,2,8,1,,,,0.049783,yes
+primary,007,Bradford County,2,9,0,,,,0.035164,yes
+primary,007,Bradford County,2,10,0,,,,0.050178,yes
+primary,007,Bradford County,2,11,0,,,,0.038720,yes
+primary,007,Bradford County,2,12,1,,,,0.054129,yes
+primary,007,Bradford County,2,13,0,,,,0.031213,yes
+primary,007,Bradford County,2,14,0,,,,0.086132,yes
+primary,007,Bradford County,2,15,1,,,,0.037139,yes
+primary,007,Bradford County,2,16,1,,,,0.060055,yes
+primary,007,Bradford County,2,17,0,,,,0.032003,yes
+primary,007,Bradford County,2,18,0,,,,0.038325,yes
+primary,007,Bradford County,2,19,0,,,,0.043461,yes
+primary,007,Bradford County,2,20,1,,,,0.071513,yes
+primary,009,Brevard County,106,1,7,0.066038,0.032354,0.130075,0.077045,no
+primary,009,Brevard County,106,2,6,0.056604,0.026198,0.118024,0.052153,no
+primary,009,Brevard County,106,3,2,0.018868,0.005190,0.066199,0.055314,no
+primary,009,Brevard County,106,4,2,0.018868,0.005190,0.066199,0.032398,no
+primary,009,Brevard County,106,5,12,0.113208,0.065957,0.187513,0.042276,no
+primary,009,Brevard County,106,6,2,0.018868,0.005190,0.066199,0.037139,no
+primary,009,Brevard County,106,7,12,0.113208,0.065957,0.187513,0.046227,no
+primary,009,Brevard County,106,8,12,0.113208,0.065957,0.187513,0.049783,no
+primary,009,Brevard County,106,9,2,0.018868,0.005190,0.066199,0.035164,no
+primary,009,Brevard County,106,10,2,0.018868,0.005190,0.066199,0.050178,no
+primary,009,Brevard County,106,11,3,0.028302,0.009671,0.079926,0.038720,no
+primary,009,Brevard County,106,12,12,0.113208,0.065957,0.187513,0.054129,no
+primary,009,Brevard County,106,13,2,0.018868,0.005190,0.066199,0.031213,no
+primary,009,Brevard County,106,14,3,0.028302,0.009671,0.079926,0.086132,no
+primary,009,Brevard County,106,15,5,0.047170,0.020314,0.105699,0.037139,no
+primary,009,Brevard County,106,16,17,0.160377,0.102610,0.241900,0.060055,no
+primary,009,Brevard County,106,17,1,0.009434,0.001667,0.051514,0.032003,no
+primary,009,Brevard County,106,18,1,0.009434,0.001667,0.051514,0.038325,no
+primary,009,Brevard County,106,19,4,0.037736,0.014771,0.093034,0.043461,no
+primary,009,Brevard County,106,20,17,0.160377,0.102610,0.241900,0.071513,no
+primary,011,Broward County,304,1,34,0.111842,0.081147,0.152225,0.077045,no
+primary,011,Broward County,304,2,19,0.062500,0.040374,0.095545,0.052153,no
+primary,011,Broward County,304,3,16,0.052632,0.032653,0.083775,0.055314,no
+primary,011,Broward County,304,4,15,0.049342,0.030127,0.079805,0.032398,no
+primary,011,Broward County,304,5,2,0.006579,0.001806,0.023666,0.042276,no
+primary,011,Broward County,304,6,8,0.026316,0.013394,0.051060,0.037139,no
+primary,011,Broward County,304,7,2,0.006579,0.001806,0.023666,0.046227,no
+primary,011,Broward County,304,8,2,0.006579,0.001806,0.023666,0.049783,no
+primary,011,Broward County,304,9,13,0.042763,0.025159,0.071779,0.035164,no
+primary,011,Broward County,304,10,18,0.059211,0.037778,0.091644,0.050178,no
+primary,011,Broward County,304,11,12,0.039474,0.022722,0.067718,0.038720,no
+primary,011,Broward County,304,12,2,0.006579,0.001806,0.023666,0.054129,no
+primary,011,Broward County,304,13,10,0.032895,0.017964,0.059483,0.031213,no
+primary,011,Broward County,304,14,37,0.121711,0.089604,0.163258,0.086132,no
+primary,011,Broward County,304,15,3,0.009868,0.003362,0.028608,0.037139,no
+primary,011,Broward County,304,16,2,0.006579,0.001806,0.023666,0.060055,no
+primary,011,Broward County,304,17,10,0.032895,0.017964,0.059483,0.032003,no
+primary,011,Broward County,304,18,15,0.049342,0.030127,0.079805,0.038325,no
+primary,011,Broward County,304,19,6,0.019737,0.009076,0.042384,0.043461,no
+primary,011,Broward County,304,20,2,0.006579,0.001806,0.023666,0.071513,no
+primary,013,Calhoun County,0,1,0,,,,0.077045,yes
+primary,013,Calhoun County,0,2,0,,,,0.052153,yes
+primary,013,Calhoun County,0,3,0,,,,0.055314,yes
+primary,013,Calhoun County,0,4,0,,,,0.032398,yes
+primary,013,Calhoun County,0,5,0,,,,0.042276,yes
+primary,013,Calhoun County,0,6,0,,,,0.037139,yes
+primary,013,Calhoun County,0,7,0,,,,0.046227,yes
+primary,013,Calhoun County,0,8,0,,,,0.049783,yes
+primary,013,Calhoun County,0,9,0,,,,0.035164,yes
+primary,013,Calhoun County,0,10,0,,,,0.050178,yes
+primary,013,Calhoun County,0,11,0,,,,0.038720,yes
+primary,013,Calhoun County,0,12,0,,,,0.054129,yes
+primary,013,Calhoun County,0,13,0,,,,0.031213,yes
+primary,013,Calhoun County,0,14,0,,,,0.086132,yes
+primary,013,Calhoun County,0,15,0,,,,0.037139,yes
+primary,013,Calhoun County,0,16,0,,,,0.060055,yes
+primary,013,Calhoun County,0,17,0,,,,0.032003,yes
+primary,013,Calhoun County,0,18,0,,,,0.038325,yes
+primary,013,Calhoun County,0,19,0,,,,0.043461,yes
+primary,013,Calhoun County,0,20,0,,,,0.071513,yes
+primary,015,Charlotte County,14,1,0,,,,0.077045,yes
+primary,015,Charlotte County,14,2,0,,,,0.052153,yes
+primary,015,Charlotte County,14,3,1,,,,0.055314,yes
+primary,015,Charlotte County,14,4,0,,,,0.032398,yes
+primary,015,Charlotte County,14,5,0,,,,0.042276,yes
+primary,015,Charlotte County,14,6,1,,,,0.037139,yes
+primary,015,Charlotte County,14,7,0,,,,0.046227,yes
+primary,015,Charlotte County,14,8,0,,,,0.049783,yes
+primary,015,Charlotte County,14,9,0,,,,0.035164,yes
+primary,015,Charlotte County,14,10,0,,,,0.050178,yes
+primary,015,Charlotte County,14,11,0,,,,0.038720,yes
+primary,015,Charlotte County,14,12,0,,,,0.054129,yes
+primary,015,Charlotte County,14,13,0,,,,0.031213,yes
+primary,015,Charlotte County,14,14,1,,,,0.086132,yes
+primary,015,Charlotte County,14,15,1,,,,0.037139,yes
+primary,015,Charlotte County,14,16,0,,,,0.060055,yes
+primary,015,Charlotte County,14,17,0,,,,0.032003,yes
+primary,015,Charlotte County,14,18,0,,,,0.038325,yes
+primary,015,Charlotte County,14,19,2,,,,0.043461,yes
+primary,015,Charlotte County,14,20,0,,,,0.071513,yes
+primary,017,Citrus County,23,1,2,0.086957,0.024180,0.267960,0.077045,no
+primary,017,Citrus County,23,2,2,0.086957,0.024180,0.267960,0.052153,no
+primary,017,Citrus County,23,3,0,0.000000,0.000000,0.143117,0.055314,no
+primary,017,Citrus County,23,4,2,0.086957,0.024180,0.267960,0.032398,no
+primary,017,Citrus County,23,5,1,0.043478,0.007717,0.209912,0.042276,no
+primary,017,Citrus County,23,6,0,0.000000,0.000000,0.143117,0.037139,no
+primary,017,Citrus County,23,7,1,0.043478,0.007717,0.209912,0.046227,no
+primary,017,Citrus County,23,8,1,0.043478,0.007717,0.209912,0.049783,no
+primary,017,Citrus County,23,9,0,0.000000,0.000000,0.143117,0.035164,no
+primary,017,Citrus County,23,10,1,0.043478,0.007717,0.209912,0.050178,no
+primary,017,Citrus County,23,11,1,0.043478,0.007717,0.209912,0.038720,no
+primary,017,Citrus County,23,12,1,0.043478,0.007717,0.209912,0.054129,no
+primary,017,Citrus County,23,13,0,0.000000,0.000000,0.143117,0.031213,no
+primary,017,Citrus County,23,14,1,0.043478,0.007717,0.209912,0.086132,no
+primary,017,Citrus County,23,15,1,0.043478,0.007717,0.209912,0.037139,no
+primary,017,Citrus County,23,16,3,0.130435,0.045377,0.321275,0.060055,no
+primary,017,Citrus County,23,17,0,0.000000,0.000000,0.143117,0.032003,no
+primary,017,Citrus County,23,18,0,0.000000,0.000000,0.143117,0.038325,no
+primary,017,Citrus County,23,19,0,0.000000,0.000000,0.143117,0.043461,no
+primary,017,Citrus County,23,20,3,0.130435,0.045377,0.321275,0.071513,no
+primary,019,Clay County,21,1,3,0.142857,0.049810,0.346361,0.077045,no
+primary,019,Clay County,21,2,3,0.142857,0.049810,0.346361,0.052153,no
+primary,019,Clay County,21,3,0,0.000000,0.000000,0.154639,0.055314,no
+primary,019,Clay County,21,4,3,0.142857,0.049810,0.346361,0.032398,no
+primary,019,Clay County,21,5,2,0.095238,0.026519,0.289141,0.042276,no
+primary,019,Clay County,21,6,0,0.000000,0.000000,0.154639,0.037139,no
+primary,019,Clay County,21,7,2,0.095238,0.026519,0.289141,0.046227,no
+primary,019,Clay County,21,8,2,0.095238,0.026519,0.289141,0.049783,no
+primary,019,Clay County,21,9,0,0.000000,0.000000,0.154639,0.035164,no
+primary,019,Clay County,21,10,0,0.000000,0.000000,0.154639,0.050178,no
+primary,019,Clay County,21,11,1,0.047619,0.008456,0.226694,0.038720,no
+primary,019,Clay County,21,12,2,0.095238,0.026519,0.289141,0.054129,no
+primary,019,Clay County,21,13,0,0.000000,0.000000,0.154639,0.031213,no
+primary,019,Clay County,21,14,4,0.190476,0.076676,0.400006,0.086132,no
+primary,019,Clay County,21,15,0,0.000000,0.000000,0.154639,0.037139,no
+primary,019,Clay County,21,16,4,0.190476,0.076676,0.400006,0.060055,no
+primary,019,Clay County,21,17,2,0.095238,0.026519,0.289141,0.032003,no
+primary,019,Clay County,21,18,2,0.095238,0.026519,0.289141,0.038325,no
+primary,019,Clay County,21,19,2,0.095238,0.026519,0.289141,0.043461,no
+primary,019,Clay County,21,20,5,0.238095,0.106280,0.450912,0.071513,no
+primary,021,Collier County,22,1,3,0.136364,0.047490,0.333350,0.077045,no
+primary,021,Collier County,22,2,1,0.045455,0.008069,0.217980,0.052153,no
+primary,021,Collier County,22,3,1,0.045455,0.008069,0.217980,0.055314,no
+primary,021,Collier County,22,4,1,0.045455,0.008069,0.217980,0.032398,no
+primary,021,Collier County,22,5,1,0.045455,0.008069,0.217980,0.042276,no
+primary,021,Collier County,22,6,0,0.000000,0.000000,0.148655,0.037139,no
+primary,021,Collier County,22,7,1,0.045455,0.008069,0.217980,0.046227,no
+primary,021,Collier County,22,8,1,0.045455,0.008069,0.217980,0.049783,no
+primary,021,Collier County,22,9,0,0.000000,0.000000,0.148655,0.035164,no
+primary,021,Collier County,22,10,1,0.045455,0.008069,0.217980,0.050178,no
+primary,021,Collier County,22,11,0,0.000000,0.000000,0.148655,0.038720,no
+primary,021,Collier County,22,12,1,0.045455,0.008069,0.217980,0.054129,no
+primary,021,Collier County,22,13,0,0.000000,0.000000,0.148655,0.031213,no
+primary,021,Collier County,22,14,4,0.181818,0.073069,0.385166,0.086132,no
+primary,021,Collier County,22,15,1,0.045455,0.008069,0.217980,0.037139,no
+primary,021,Collier County,22,16,1,0.045455,0.008069,0.217980,0.060055,no
+primary,021,Collier County,22,17,0,0.000000,0.000000,0.148655,0.032003,no
+primary,021,Collier County,22,18,0,0.000000,0.000000,0.148655,0.038325,no
+primary,021,Collier County,22,19,2,0.090909,0.025295,0.278149,0.043461,no
+primary,021,Collier County,22,20,2,0.090909,0.025295,0.278149,0.071513,no
+primary,023,Columbia County,5,1,1,,,,0.077045,yes
+primary,023,Columbia County,5,2,1,,,,0.052153,yes
+primary,023,Columbia County,5,3,0,,,,0.055314,yes
+primary,023,Columbia County,5,4,0,,,,0.032398,yes
+primary,023,Columbia County,5,5,1,,,,0.042276,yes
+primary,023,Columbia County,5,6,0,,,,0.037139,yes
+primary,023,Columbia County,5,7,1,,,,0.046227,yes
+primary,023,Columbia County,5,8,1,,,,0.049783,yes
+primary,023,Columbia County,5,9,0,,,,0.035164,yes
+primary,023,Columbia County,5,10,0,,,,0.050178,yes
+primary,023,Columbia County,5,11,0,,,,0.038720,yes
+primary,023,Columbia County,5,12,1,,,,0.054129,yes
+primary,023,Columbia County,5,13,0,,,,0.031213,yes
+primary,023,Columbia County,5,14,0,,,,0.086132,yes
+primary,023,Columbia County,5,15,0,,,,0.037139,yes
+primary,023,Columbia County,5,16,1,,,,0.060055,yes
+primary,023,Columbia County,5,17,0,,,,0.032003,yes
+primary,023,Columbia County,5,18,0,,,,0.038325,yes
+primary,023,Columbia County,5,19,0,,,,0.043461,yes
+primary,023,Columbia County,5,20,1,,,,0.071513,yes
+primary,027,DeSoto County,8,1,2,,,,0.077045,yes
+primary,027,DeSoto County,8,2,1,,,,0.052153,yes
+primary,027,DeSoto County,8,3,0,,,,0.055314,yes
+primary,027,DeSoto County,8,4,2,,,,0.032398,yes
+primary,027,DeSoto County,8,5,0,,,,0.042276,yes
+primary,027,DeSoto County,8,6,0,,,,0.037139,yes
+primary,027,DeSoto County,8,7,0,,,,0.046227,yes
+primary,027,DeSoto County,8,8,2,,,,0.049783,yes
+primary,027,DeSoto County,8,9,0,,,,0.035164,yes
+primary,027,DeSoto County,8,10,1,,,,0.050178,yes
+primary,027,DeSoto County,8,11,0,,,,0.038720,yes
+primary,027,DeSoto County,8,12,2,,,,0.054129,yes
+primary,027,DeSoto County,8,13,0,,,,0.031213,yes
+primary,027,DeSoto County,8,14,0,,,,0.086132,yes
+primary,027,DeSoto County,8,15,1,,,,0.037139,yes
+primary,027,DeSoto County,8,16,0,,,,0.060055,yes
+primary,027,DeSoto County,8,17,0,,,,0.032003,yes
+primary,027,DeSoto County,8,18,0,,,,0.038325,yes
+primary,027,DeSoto County,8,19,0,,,,0.043461,yes
+primary,027,DeSoto County,8,20,0,,,,0.071513,yes
+primary,029,Dixie County,1,1,0,,,,0.077045,yes
+primary,029,Dixie County,1,2,0,,,,0.052153,yes
+primary,029,Dixie County,1,3,0,,,,0.055314,yes
+primary,029,Dixie County,1,4,0,,,,0.032398,yes
+primary,029,Dixie County,1,5,0,,,,0.042276,yes
+primary,029,Dixie County,1,6,0,,,,0.037139,yes
+primary,029,Dixie County,1,7,0,,,,0.046227,yes
+primary,029,Dixie County,1,8,0,,,,0.049783,yes
+primary,029,Dixie County,1,9,0,,,,0.035164,yes
+primary,029,Dixie County,1,10,0,,,,0.050178,yes
+primary,029,Dixie County,1,11,0,,,,0.038720,yes
+primary,029,Dixie County,1,12,0,,,,0.054129,yes
+primary,029,Dixie County,1,13,0,,,,0.031213,yes
+primary,029,Dixie County,1,14,0,,,,0.086132,yes
+primary,029,Dixie County,1,15,0,,,,0.037139,yes
+primary,029,Dixie County,1,16,0,,,,0.060055,yes
+primary,029,Dixie County,1,17,0,,,,0.032003,yes
+primary,029,Dixie County,1,18,0,,,,0.038325,yes
+primary,029,Dixie County,1,19,1,,,,0.043461,yes
+primary,029,Dixie County,1,20,0,,,,0.071513,yes
+primary,031,Duval County,164,1,11,0.067073,0.037862,0.116101,0.077045,no
+primary,031,Duval County,164,2,7,0.042683,0.020827,0.085472,0.052153,no
+primary,031,Duval County,164,3,6,0.036585,0.016873,0.077510,0.055314,no
+primary,031,Duval County,164,4,4,0.024390,0.009525,0.061027,0.032398,no
+primary,031,Duval County,164,5,1,0.006098,0.001077,0.033726,0.042276,no
+primary,031,Duval County,164,6,6,0.036585,0.016873,0.077510,0.037139,no
+primary,031,Duval County,164,7,2,0.012195,0.003351,0.043369,0.046227,no
+primary,031,Duval County,164,8,1,0.006098,0.001077,0.033726,0.049783,no
+primary,031,Duval County,164,9,21,0.128049,0.085299,0.187825,0.035164,no
+primary,031,Duval County,164,10,9,0.054878,0.029137,0.100995,0.050178,no
+primary,031,Duval County,164,11,7,0.042683,0.020827,0.085472,0.038720,no
+primary,031,Duval County,164,12,2,0.012195,0.003351,0.043369,0.054129,no
+primary,031,Duval County,164,13,6,0.036585,0.016873,0.077510,0.031213,no
+primary,031,Duval County,164,14,15,0.091463,0.056212,0.145416,0.086132,no
+primary,031,Duval County,164,15,5,0.030488,0.013091,0.069376,0.037139,no
+primary,031,Duval County,164,16,1,0.006098,0.001077,0.033726,0.060055,no
+primary,031,Duval County,164,17,15,0.091463,0.056212,0.145416,0.032003,no
+primary,031,Duval County,164,18,10,0.060976,0.033455,0.108593,0.038325,no
+primary,031,Duval County,164,19,9,0.054878,0.029137,0.100995,0.043461,no
+primary,031,Duval County,164,20,4,0.024390,0.009525,0.061027,0.071513,no
+primary,033,Escambia County,69,1,3,0.043478,0.014896,0.120212,0.077045,no
+primary,033,Escambia County,69,2,2,0.028986,0.007985,0.099666,0.052153,no
+primary,033,Escambia County,69,3,2,0.028986,0.007985,0.099666,0.055314,no
+primary,033,Escambia County,69,4,0,0.000000,0.000000,0.052737,0.032398,no
+primary,033,Escambia County,69,5,0,0.000000,0.000000,0.052737,0.042276,no
+primary,033,Escambia County,69,6,2,0.028986,0.007985,0.099666,0.037139,no
+primary,033,Escambia County,69,7,0,0.000000,0.000000,0.052737,0.046227,no
+primary,033,Escambia County,69,8,0,0.000000,0.000000,0.052737,0.049783,no
+primary,033,Escambia County,69,9,7,0.101449,0.050017,0.194919,0.035164,no
+primary,033,Escambia County,69,10,1,0.014493,0.002563,0.077631,0.050178,no
+primary,033,Escambia County,69,11,2,0.028986,0.007985,0.099666,0.038720,no
+primary,033,Escambia County,69,12,0,0.000000,0.000000,0.052737,0.054129,no
+primary,033,Escambia County,69,13,1,0.014493,0.002563,0.077631,0.031213,no
+primary,033,Escambia County,69,14,0,0.000000,0.000000,0.052737,0.086132,no
+primary,033,Escambia County,69,15,6,0.086957,0.040464,0.177015,0.037139,no
+primary,033,Escambia County,69,16,0,0.000000,0.000000,0.052737,0.060055,no
+primary,033,Escambia County,69,17,1,0.014493,0.002563,0.077631,0.032003,no
+primary,033,Escambia County,69,18,0,0.000000,0.000000,0.052737,0.038325,no
+primary,033,Escambia County,69,19,5,0.072464,0.031348,0.158674,0.043461,no
+primary,033,Escambia County,69,20,0,0.000000,0.000000,0.052737,0.071513,no
+primary,035,Flagler County,10,1,1,,,,0.077045,yes
+primary,035,Flagler County,10,2,1,,,,0.052153,yes
+primary,035,Flagler County,10,3,0,,,,0.055314,yes
+primary,035,Flagler County,10,4,1,,,,0.032398,yes
+primary,035,Flagler County,10,5,2,,,,0.042276,yes
+primary,035,Flagler County,10,6,0,,,,0.037139,yes
+primary,035,Flagler County,10,7,3,,,,0.046227,yes
+primary,035,Flagler County,10,8,2,,,,0.049783,yes
+primary,035,Flagler County,10,9,0,,,,0.035164,yes
+primary,035,Flagler County,10,10,0,,,,0.050178,yes
+primary,035,Flagler County,10,11,0,,,,0.038720,yes
+primary,035,Flagler County,10,12,3,,,,0.054129,yes
+primary,035,Flagler County,10,13,0,,,,0.031213,yes
+primary,035,Flagler County,10,14,0,,,,0.086132,yes
+primary,035,Flagler County,10,15,0,,,,0.037139,yes
+primary,035,Flagler County,10,16,2,,,,0.060055,yes
+primary,035,Flagler County,10,17,0,,,,0.032003,yes
+primary,035,Flagler County,10,18,0,,,,0.038325,yes
+primary,035,Flagler County,10,19,0,,,,0.043461,yes
+primary,035,Flagler County,10,20,4,,,,0.071513,yes
+primary,037,Franklin County,0,1,0,,,,0.077045,yes
+primary,037,Franklin County,0,2,0,,,,0.052153,yes
+primary,037,Franklin County,0,3,0,,,,0.055314,yes
+primary,037,Franklin County,0,4,0,,,,0.032398,yes
+primary,037,Franklin County,0,5,0,,,,0.042276,yes
+primary,037,Franklin County,0,6,0,,,,0.037139,yes
+primary,037,Franklin County,0,7,0,,,,0.046227,yes
+primary,037,Franklin County,0,8,0,,,,0.049783,yes
+primary,037,Franklin County,0,9,0,,,,0.035164,yes
+primary,037,Franklin County,0,10,0,,,,0.050178,yes
+primary,037,Franklin County,0,11,0,,,,0.038720,yes
+primary,037,Franklin County,0,12,0,,,,0.054129,yes
+primary,037,Franklin County,0,13,0,,,,0.031213,yes
+primary,037,Franklin County,0,14,0,,,,0.086132,yes
+primary,037,Franklin County,0,15,0,,,,0.037139,yes
+primary,037,Franklin County,0,16,0,,,,0.060055,yes
+primary,037,Franklin County,0,17,0,,,,0.032003,yes
+primary,037,Franklin County,0,18,0,,,,0.038325,yes
+primary,037,Franklin County,0,19,0,,,,0.043461,yes
+primary,037,Franklin County,0,20,0,,,,0.071513,yes
+primary,039,Gadsden County,4,1,1,,,,0.077045,yes
+primary,039,Gadsden County,4,2,1,,,,0.052153,yes
+primary,039,Gadsden County,4,3,0,,,,0.055314,yes
+primary,039,Gadsden County,4,4,0,,,,0.032398,yes
+primary,039,Gadsden County,4,5,0,,,,0.042276,yes
+primary,039,Gadsden County,4,6,0,,,,0.037139,yes
+primary,039,Gadsden County,4,7,0,,,,0.046227,yes
+primary,039,Gadsden County,4,8,0,,,,0.049783,yes
+primary,039,Gadsden County,4,9,0,,,,0.035164,yes
+primary,039,Gadsden County,4,10,0,,,,0.050178,yes
+primary,039,Gadsden County,4,11,0,,,,0.038720,yes
+primary,039,Gadsden County,4,12,0,,,,0.054129,yes
+primary,039,Gadsden County,4,13,0,,,,0.031213,yes
+primary,039,Gadsden County,4,14,0,,,,0.086132,yes
+primary,039,Gadsden County,4,15,0,,,,0.037139,yes
+primary,039,Gadsden County,4,16,0,,,,0.060055,yes
+primary,039,Gadsden County,4,17,0,,,,0.032003,yes
+primary,039,Gadsden County,4,18,0,,,,0.038325,yes
+primary,039,Gadsden County,4,19,0,,,,0.043461,yes
+primary,039,Gadsden County,4,20,0,,,,0.071513,yes
+primary,041,Gilchrist County,0,1,0,,,,0.077045,yes
+primary,041,Gilchrist County,0,2,0,,,,0.052153,yes
+primary,041,Gilchrist County,0,3,0,,,,0.055314,yes
+primary,041,Gilchrist County,0,4,0,,,,0.032398,yes
+primary,041,Gilchrist County,0,5,0,,,,0.042276,yes
+primary,041,Gilchrist County,0,6,0,,,,0.037139,yes
+primary,041,Gilchrist County,0,7,0,,,,0.046227,yes
+primary,041,Gilchrist County,0,8,0,,,,0.049783,yes
+primary,041,Gilchrist County,0,9,0,,,,0.035164,yes
+primary,041,Gilchrist County,0,10,0,,,,0.050178,yes
+primary,041,Gilchrist County,0,11,0,,,,0.038720,yes
+primary,041,Gilchrist County,0,12,0,,,,0.054129,yes
+primary,041,Gilchrist County,0,13,0,,,,0.031213,yes
+primary,041,Gilchrist County,0,14,0,,,,0.086132,yes
+primary,041,Gilchrist County,0,15,0,,,,0.037139,yes
+primary,041,Gilchrist County,0,16,0,,,,0.060055,yes
+primary,041,Gilchrist County,0,17,0,,,,0.032003,yes
+primary,041,Gilchrist County,0,18,0,,,,0.038325,yes
+primary,041,Gilchrist County,0,19,0,,,,0.043461,yes
+primary,041,Gilchrist County,0,20,0,,,,0.071513,yes
+primary,043,Glades County,0,1,0,,,,0.077045,yes
+primary,043,Glades County,0,2,0,,,,0.052153,yes
+primary,043,Glades County,0,3,0,,,,0.055314,yes
+primary,043,Glades County,0,4,0,,,,0.032398,yes
+primary,043,Glades County,0,5,0,,,,0.042276,yes
+primary,043,Glades County,0,6,0,,,,0.037139,yes
+primary,043,Glades County,0,7,0,,,,0.046227,yes
+primary,043,Glades County,0,8,0,,,,0.049783,yes
+primary,043,Glades County,0,9,0,,,,0.035164,yes
+primary,043,Glades County,0,10,0,,,,0.050178,yes
+primary,043,Glades County,0,11,0,,,,0.038720,yes
+primary,043,Glades County,0,12,0,,,,0.054129,yes
+primary,043,Glades County,0,13,0,,,,0.031213,yes
+primary,043,Glades County,0,14,0,,,,0.086132,yes
+primary,043,Glades County,0,15,0,,,,0.037139,yes
+primary,043,Glades County,0,16,0,,,,0.060055,yes
+primary,043,Glades County,0,17,0,,,,0.032003,yes
+primary,043,Glades County,0,18,0,,,,0.038325,yes
+primary,043,Glades County,0,19,0,,,,0.043461,yes
+primary,043,Glades County,0,20,0,,,,0.071513,yes
+primary,045,Gulf County,0,1,0,,,,0.077045,yes
+primary,045,Gulf County,0,2,0,,,,0.052153,yes
+primary,045,Gulf County,0,3,0,,,,0.055314,yes
+primary,045,Gulf County,0,4,0,,,,0.032398,yes
+primary,045,Gulf County,0,5,0,,,,0.042276,yes
+primary,045,Gulf County,0,6,0,,,,0.037139,yes
+primary,045,Gulf County,0,7,0,,,,0.046227,yes
+primary,045,Gulf County,0,8,0,,,,0.049783,yes
+primary,045,Gulf County,0,9,0,,,,0.035164,yes
+primary,045,Gulf County,0,10,0,,,,0.050178,yes
+primary,045,Gulf County,0,11,0,,,,0.038720,yes
+primary,045,Gulf County,0,12,0,,,,0.054129,yes
+primary,045,Gulf County,0,13,0,,,,0.031213,yes
+primary,045,Gulf County,0,14,0,,,,0.086132,yes
+primary,045,Gulf County,0,15,0,,,,0.037139,yes
+primary,045,Gulf County,0,16,0,,,,0.060055,yes
+primary,045,Gulf County,0,17,0,,,,0.032003,yes
+primary,045,Gulf County,0,18,0,,,,0.038325,yes
+primary,045,Gulf County,0,19,0,,,,0.043461,yes
+primary,045,Gulf County,0,20,0,,,,0.071513,yes
+primary,047,Hamilton County,0,1,0,,,,0.077045,yes
+primary,047,Hamilton County,0,2,0,,,,0.052153,yes
+primary,047,Hamilton County,0,3,0,,,,0.055314,yes
+primary,047,Hamilton County,0,4,0,,,,0.032398,yes
+primary,047,Hamilton County,0,5,0,,,,0.042276,yes
+primary,047,Hamilton County,0,6,0,,,,0.037139,yes
+primary,047,Hamilton County,0,7,0,,,,0.046227,yes
+primary,047,Hamilton County,0,8,0,,,,0.049783,yes
+primary,047,Hamilton County,0,9,0,,,,0.035164,yes
+primary,047,Hamilton County,0,10,0,,,,0.050178,yes
+primary,047,Hamilton County,0,11,0,,,,0.038720,yes
+primary,047,Hamilton County,0,12,0,,,,0.054129,yes
+primary,047,Hamilton County,0,13,0,,,,0.031213,yes
+primary,047,Hamilton County,0,14,0,,,,0.086132,yes
+primary,047,Hamilton County,0,15,0,,,,0.037139,yes
+primary,047,Hamilton County,0,16,0,,,,0.060055,yes
+primary,047,Hamilton County,0,17,0,,,,0.032003,yes
+primary,047,Hamilton County,0,18,0,,,,0.038325,yes
+primary,047,Hamilton County,0,19,0,,,,0.043461,yes
+primary,047,Hamilton County,0,20,0,,,,0.071513,yes
+primary,049,Hardee County,8,1,0,,,,0.077045,yes
+primary,049,Hardee County,8,2,0,,,,0.052153,yes
+primary,049,Hardee County,8,3,0,,,,0.055314,yes
+primary,049,Hardee County,8,4,0,,,,0.032398,yes
+primary,049,Hardee County,8,5,6,,,,0.042276,yes
+primary,049,Hardee County,8,6,0,,,,0.037139,yes
+primary,049,Hardee County,8,7,6,,,,0.046227,yes
+primary,049,Hardee County,8,8,6,,,,0.049783,yes
+primary,049,Hardee County,8,9,0,,,,0.035164,yes
+primary,049,Hardee County,8,10,0,,,,0.050178,yes
+primary,049,Hardee County,8,11,0,,,,0.038720,yes
+primary,049,Hardee County,8,12,6,,,,0.054129,yes
+primary,049,Hardee County,8,13,0,,,,0.031213,yes
+primary,049,Hardee County,8,14,0,,,,0.086132,yes
+primary,049,Hardee County,8,15,0,,,,0.037139,yes
+primary,049,Hardee County,8,16,6,,,,0.060055,yes
+primary,049,Hardee County,8,17,0,,,,0.032003,yes
+primary,049,Hardee County,8,18,0,,,,0.038325,yes
+primary,049,Hardee County,8,19,0,,,,0.043461,yes
+primary,049,Hardee County,8,20,6,,,,0.071513,yes
+primary,051,Hendry County,3,1,0,,,,0.077045,yes
+primary,051,Hendry County,3,2,0,,,,0.052153,yes
+primary,051,Hendry County,3,3,0,,,,0.055314,yes
+primary,051,Hendry County,3,4,0,,,,0.032398,yes
+primary,051,Hendry County,3,5,0,,,,0.042276,yes
+primary,051,Hendry County,3,6,0,,,,0.037139,yes
+primary,051,Hendry County,3,7,0,,,,0.046227,yes
+primary,051,Hendry County,3,8,0,,,,0.049783,yes
+primary,051,Hendry County,3,9,0,,,,0.035164,yes
+primary,051,Hendry County,3,10,0,,,,0.050178,yes
+primary,051,Hendry County,3,11,0,,,,0.038720,yes
+primary,051,Hendry County,3,12,0,,,,0.054129,yes
+primary,051,Hendry County,3,13,0,,,,0.031213,yes
+primary,051,Hendry County,3,14,0,,,,0.086132,yes
+primary,051,Hendry County,3,15,0,,,,0.037139,yes
+primary,051,Hendry County,3,16,0,,,,0.060055,yes
+primary,051,Hendry County,3,17,0,,,,0.032003,yes
+primary,051,Hendry County,3,18,0,,,,0.038325,yes
+primary,051,Hendry County,3,19,0,,,,0.043461,yes
+primary,051,Hendry County,3,20,0,,,,0.071513,yes
+primary,053,Hernando County,21,1,4,0.190476,0.076676,0.400006,0.077045,no
+primary,053,Hernando County,21,2,4,0.190476,0.076676,0.400006,0.052153,no
+primary,053,Hernando County,21,3,2,0.095238,0.026519,0.289141,0.055314,no
+primary,053,Hernando County,21,4,3,0.142857,0.049810,0.346361,0.032398,no
+primary,053,Hernando County,21,5,2,0.095238,0.026519,0.289141,0.042276,no
+primary,053,Hernando County,21,6,2,0.095238,0.026519,0.289141,0.037139,no
+primary,053,Hernando County,21,7,3,0.142857,0.049810,0.346361,0.046227,no
+primary,053,Hernando County,21,8,3,0.142857,0.049810,0.346361,0.049783,no
+primary,053,Hernando County,21,9,0,0.000000,0.000000,0.154639,0.035164,no
+primary,053,Hernando County,21,10,1,0.047619,0.008456,0.226694,0.050178,no
+primary,053,Hernando County,21,11,1,0.047619,0.008456,0.226694,0.038720,no
+primary,053,Hernando County,21,12,4,0.190476,0.076676,0.400006,0.054129,no
+primary,053,Hernando County,21,13,1,0.047619,0.008456,0.226694,0.031213,no
+primary,053,Hernando County,21,14,0,0.000000,0.000000,0.154639,0.086132,no
+primary,053,Hernando County,21,15,1,0.047619,0.008456,0.226694,0.037139,no
+primary,053,Hernando County,21,16,5,0.238095,0.106280,0.450912,0.060055,no
+primary,053,Hernando County,21,17,0,0.000000,0.000000,0.154639,0.032003,no
+primary,053,Hernando County,21,18,0,0.000000,0.000000,0.154639,0.038325,no
+primary,053,Hernando County,21,19,1,0.047619,0.008456,0.226694,0.043461,no
+primary,053,Hernando County,21,20,6,0.285714,0.138139,0.499564,0.071513,no
+primary,055,Highlands County,11,1,0,,,,0.077045,yes
+primary,055,Highlands County,11,2,0,,,,0.052153,yes
+primary,055,Highlands County,11,3,0,,,,0.055314,yes
+primary,055,Highlands County,11,4,0,,,,0.032398,yes
+primary,055,Highlands County,11,5,4,,,,0.042276,yes
+primary,055,Highlands County,11,6,0,,,,0.037139,yes
+primary,055,Highlands County,11,7,4,,,,0.046227,yes
+primary,055,Highlands County,11,8,4,,,,0.049783,yes
+primary,055,Highlands County,11,9,0,,,,0.035164,yes
+primary,055,Highlands County,11,10,0,,,,0.050178,yes
+primary,055,Highlands County,11,11,1,,,,0.038720,yes
+primary,055,Highlands County,11,12,4,,,,0.054129,yes
+primary,055,Highlands County,11,13,0,,,,0.031213,yes
+primary,055,Highlands County,11,14,1,,,,0.086132,yes
+primary,055,Highlands County,11,15,1,,,,0.037139,yes
+primary,055,Highlands County,11,16,6,,,,0.060055,yes
+primary,055,Highlands County,11,17,0,,,,0.032003,yes
+primary,055,Highlands County,11,18,0,,,,0.038325,yes
+primary,055,Highlands County,11,19,0,,,,0.043461,yes
+primary,055,Highlands County,11,20,7,,,,0.071513,yes
+primary,057,Hillsborough County,234,1,11,0.047009,0.026449,0.082201,0.077045,no
+primary,057,Hillsborough County,234,2,9,0.038462,0.020364,0.071468,0.052153,no
+primary,057,Hillsborough County,234,3,12,0.051282,0.029576,0.087483,0.055314,no
+primary,057,Hillsborough County,234,4,5,0.021368,0.009161,0.049036,0.032398,no
+primary,057,Hillsborough County,234,5,8,0.034188,0.017424,0.066000,0.042276,no
+primary,057,Hillsborough County,234,6,11,0.047009,0.026449,0.082201,0.037139,no
+primary,057,Hillsborough County,234,7,8,0.034188,0.017424,0.066000,0.046227,no
+primary,057,Hillsborough County,234,8,9,0.038462,0.020364,0.071468,0.049783,no
+primary,057,Hillsborough County,234,9,4,0.017094,0.006667,0.043120,0.035164,no
+primary,057,Hillsborough County,234,10,8,0.034188,0.017424,0.066000,0.050178,no
+primary,057,Hillsborough County,234,11,8,0.034188,0.017424,0.066000,0.038720,no
+primary,057,Hillsborough County,234,12,9,0.038462,0.020364,0.071468,0.054129,no
+primary,057,Hillsborough County,234,13,3,0.012821,0.004370,0.037009,0.031213,no
+primary,057,Hillsborough County,234,14,24,0.102564,0.069895,0.148071,0.086132,no
+primary,057,Hillsborough County,234,15,16,0.068376,0.042523,0.108172,0.037139,no
+primary,057,Hillsborough County,234,16,13,0.055556,0.032751,0.092717,0.060055,no
+primary,057,Hillsborough County,234,17,6,0.025641,0.011803,0.054802,0.032003,no
+primary,057,Hillsborough County,234,18,16,0.068376,0.042523,0.108172,0.038325,no
+primary,057,Hillsborough County,234,19,12,0.051282,0.029576,0.087483,0.043461,no
+primary,057,Hillsborough County,234,20,17,0.072650,0.045850,0.113253,0.071513,no
+primary,059,Holmes County,0,1,0,,,,0.077045,yes
+primary,059,Holmes County,0,2,0,,,,0.052153,yes
+primary,059,Holmes County,0,3,0,,,,0.055314,yes
+primary,059,Holmes County,0,4,0,,,,0.032398,yes
+primary,059,Holmes County,0,5,0,,,,0.042276,yes
+primary,059,Holmes County,0,6,0,,,,0.037139,yes
+primary,059,Holmes County,0,7,0,,,,0.046227,yes
+primary,059,Holmes County,0,8,0,,,,0.049783,yes
+primary,059,Holmes County,0,9,0,,,,0.035164,yes
+primary,059,Holmes County,0,10,0,,,,0.050178,yes
+primary,059,Holmes County,0,11,0,,,,0.038720,yes
+primary,059,Holmes County,0,12,0,,,,0.054129,yes
+primary,059,Holmes County,0,13,0,,,,0.031213,yes
+primary,059,Holmes County,0,14,0,,,,0.086132,yes
+primary,059,Holmes County,0,15,0,,,,0.037139,yes
+primary,059,Holmes County,0,16,0,,,,0.060055,yes
+primary,059,Holmes County,0,17,0,,,,0.032003,yes
+primary,059,Holmes County,0,18,0,,,,0.038325,yes
+primary,059,Holmes County,0,19,0,,,,0.043461,yes
+primary,059,Holmes County,0,20,0,,,,0.071513,yes
+primary,061,Indian River County,13,1,1,,,,0.077045,yes
+primary,061,Indian River County,13,2,1,,,,0.052153,yes
+primary,061,Indian River County,13,3,0,,,,0.055314,yes
+primary,061,Indian River County,13,4,0,,,,0.032398,yes
+primary,061,Indian River County,13,5,0,,,,0.042276,yes
+primary,061,Indian River County,13,6,0,,,,0.037139,yes
+primary,061,Indian River County,13,7,0,,,,0.046227,yes
+primary,061,Indian River County,13,8,0,,,,0.049783,yes
+primary,061,Indian River County,13,9,1,,,,0.035164,yes
+primary,061,Indian River County,13,10,1,,,,0.050178,yes
+primary,061,Indian River County,13,11,0,,,,0.038720,yes
+primary,061,Indian River County,13,12,0,,,,0.054129,yes
+primary,061,Indian River County,13,13,0,,,,0.031213,yes
+primary,061,Indian River County,13,14,0,,,,0.086132,yes
+primary,061,Indian River County,13,15,1,,,,0.037139,yes
+primary,061,Indian River County,13,16,0,,,,0.060055,yes
+primary,061,Indian River County,13,17,0,,,,0.032003,yes
+primary,061,Indian River County,13,18,1,,,,0.038325,yes
+primary,061,Indian River County,13,19,1,,,,0.043461,yes
+primary,061,Indian River County,13,20,0,,,,0.071513,yes
+primary,063,Jackson County,1,1,0,,,,0.077045,yes
+primary,063,Jackson County,1,2,0,,,,0.052153,yes
+primary,063,Jackson County,1,3,0,,,,0.055314,yes
+primary,063,Jackson County,1,4,0,,,,0.032398,yes
+primary,063,Jackson County,1,5,1,,,,0.042276,yes
+primary,063,Jackson County,1,6,0,,,,0.037139,yes
+primary,063,Jackson County,1,7,1,,,,0.046227,yes
+primary,063,Jackson County,1,8,1,,,,0.049783,yes
+primary,063,Jackson County,1,9,0,,,,0.035164,yes
+primary,063,Jackson County,1,10,0,,,,0.050178,yes
+primary,063,Jackson County,1,11,0,,,,0.038720,yes
+primary,063,Jackson County,1,12,1,,,,0.054129,yes
+primary,063,Jackson County,1,13,0,,,,0.031213,yes
+primary,063,Jackson County,1,14,0,,,,0.086132,yes
+primary,063,Jackson County,1,15,0,,,,0.037139,yes
+primary,063,Jackson County,1,16,1,,,,0.060055,yes
+primary,063,Jackson County,1,17,0,,,,0.032003,yes
+primary,063,Jackson County,1,18,0,,,,0.038325,yes
+primary,063,Jackson County,1,19,0,,,,0.043461,yes
+primary,063,Jackson County,1,20,1,,,,0.071513,yes
+primary,065,Jefferson County,0,1,0,,,,0.077045,yes
+primary,065,Jefferson County,0,2,0,,,,0.052153,yes
+primary,065,Jefferson County,0,3,0,,,,0.055314,yes
+primary,065,Jefferson County,0,4,0,,,,0.032398,yes
+primary,065,Jefferson County,0,5,0,,,,0.042276,yes
+primary,065,Jefferson County,0,6,0,,,,0.037139,yes
+primary,065,Jefferson County,0,7,0,,,,0.046227,yes
+primary,065,Jefferson County,0,8,0,,,,0.049783,yes
+primary,065,Jefferson County,0,9,0,,,,0.035164,yes
+primary,065,Jefferson County,0,10,0,,,,0.050178,yes
+primary,065,Jefferson County,0,11,0,,,,0.038720,yes
+primary,065,Jefferson County,0,12,0,,,,0.054129,yes
+primary,065,Jefferson County,0,13,0,,,,0.031213,yes
+primary,065,Jefferson County,0,14,0,,,,0.086132,yes
+primary,065,Jefferson County,0,15,0,,,,0.037139,yes
+primary,065,Jefferson County,0,16,0,,,,0.060055,yes
+primary,065,Jefferson County,0,17,0,,,,0.032003,yes
+primary,065,Jefferson County,0,18,0,,,,0.038325,yes
+primary,065,Jefferson County,0,19,0,,,,0.043461,yes
+primary,065,Jefferson County,0,20,0,,,,0.071513,yes
+primary,067,Lafayette County,0,1,0,,,,0.077045,yes
+primary,067,Lafayette County,0,2,0,,,,0.052153,yes
+primary,067,Lafayette County,0,3,0,,,,0.055314,yes
+primary,067,Lafayette County,0,4,0,,,,0.032398,yes
+primary,067,Lafayette County,0,5,0,,,,0.042276,yes
+primary,067,Lafayette County,0,6,0,,,,0.037139,yes
+primary,067,Lafayette County,0,7,0,,,,0.046227,yes
+primary,067,Lafayette County,0,8,0,,,,0.049783,yes
+primary,067,Lafayette County,0,9,0,,,,0.035164,yes
+primary,067,Lafayette County,0,10,0,,,,0.050178,yes
+primary,067,Lafayette County,0,11,0,,,,0.038720,yes
+primary,067,Lafayette County,0,12,0,,,,0.054129,yes
+primary,067,Lafayette County,0,13,0,,,,0.031213,yes
+primary,067,Lafayette County,0,14,0,,,,0.086132,yes
+primary,067,Lafayette County,0,15,0,,,,0.037139,yes
+primary,067,Lafayette County,0,16,0,,,,0.060055,yes
+primary,067,Lafayette County,0,17,0,,,,0.032003,yes
+primary,067,Lafayette County,0,18,0,,,,0.038325,yes
+primary,067,Lafayette County,0,19,0,,,,0.043461,yes
+primary,067,Lafayette County,0,20,0,,,,0.071513,yes
+primary,069,Lake County,34,1,0,0.000000,0.000000,0.101515,0.077045,no
+primary,069,Lake County,34,2,0,0.000000,0.000000,0.101515,0.052153,no
+primary,069,Lake County,34,3,4,0.117647,0.046714,0.266208,0.055314,no
+primary,069,Lake County,34,4,0,0.000000,0.000000,0.101515,0.032398,no
+primary,069,Lake County,34,5,3,0.088235,0.030466,0.229605,0.042276,no
+primary,069,Lake County,34,6,4,0.117647,0.046714,0.266208,0.037139,no
+primary,069,Lake County,34,7,3,0.088235,0.030466,0.229605,0.046227,no
+primary,069,Lake County,34,8,5,0.147059,0.064494,0.301281,0.049783,no
+primary,069,Lake County,34,9,0,0.000000,0.000000,0.101515,0.035164,no
+primary,069,Lake County,34,10,3,0.088235,0.030466,0.229605,0.050178,no
+primary,069,Lake County,34,11,1,0.029412,0.005211,0.149156,0.038720,no
+primary,069,Lake County,34,12,5,0.147059,0.064494,0.301281,0.054129,no
+primary,069,Lake County,34,13,3,0.088235,0.030466,0.229605,0.031213,no
+primary,069,Lake County,34,14,2,0.058824,0.016283,0.190936,0.086132,no
+primary,069,Lake County,34,15,0,0.000000,0.000000,0.101515,0.037139,no
+primary,069,Lake County,34,16,3,0.088235,0.030466,0.229605,0.060055,no
+primary,069,Lake County,34,17,0,0.000000,0.000000,0.101515,0.032003,no
+primary,069,Lake County,34,18,1,0.029412,0.005211,0.149156,0.038325,no
+primary,069,Lake County,34,19,4,0.117647,0.046714,0.266208,0.043461,no
+primary,069,Lake County,34,20,5,0.147059,0.064494,0.301281,0.071513,no
+primary,071,Lee County,106,1,5,0.047170,0.020314,0.105699,0.077045,no
+primary,071,Lee County,106,2,4,0.037736,0.014771,0.093034,0.052153,no
+primary,071,Lee County,106,3,9,0.084906,0.045312,0.153534,0.055314,no
+primary,071,Lee County,106,4,3,0.028302,0.009671,0.079926,0.032398,no
+primary,071,Lee County,106,5,2,0.018868,0.005190,0.066199,0.042276,no
+primary,071,Lee County,106,6,7,0.066038,0.032354,0.130075,0.037139,no
+primary,071,Lee County,106,7,3,0.028302,0.009671,0.079926,0.046227,no
+primary,071,Lee County,106,8,2,0.018868,0.005190,0.066199,0.049783,no
+primary,071,Lee County,106,9,1,0.009434,0.001667,0.051514,0.035164,no
+primary,071,Lee County,106,10,6,0.056604,0.026198,0.118024,0.050178,no
+primary,071,Lee County,106,11,3,0.028302,0.009671,0.079926,0.038720,no
+primary,071,Lee County,106,12,3,0.028302,0.009671,0.079926,0.054129,no
+primary,071,Lee County,106,13,6,0.056604,0.026198,0.118024,0.031213,no
+primary,071,Lee County,106,14,4,0.037736,0.014771,0.093034,0.086132,no
+primary,071,Lee County,106,15,4,0.037736,0.014771,0.093034,0.037139,no
+primary,071,Lee County,106,16,3,0.028302,0.009671,0.079926,0.060055,no
+primary,071,Lee County,106,17,2,0.018868,0.005190,0.066199,0.032003,no
+primary,071,Lee County,106,18,4,0.037736,0.014771,0.093034,0.038325,no
+primary,071,Lee County,106,19,2,0.018868,0.005190,0.066199,0.043461,no
+primary,071,Lee County,106,20,5,0.047170,0.020314,0.105699,0.071513,no
+primary,073,Leon County,46,1,5,0.108696,0.047331,0.230378,0.077045,no
+primary,073,Leon County,46,2,4,0.086957,0.034336,0.203247,0.052153,no
+primary,073,Leon County,46,3,3,0.065217,0.022428,0.175027,0.055314,no
+primary,073,Leon County,46,4,3,0.065217,0.022428,0.175027,0.032398,no
+primary,073,Leon County,46,5,2,0.043478,0.012005,0.145323,0.042276,no
+primary,073,Leon County,46,6,1,0.021739,0.003848,0.113353,0.037139,no
+primary,073,Leon County,46,7,2,0.043478,0.012005,0.145323,0.046227,no
+primary,073,Leon County,46,8,2,0.043478,0.012005,0.145323,0.049783,no
+primary,073,Leon County,46,9,0,0.000000,0.000000,0.077074,0.035164,no
+primary,073,Leon County,46,10,1,0.021739,0.003848,0.113353,0.050178,no
+primary,073,Leon County,46,11,2,0.043478,0.012005,0.145323,0.038720,no
+primary,073,Leon County,46,12,2,0.043478,0.012005,0.145323,0.054129,no
+primary,073,Leon County,46,13,1,0.021739,0.003848,0.113353,0.031213,no
+primary,073,Leon County,46,14,4,0.086957,0.034336,0.203247,0.086132,no
+primary,073,Leon County,46,15,2,0.043478,0.012005,0.145323,0.037139,no
+primary,073,Leon County,46,16,2,0.043478,0.012005,0.145323,0.060055,no
+primary,073,Leon County,46,17,2,0.043478,0.012005,0.145323,0.032003,no
+primary,073,Leon County,46,18,0,0.000000,0.000000,0.077074,0.038325,no
+primary,073,Leon County,46,19,2,0.043478,0.012005,0.145323,0.043461,no
+primary,073,Leon County,46,20,2,0.043478,0.012005,0.145323,0.071513,no
+primary,075,Levy County,1,1,0,,,,0.077045,yes
+primary,075,Levy County,1,2,0,,,,0.052153,yes
+primary,075,Levy County,1,3,0,,,,0.055314,yes
+primary,075,Levy County,1,4,0,,,,0.032398,yes
+primary,075,Levy County,1,5,1,,,,0.042276,yes
+primary,075,Levy County,1,6,0,,,,0.037139,yes
+primary,075,Levy County,1,7,1,,,,0.046227,yes
+primary,075,Levy County,1,8,1,,,,0.049783,yes
+primary,075,Levy County,1,9,0,,,,0.035164,yes
+primary,075,Levy County,1,10,0,,,,0.050178,yes
+primary,075,Levy County,1,11,0,,,,0.038720,yes
+primary,075,Levy County,1,12,1,,,,0.054129,yes
+primary,075,Levy County,1,13,0,,,,0.031213,yes
+primary,075,Levy County,1,14,0,,,,0.086132,yes
+primary,075,Levy County,1,15,0,,,,0.037139,yes
+primary,075,Levy County,1,16,1,,,,0.060055,yes
+primary,075,Levy County,1,17,0,,,,0.032003,yes
+primary,075,Levy County,1,18,0,,,,0.038325,yes
+primary,075,Levy County,1,19,0,,,,0.043461,yes
+primary,075,Levy County,1,20,1,,,,0.071513,yes
+primary,077,Liberty County,0,1,0,,,,0.077045,yes
+primary,077,Liberty County,0,2,0,,,,0.052153,yes
+primary,077,Liberty County,0,3,0,,,,0.055314,yes
+primary,077,Liberty County,0,4,0,,,,0.032398,yes
+primary,077,Liberty County,0,5,0,,,,0.042276,yes
+primary,077,Liberty County,0,6,0,,,,0.037139,yes
+primary,077,Liberty County,0,7,0,,,,0.046227,yes
+primary,077,Liberty County,0,8,0,,,,0.049783,yes
+primary,077,Liberty County,0,9,0,,,,0.035164,yes
+primary,077,Liberty County,0,10,0,,,,0.050178,yes
+primary,077,Liberty County,0,11,0,,,,0.038720,yes
+primary,077,Liberty County,0,12,0,,,,0.054129,yes
+primary,077,Liberty County,0,13,0,,,,0.031213,yes
+primary,077,Liberty County,0,14,0,,,,0.086132,yes
+primary,077,Liberty County,0,15,0,,,,0.037139,yes
+primary,077,Liberty County,0,16,0,,,,0.060055,yes
+primary,077,Liberty County,0,17,0,,,,0.032003,yes
+primary,077,Liberty County,0,18,0,,,,0.038325,yes
+primary,077,Liberty County,0,19,0,,,,0.043461,yes
+primary,077,Liberty County,0,20,0,,,,0.071513,yes
+primary,079,Madison County,0,1,0,,,,0.077045,yes
+primary,079,Madison County,0,2,0,,,,0.052153,yes
+primary,079,Madison County,0,3,0,,,,0.055314,yes
+primary,079,Madison County,0,4,0,,,,0.032398,yes
+primary,079,Madison County,0,5,0,,,,0.042276,yes
+primary,079,Madison County,0,6,0,,,,0.037139,yes
+primary,079,Madison County,0,7,0,,,,0.046227,yes
+primary,079,Madison County,0,8,0,,,,0.049783,yes
+primary,079,Madison County,0,9,0,,,,0.035164,yes
+primary,079,Madison County,0,10,0,,,,0.050178,yes
+primary,079,Madison County,0,11,0,,,,0.038720,yes
+primary,079,Madison County,0,12,0,,,,0.054129,yes
+primary,079,Madison County,0,13,0,,,,0.031213,yes
+primary,079,Madison County,0,14,0,,,,0.086132,yes
+primary,079,Madison County,0,15,0,,,,0.037139,yes
+primary,079,Madison County,0,16,0,,,,0.060055,yes
+primary,079,Madison County,0,17,0,,,,0.032003,yes
+primary,079,Madison County,0,18,0,,,,0.038325,yes
+primary,079,Madison County,0,19,0,,,,0.043461,yes
+primary,079,Madison County,0,20,0,,,,0.071513,yes
+primary,081,Manatee County,85,1,4,0.047059,0.018450,0.114837,0.077045,no
+primary,081,Manatee County,85,2,3,0.035294,0.012075,0.098700,0.052153,no
+primary,081,Manatee County,85,3,3,0.035294,0.012075,0.098700,0.055314,no
+primary,081,Manatee County,85,4,1,0.011765,0.002080,0.063672,0.032398,no
+primary,081,Manatee County,85,5,5,0.058824,0.025385,0.130414,0.042276,no
+primary,081,Manatee County,85,6,1,0.011765,0.002080,0.063672,0.037139,no
+primary,081,Manatee County,85,7,5,0.058824,0.025385,0.130414,0.046227,no
+primary,081,Manatee County,85,8,5,0.058824,0.025385,0.130414,0.049783,no
+primary,081,Manatee County,85,9,0,0.000000,0.000000,0.043239,0.035164,no
+primary,081,Manatee County,85,10,6,0.070588,0.032751,0.145561,0.050178,no
+primary,081,Manatee County,85,11,6,0.070588,0.032751,0.145561,0.038720,no
+primary,081,Manatee County,85,12,5,0.058824,0.025385,0.130414,0.054129,no
+primary,081,Manatee County,85,13,4,0.047059,0.018450,0.114837,0.031213,no
+primary,081,Manatee County,85,14,5,0.058824,0.025385,0.130414,0.086132,no
+primary,081,Manatee County,85,15,3,0.035294,0.012075,0.098700,0.037139,no
+primary,081,Manatee County,85,16,6,0.070588,0.032751,0.145561,0.060055,no
+primary,081,Manatee County,85,17,1,0.011765,0.002080,0.063672,0.032003,no
+primary,081,Manatee County,85,18,1,0.011765,0.002080,0.063672,0.038325,no
+primary,081,Manatee County,85,19,10,0.117647,0.065174,0.203186,0.043461,no
+primary,081,Manatee County,85,20,7,0.082353,0.040464,0.160360,0.071513,no
+primary,083,Marion County,65,1,6,0.092308,0.042995,0.187120,0.077045,no
+primary,083,Marion County,65,2,3,0.046154,0.015820,0.127138,0.052153,no
+primary,083,Marion County,65,3,3,0.046154,0.015820,0.127138,0.055314,no
+primary,083,Marion County,65,4,5,0.076923,0.033304,0.167759,0.032398,no
+primary,083,Marion County,65,5,6,0.092308,0.042995,0.187120,0.042276,no
+primary,083,Marion County,65,6,3,0.046154,0.015820,0.127138,0.037139,no
+primary,083,Marion County,65,7,7,0.107692,0.053154,0.206013,0.046227,no
+primary,083,Marion County,65,8,9,0.138462,0.074591,0.242681,0.049783,no
+primary,083,Marion County,65,9,0,0.000000,0.000000,0.055802,0.035164,no
+primary,083,Marion County,65,10,2,0.030769,0.008479,0.105427,0.050178,no
+primary,083,Marion County,65,11,5,0.076923,0.033304,0.167759,0.038720,no
+primary,083,Marion County,65,12,10,0.153846,0.085771,0.260553,0.054129,no
+primary,083,Marion County,65,13,2,0.030769,0.008479,0.105427,0.031213,no
+primary,083,Marion County,65,14,6,0.092308,0.042995,0.187120,0.086132,no
+primary,083,Marion County,65,15,6,0.092308,0.042995,0.187120,0.037139,no
+primary,083,Marion County,65,16,8,0.123077,0.063705,0.224515,0.060055,no
+primary,083,Marion County,65,17,2,0.030769,0.008479,0.105427,0.032003,no
+primary,083,Marion County,65,18,1,0.015385,0.002721,0.082133,0.038325,no
+primary,083,Marion County,65,19,4,0.061538,0.024189,0.147822,0.043461,no
+primary,083,Marion County,65,20,9,0.138462,0.074591,0.242681,0.071513,no
+primary,085,Martin County,7,1,0,,,,0.077045,yes
+primary,085,Martin County,7,2,0,,,,0.052153,yes
+primary,085,Martin County,7,3,1,,,,0.055314,yes
+primary,085,Martin County,7,4,0,,,,0.032398,yes
+primary,085,Martin County,7,5,0,,,,0.042276,yes
+primary,085,Martin County,7,6,1,,,,0.037139,yes
+primary,085,Martin County,7,7,0,,,,0.046227,yes
+primary,085,Martin County,7,8,0,,,,0.049783,yes
+primary,085,Martin County,7,9,0,,,,0.035164,yes
+primary,085,Martin County,7,10,0,,,,0.050178,yes
+primary,085,Martin County,7,11,0,,,,0.038720,yes
+primary,085,Martin County,7,12,0,,,,0.054129,yes
+primary,085,Martin County,7,13,0,,,,0.031213,yes
+primary,085,Martin County,7,14,0,,,,0.086132,yes
+primary,085,Martin County,7,15,0,,,,0.037139,yes
+primary,085,Martin County,7,16,0,,,,0.060055,yes
+primary,085,Martin County,7,17,0,,,,0.032003,yes
+primary,085,Martin County,7,18,1,,,,0.038325,yes
+primary,085,Martin County,7,19,1,,,,0.043461,yes
+primary,085,Martin County,7,20,0,,,,0.071513,yes
+primary,086,Miami-Dade County,384,1,44,0.114583,0.086472,0.150330,0.077045,no
+primary,086,Miami-Dade County,384,2,20,0.052083,0.033966,0.079074,0.052153,no
+primary,086,Miami-Dade County,384,3,33,0.085938,0.061845,0.118232,0.055314,no
+primary,086,Miami-Dade County,384,4,13,0.033854,0.019889,0.057053,0.032398,no
+primary,086,Miami-Dade County,384,5,0,0.000000,0.000000,0.009905,0.042276,no
+primary,086,Miami-Dade County,384,6,23,0.059896,0.040240,0.088270,0.037139,no
+primary,086,Miami-Dade County,384,7,0,0.000000,0.000000,0.009905,0.046227,no
+primary,086,Miami-Dade County,384,8,0,0.000000,0.000000,0.009905,0.049783,no
+primary,086,Miami-Dade County,384,9,23,0.059896,0.040240,0.088270,0.035164,no
+primary,086,Miami-Dade County,384,10,42,0.109375,0.081942,0.144546,0.050178,no
+primary,086,Miami-Dade County,384,11,21,0.054688,0.036044,0.082152,0.038720,no
+primary,086,Miami-Dade County,384,12,0,0.000000,0.000000,0.009905,0.054129,no
+primary,086,Miami-Dade County,384,13,16,0.041667,0.025808,0.066605,0.031213,no
+primary,086,Miami-Dade County,384,14,15,0.039062,0.023813,0.063443,0.086132,no
+primary,086,Miami-Dade County,384,15,3,0.007812,0.002660,0.022715,0.037139,no
+primary,086,Miami-Dade County,384,16,2,0.005208,0.001429,0.018789,0.060055,no
+primary,086,Miami-Dade County,384,17,11,0.028646,0.016069,0.050560,0.032003,no
+primary,086,Miami-Dade County,384,18,8,0.020833,0.010594,0.040565,0.038325,no
+primary,086,Miami-Dade County,384,19,12,0.031250,0.017965,0.053821,0.043461,no
+primary,086,Miami-Dade County,384,20,2,0.005208,0.001429,0.018789,0.071513,no
+primary,087,Monroe County,12,1,1,,,,0.077045,yes
+primary,087,Monroe County,12,2,1,,,,0.052153,yes
+primary,087,Monroe County,12,3,0,,,,0.055314,yes
+primary,087,Monroe County,12,4,1,,,,0.032398,yes
+primary,087,Monroe County,12,5,0,,,,0.042276,yes
+primary,087,Monroe County,12,6,0,,,,0.037139,yes
+primary,087,Monroe County,12,7,0,,,,0.046227,yes
+primary,087,Monroe County,12,8,0,,,,0.049783,yes
+primary,087,Monroe County,12,9,0,,,,0.035164,yes
+primary,087,Monroe County,12,10,0,,,,0.050178,yes
+primary,087,Monroe County,12,11,0,,,,0.038720,yes
+primary,087,Monroe County,12,12,0,,,,0.054129,yes
+primary,087,Monroe County,12,13,0,,,,0.031213,yes
+primary,087,Monroe County,12,14,1,,,,0.086132,yes
+primary,087,Monroe County,12,15,0,,,,0.037139,yes
+primary,087,Monroe County,12,16,0,,,,0.060055,yes
+primary,087,Monroe County,12,17,0,,,,0.032003,yes
+primary,087,Monroe County,12,18,0,,,,0.038325,yes
+primary,087,Monroe County,12,19,0,,,,0.043461,yes
+primary,087,Monroe County,12,20,0,,,,0.071513,yes
+primary,089,Nassau County,2,1,2,,,,0.077045,yes
+primary,089,Nassau County,2,2,2,,,,0.052153,yes
+primary,089,Nassau County,2,3,0,,,,0.055314,yes
+primary,089,Nassau County,2,4,1,,,,0.032398,yes
+primary,089,Nassau County,2,5,0,,,,0.042276,yes
+primary,089,Nassau County,2,6,0,,,,0.037139,yes
+primary,089,Nassau County,2,7,0,,,,0.046227,yes
+primary,089,Nassau County,2,8,0,,,,0.049783,yes
+primary,089,Nassau County,2,9,0,,,,0.035164,yes
+primary,089,Nassau County,2,10,0,,,,0.050178,yes
+primary,089,Nassau County,2,11,0,,,,0.038720,yes
+primary,089,Nassau County,2,12,0,,,,0.054129,yes
+primary,089,Nassau County,2,13,0,,,,0.031213,yes
+primary,089,Nassau County,2,14,0,,,,0.086132,yes
+primary,089,Nassau County,2,15,0,,,,0.037139,yes
+primary,089,Nassau County,2,16,1,,,,0.060055,yes
+primary,089,Nassau County,2,17,0,,,,0.032003,yes
+primary,089,Nassau County,2,18,0,,,,0.038325,yes
+primary,089,Nassau County,2,19,1,,,,0.043461,yes
+primary,089,Nassau County,2,20,1,,,,0.071513,yes
+primary,091,Okaloosa County,28,1,1,0.035714,0.006333,0.177122,0.077045,no
+primary,091,Okaloosa County,28,2,1,0.035714,0.006333,0.177122,0.052153,no
+primary,091,Okaloosa County,28,3,4,0.142857,0.056990,0.314898,0.055314,no
+primary,091,Okaloosa County,28,4,1,0.035714,0.006333,0.177122,0.032398,no
+primary,091,Okaloosa County,28,5,6,0.214286,0.102125,0.395386,0.042276,no
+primary,091,Okaloosa County,28,6,3,0.107143,0.037118,0.271959,0.037139,no
+primary,091,Okaloosa County,28,7,6,0.214286,0.102125,0.395386,0.046227,no
+primary,091,Okaloosa County,28,8,6,0.214286,0.102125,0.395386,0.049783,no
+primary,091,Okaloosa County,28,9,0,0.000000,0.000000,0.120643,0.035164,no
+primary,091,Okaloosa County,28,10,1,0.035714,0.006333,0.177122,0.050178,no
+primary,091,Okaloosa County,28,11,1,0.035714,0.006333,0.177122,0.038720,no
+primary,091,Okaloosa County,28,12,6,0.214286,0.102125,0.395386,0.054129,no
+primary,091,Okaloosa County,28,13,1,0.035714,0.006333,0.177122,0.031213,no
+primary,091,Okaloosa County,28,14,2,0.071429,0.019812,0.226454,0.086132,no
+primary,091,Okaloosa County,28,15,0,0.000000,0.000000,0.120643,0.037139,no
+primary,091,Okaloosa County,28,16,6,0.214286,0.102125,0.395386,0.060055,no
+primary,091,Okaloosa County,28,17,1,0.035714,0.006333,0.177122,0.032003,no
+primary,091,Okaloosa County,28,18,1,0.035714,0.006333,0.177122,0.038325,no
+primary,091,Okaloosa County,28,19,0,0.000000,0.000000,0.120643,0.043461,no
+primary,091,Okaloosa County,28,20,6,0.214286,0.102125,0.395386,0.071513,no
+primary,093,Okeechobee County,4,1,0,,,,0.077045,yes
+primary,093,Okeechobee County,4,2,0,,,,0.052153,yes
+primary,093,Okeechobee County,4,3,1,,,,0.055314,yes
+primary,093,Okeechobee County,4,4,0,,,,0.032398,yes
+primary,093,Okeechobee County,4,5,0,,,,0.042276,yes
+primary,093,Okeechobee County,4,6,0,,,,0.037139,yes
+primary,093,Okeechobee County,4,7,0,,,,0.046227,yes
+primary,093,Okeechobee County,4,8,0,,,,0.049783,yes
+primary,093,Okeechobee County,4,9,0,,,,0.035164,yes
+primary,093,Okeechobee County,4,10,1,,,,0.050178,yes
+primary,093,Okeechobee County,4,11,1,,,,0.038720,yes
+primary,093,Okeechobee County,4,12,0,,,,0.054129,yes
+primary,093,Okeechobee County,4,13,0,,,,0.031213,yes
+primary,093,Okeechobee County,4,14,0,,,,0.086132,yes
+primary,093,Okeechobee County,4,15,0,,,,0.037139,yes
+primary,093,Okeechobee County,4,16,0,,,,0.060055,yes
+primary,093,Okeechobee County,4,17,0,,,,0.032003,yes
+primary,093,Okeechobee County,4,18,0,,,,0.038325,yes
+primary,093,Okeechobee County,4,19,0,,,,0.043461,yes
+primary,093,Okeechobee County,4,20,0,,,,0.071513,yes
+primary,095,Orange County,226,1,8,0.035398,0.018044,0.068283,0.077045,no
+primary,095,Orange County,226,2,5,0.022124,0.009486,0.050736,0.052153,no
+primary,095,Orange County,226,3,11,0.048673,0.027392,0.085039,0.055314,no
+primary,095,Orange County,226,4,3,0.013274,0.004525,0.038294,0.032398,no
+primary,095,Orange County,226,5,1,0.004425,0.000782,0.024634,0.042276,no
+primary,095,Orange County,226,6,7,0.030973,0.015083,0.062542,0.037139,no
+primary,095,Orange County,226,7,3,0.013274,0.004525,0.038294,0.046227,no
+primary,095,Orange County,226,8,3,0.013274,0.004525,0.038294,0.049783,no
+primary,095,Orange County,226,9,6,0.026549,0.012223,0.056700,0.035164,no
+primary,095,Orange County,226,10,8,0.035398,0.018044,0.068283,0.050178,no
+primary,095,Orange County,226,11,6,0.026549,0.012223,0.056700,0.038720,no
+primary,095,Orange County,226,12,5,0.022124,0.009486,0.050736,0.054129,no
+primary,095,Orange County,226,13,7,0.030973,0.015083,0.062542,0.031213,no
+primary,095,Orange County,226,14,34,0.150442,0.109699,0.202871,0.086132,no
+primary,095,Orange County,226,15,6,0.026549,0.012223,0.056700,0.037139,no
+primary,095,Orange County,226,16,2,0.008850,0.002430,0.031687,0.060055,no
+primary,095,Orange County,226,17,4,0.017699,0.006904,0.044616,0.032003,no
+primary,095,Orange County,226,18,14,0.061947,0.037256,0.101281,0.038325,no
+primary,095,Orange County,226,19,9,0.039823,0.021090,0.073938,0.043461,no
+primary,095,Orange County,226,20,4,0.017699,0.006904,0.044616,0.071513,no
+primary,097,Osceola County,46,1,1,0.021739,0.003848,0.113353,0.077045,no
+primary,097,Osceola County,46,2,0,0.000000,0.000000,0.077074,0.052153,no
+primary,097,Osceola County,46,3,1,0.021739,0.003848,0.113353,0.055314,no
+primary,097,Osceola County,46,4,1,0.021739,0.003848,0.113353,0.032398,no
+primary,097,Osceola County,46,5,2,0.043478,0.012005,0.145323,0.042276,no
+primary,097,Osceola County,46,6,0,0.000000,0.000000,0.077074,0.037139,no
+primary,097,Osceola County,46,7,2,0.043478,0.012005,0.145323,0.046227,no
+primary,097,Osceola County,46,8,2,0.043478,0.012005,0.145323,0.049783,no
+primary,097,Osceola County,46,9,0,0.000000,0.000000,0.077074,0.035164,no
+primary,097,Osceola County,46,10,0,0.000000,0.000000,0.077074,0.050178,no
+primary,097,Osceola County,46,11,4,0.086957,0.034336,0.203247,0.038720,no
+primary,097,Osceola County,46,12,2,0.043478,0.012005,0.145323,0.054129,no
+primary,097,Osceola County,46,13,0,0.000000,0.000000,0.077074,0.031213,no
+primary,097,Osceola County,46,14,8,0.173913,0.090858,0.307234,0.086132,no
+primary,097,Osceola County,46,15,5,0.108696,0.047331,0.230378,0.037139,no
+primary,097,Osceola County,46,16,3,0.065217,0.022428,0.175027,0.060055,no
+primary,097,Osceola County,46,17,2,0.043478,0.012005,0.145323,0.032003,no
+primary,097,Osceola County,46,18,5,0.108696,0.047331,0.230378,0.038325,no
+primary,097,Osceola County,46,19,1,0.021739,0.003848,0.113353,0.043461,no
+primary,097,Osceola County,46,20,3,0.065217,0.022428,0.175027,0.071513,no
+primary,099,Palm Beach County,222,1,24,0.108108,0.073731,0.155817,0.077045,no
+primary,099,Palm Beach County,222,2,14,0.063063,0.037933,0.103057,0.052153,no
+primary,099,Palm Beach County,222,3,11,0.049550,0.027890,0.086533,0.055314,no
+primary,099,Palm Beach County,222,4,8,0.036036,0.018371,0.069485,0.032398,no
+primary,099,Palm Beach County,222,5,7,0.031532,0.015356,0.063644,0.042276,no
+primary,099,Palm Beach County,222,6,5,0.022523,0.009658,0.051631,0.037139,no
+primary,099,Palm Beach County,222,7,7,0.031532,0.015356,0.063644,0.046227,no
+primary,099,Palm Beach County,222,8,7,0.031532,0.015356,0.063644,0.049783,no
+primary,099,Palm Beach County,222,9,17,0.076577,0.048358,0.119200,0.035164,no
+primary,099,Palm Beach County,222,10,13,0.058559,0.034538,0.097597,0.050178,no
+primary,099,Palm Beach County,222,11,8,0.036036,0.018371,0.069485,0.038720,no
+primary,099,Palm Beach County,222,12,7,0.031532,0.015356,0.063644,0.054129,no
+primary,099,Palm Beach County,222,13,8,0.036036,0.018371,0.069485,0.031213,no
+primary,099,Palm Beach County,222,14,17,0.076577,0.048358,0.119200,0.086132,no
+primary,099,Palm Beach County,222,15,3,0.013514,0.004606,0.038971,0.037139,no
+primary,099,Palm Beach County,222,16,8,0.036036,0.018371,0.069485,0.060055,no
+primary,099,Palm Beach County,222,17,6,0.027027,0.012444,0.057700,0.032003,no
+primary,099,Palm Beach County,222,18,7,0.031532,0.015356,0.063644,0.038325,no
+primary,099,Palm Beach County,222,19,15,0.067568,0.041371,0.108475,0.043461,no
+primary,099,Palm Beach County,222,20,8,0.036036,0.018371,0.069485,0.071513,no
+primary,101,Pasco County,110,1,3,0.027273,0.009318,0.077131,0.077045,no
+primary,101,Pasco County,110,2,3,0.027273,0.009318,0.077131,0.052153,no
+primary,101,Pasco County,110,3,4,0.036364,0.014230,0.089787,0.055314,no
+primary,101,Pasco County,110,4,1,0.009091,0.001607,0.049706,0.032398,no
+primary,101,Pasco County,110,5,6,0.054545,0.025236,0.113918,0.042276,no
+primary,101,Pasco County,110,6,2,0.018182,0.005000,0.063880,0.037139,no
+primary,101,Pasco County,110,7,6,0.054545,0.025236,0.113918,0.046227,no
+primary,101,Pasco County,110,8,7,0.063636,0.031165,0.125557,0.049783,no
+primary,101,Pasco County,110,9,0,0.000000,0.000000,0.033744,0.035164,no
+primary,101,Pasco County,110,10,2,0.018182,0.005000,0.063880,0.050178,no
+primary,101,Pasco County,110,11,4,0.036364,0.014230,0.089787,0.038720,no
+primary,101,Pasco County,110,12,8,0.072727,0.037310,0.136980,0.054129,no
+primary,101,Pasco County,110,13,2,0.018182,0.005000,0.063880,0.031213,no
+primary,101,Pasco County,110,14,17,0.154545,0.098787,0.233618,0.086132,no
+primary,101,Pasco County,110,15,4,0.036364,0.014230,0.089787,0.037139,no
+primary,101,Pasco County,110,16,10,0.090909,0.050130,0.159297,0.060055,no
+primary,101,Pasco County,110,17,6,0.054545,0.025236,0.113918,0.032003,no
+primary,101,Pasco County,110,18,15,0.136364,0.084412,0.212857,0.038325,no
+primary,101,Pasco County,110,19,3,0.027273,0.009318,0.077131,0.043461,no
+primary,101,Pasco County,110,20,12,0.109091,0.063515,0.181049,0.071513,no
+primary,103,Pinellas County,184,1,10,0.054348,0.029785,0.097138,0.077045,no
+primary,103,Pinellas County,184,2,8,0.043478,0.022193,0.083436,0.052153,no
+primary,103,Pinellas County,184,3,10,0.054348,0.029785,0.097138,0.055314,no
+primary,103,Pinellas County,184,4,2,0.010870,0.002986,0.038759,0.032398,no
+primary,103,Pinellas County,184,5,1,0.005435,0.000960,0.030138,0.042276,no
+primary,103,Pinellas County,184,6,5,0.027174,0.011662,0.062025,0.037139,no
+primary,103,Pinellas County,184,7,1,0.005435,0.000960,0.030138,0.046227,no
+primary,103,Pinellas County,184,8,1,0.005435,0.000960,0.030138,0.049783,no
+primary,103,Pinellas County,184,9,7,0.038043,0.018548,0.076433,0.035164,no
+primary,103,Pinellas County,184,10,10,0.054348,0.029785,0.097138,0.050178,no
+primary,103,Pinellas County,184,11,10,0.054348,0.029785,0.097138,0.038720,no
+primary,103,Pinellas County,184,12,1,0.005435,0.000960,0.030138,0.054129,no
+primary,103,Pinellas County,184,13,5,0.027174,0.011662,0.062025,0.031213,no
+primary,103,Pinellas County,184,14,19,0.103261,0.067108,0.155641,0.086132,no
+primary,103,Pinellas County,184,15,6,0.032609,0.015029,0.069305,0.037139,no
+primary,103,Pinellas County,184,16,11,0.059783,0.033706,0.103864,0.060055,no
+primary,103,Pinellas County,184,17,7,0.038043,0.018548,0.076433,0.032003,no
+primary,103,Pinellas County,184,18,5,0.027174,0.011662,0.062025,0.038325,no
+primary,103,Pinellas County,184,19,8,0.043478,0.022193,0.083436,0.043461,no
+primary,103,Pinellas County,184,20,15,0.081522,0.050024,0.130136,0.071513,no
+primary,105,Polk County,98,1,5,0.051020,0.021987,0.113925,0.077045,no
+primary,105,Polk County,98,2,4,0.040816,0.015985,0.100288,0.052153,no
+primary,105,Polk County,98,3,5,0.051020,0.021987,0.113925,0.055314,no
+primary,105,Polk County,98,4,2,0.020408,0.005615,0.071382,0.032398,no
+primary,105,Polk County,98,5,19,0.193878,0.127781,0.283068,0.042276,no
+primary,105,Polk County,98,6,3,0.030612,0.010465,0.086170,0.037139,no
+primary,105,Polk County,98,7,20,0.204082,0.136177,0.294310,0.046227,no
+primary,105,Polk County,98,8,24,0.244898,0.170450,0.338591,0.049783,no
+primary,105,Polk County,98,9,0,0.000000,0.000000,0.037720,0.035164,no
+primary,105,Polk County,98,10,2,0.020408,0.005615,0.071382,0.050178,no
+primary,105,Polk County,98,11,3,0.030612,0.010465,0.086170,0.038720,no
+primary,105,Polk County,98,12,25,0.255102,0.179175,0.349505,0.054129,no
+primary,105,Polk County,98,13,3,0.030612,0.010465,0.086170,0.031213,no
+primary,105,Polk County,98,14,6,0.061224,0.028359,0.127191,0.086132,no
+primary,105,Polk County,98,15,5,0.051020,0.021987,0.113925,0.037139,no
+primary,105,Polk County,98,16,24,0.244898,0.170450,0.338591,0.060055,no
+primary,105,Polk County,98,17,2,0.020408,0.005615,0.071382,0.032003,no
+primary,105,Polk County,98,18,2,0.020408,0.005615,0.071382,0.038325,no
+primary,105,Polk County,98,19,3,0.030612,0.010465,0.086170,0.043461,no
+primary,105,Polk County,98,20,27,0.275510,0.196796,0.371160,0.071513,no
+primary,107,Putnam County,8,1,1,,,,0.077045,yes
+primary,107,Putnam County,8,2,1,,,,0.052153,yes
+primary,107,Putnam County,8,3,1,,,,0.055314,yes
+primary,107,Putnam County,8,4,0,,,,0.032398,yes
+primary,107,Putnam County,8,5,1,,,,0.042276,yes
+primary,107,Putnam County,8,6,1,,,,0.037139,yes
+primary,107,Putnam County,8,7,1,,,,0.046227,yes
+primary,107,Putnam County,8,8,1,,,,0.049783,yes
+primary,107,Putnam County,8,9,0,,,,0.035164,yes
+primary,107,Putnam County,8,10,0,,,,0.050178,yes
+primary,107,Putnam County,8,11,0,,,,0.038720,yes
+primary,107,Putnam County,8,12,1,,,,0.054129,yes
+primary,107,Putnam County,8,13,0,,,,0.031213,yes
+primary,107,Putnam County,8,14,0,,,,0.086132,yes
+primary,107,Putnam County,8,15,0,,,,0.037139,yes
+primary,107,Putnam County,8,16,1,,,,0.060055,yes
+primary,107,Putnam County,8,17,0,,,,0.032003,yes
+primary,107,Putnam County,8,18,0,,,,0.038325,yes
+primary,107,Putnam County,8,19,1,,,,0.043461,yes
+primary,107,Putnam County,8,20,1,,,,0.071513,yes
+primary,113,Santa Rosa County,10,1,0,,,,0.077045,yes
+primary,113,Santa Rosa County,10,2,0,,,,0.052153,yes
+primary,113,Santa Rosa County,10,3,0,,,,0.055314,yes
+primary,113,Santa Rosa County,10,4,0,,,,0.032398,yes
+primary,113,Santa Rosa County,10,5,0,,,,0.042276,yes
+primary,113,Santa Rosa County,10,6,0,,,,0.037139,yes
+primary,113,Santa Rosa County,10,7,0,,,,0.046227,yes
+primary,113,Santa Rosa County,10,8,3,,,,0.049783,yes
+primary,113,Santa Rosa County,10,9,0,,,,0.035164,yes
+primary,113,Santa Rosa County,10,10,0,,,,0.050178,yes
+primary,113,Santa Rosa County,10,11,0,,,,0.038720,yes
+primary,113,Santa Rosa County,10,12,3,,,,0.054129,yes
+primary,113,Santa Rosa County,10,13,0,,,,0.031213,yes
+primary,113,Santa Rosa County,10,14,1,,,,0.086132,yes
+primary,113,Santa Rosa County,10,15,2,,,,0.037139,yes
+primary,113,Santa Rosa County,10,16,0,,,,0.060055,yes
+primary,113,Santa Rosa County,10,17,1,,,,0.032003,yes
+primary,113,Santa Rosa County,10,18,0,,,,0.038325,yes
+primary,113,Santa Rosa County,10,19,0,,,,0.043461,yes
+primary,113,Santa Rosa County,10,20,0,,,,0.071513,yes
+primary,115,Sarasota County,55,1,9,0.163636,0.088554,0.282637,0.077045,no
+primary,115,Sarasota County,55,2,8,0.145455,0.075593,0.261609,0.052153,no
+primary,115,Sarasota County,55,3,5,0.090909,0.039458,0.195775,0.055314,no
+primary,115,Sarasota County,55,4,2,0.036364,0.010030,0.123235,0.032398,no
+primary,115,Sarasota County,55,5,2,0.036364,0.010030,0.123235,0.042276,no
+primary,115,Sarasota County,55,6,3,0.054545,0.018723,0.148531,0.037139,no
+primary,115,Sarasota County,55,7,2,0.036364,0.010030,0.123235,0.046227,no
+primary,115,Sarasota County,55,8,2,0.036364,0.010030,0.123235,0.049783,no
+primary,115,Sarasota County,55,9,0,0.000000,0.000000,0.065285,0.035164,no
+primary,115,Sarasota County,55,10,8,0.145455,0.075593,0.261609,0.050178,no
+primary,115,Sarasota County,55,11,2,0.036364,0.010030,0.123235,0.038720,no
+primary,115,Sarasota County,55,12,2,0.036364,0.010030,0.123235,0.054129,no
+primary,115,Sarasota County,55,13,7,0.127273,0.063042,0.240170,0.031213,no
+primary,115,Sarasota County,55,14,10,0.181818,0.101877,0.303305,0.086132,no
+primary,115,Sarasota County,55,15,2,0.036364,0.010030,0.123235,0.037139,no
+primary,115,Sarasota County,55,16,2,0.036364,0.010030,0.123235,0.060055,no
+primary,115,Sarasota County,55,17,3,0.054545,0.018723,0.148531,0.032003,no
+primary,115,Sarasota County,55,18,1,0.018182,0.003217,0.096058,0.038325,no
+primary,115,Sarasota County,55,19,1,0.018182,0.003217,0.096058,0.043461,no
+primary,115,Sarasota County,55,20,3,0.054545,0.018723,0.148531,0.071513,no
+primary,117,Seminole County,49,1,4,0.081633,0.032203,0.191891,0.077045,no
+primary,117,Seminole County,49,2,4,0.081633,0.032203,0.191891,0.052153,no
+primary,117,Seminole County,49,3,6,0.122449,0.057348,0.242444,0.055314,no
+primary,117,Seminole County,49,4,3,0.061224,0.021040,0.165205,0.032398,no
+primary,117,Seminole County,49,5,0,0.000000,0.000000,0.072698,0.042276,no
+primary,117,Seminole County,49,6,4,0.081633,0.032203,0.191891,0.037139,no
+primary,117,Seminole County,49,7,0,0.000000,0.000000,0.072698,0.046227,no
+primary,117,Seminole County,49,8,0,0.000000,0.000000,0.072698,0.049783,no
+primary,117,Seminole County,49,9,0,0.000000,0.000000,0.072698,0.035164,no
+primary,117,Seminole County,49,10,3,0.061224,0.021040,0.165205,0.050178,no
+primary,117,Seminole County,49,11,4,0.081633,0.032203,0.191891,0.038720,no
+primary,117,Seminole County,49,12,0,0.000000,0.000000,0.072698,0.054129,no
+primary,117,Seminole County,49,13,2,0.040816,0.011266,0.137130,0.031213,no
+primary,117,Seminole County,49,14,7,0.142857,0.070964,0.266677,0.086132,no
+primary,117,Seminole County,49,15,2,0.040816,0.011266,0.137130,0.037139,no
+primary,117,Seminole County,49,16,0,0.000000,0.000000,0.072698,0.060055,no
+primary,117,Seminole County,49,17,1,0.020408,0.003612,0.106935,0.032003,no
+primary,117,Seminole County,49,18,2,0.040816,0.011266,0.137130,0.038325,no
+primary,117,Seminole County,49,19,2,0.040816,0.011266,0.137130,0.043461,no
+primary,117,Seminole County,49,20,0,0.000000,0.000000,0.072698,0.071513,no
+primary,109,St. Johns County,25,1,2,0.080000,0.022220,0.249661,0.077045,no
+primary,109,St. Johns County,25,2,2,0.080000,0.022220,0.249661,0.052153,no
+primary,109,St. Johns County,25,3,3,0.120000,0.041668,0.299558,0.055314,no
+primary,109,St. Johns County,25,4,0,0.000000,0.000000,0.133192,0.032398,no
+primary,109,St. Johns County,25,5,0,0.000000,0.000000,0.133192,0.042276,no
+primary,109,St. Johns County,25,6,2,0.080000,0.022220,0.249661,0.037139,no
+primary,109,St. Johns County,25,7,1,0.040000,0.007096,0.195441,0.046227,no
+primary,109,St. Johns County,25,8,1,0.040000,0.007096,0.195441,0.049783,no
+primary,109,St. Johns County,25,9,0,0.000000,0.000000,0.133192,0.035164,no
+primary,109,St. Johns County,25,10,3,0.120000,0.041668,0.299558,0.050178,no
+primary,109,St. Johns County,25,11,2,0.080000,0.022220,0.249661,0.038720,no
+primary,109,St. Johns County,25,12,2,0.080000,0.022220,0.249661,0.054129,no
+primary,109,St. Johns County,25,13,2,0.080000,0.022220,0.249661,0.031213,no
+primary,109,St. Johns County,25,14,1,0.040000,0.007096,0.195441,0.086132,no
+primary,109,St. Johns County,25,15,2,0.080000,0.022220,0.249661,0.037139,no
+primary,109,St. Johns County,25,16,1,0.040000,0.007096,0.195441,0.060055,no
+primary,109,St. Johns County,25,17,0,0.000000,0.000000,0.133192,0.032003,no
+primary,109,St. Johns County,25,18,1,0.040000,0.007096,0.195441,0.038325,no
+primary,109,St. Johns County,25,19,1,0.040000,0.007096,0.195441,0.043461,no
+primary,109,St. Johns County,25,20,2,0.080000,0.022220,0.249661,0.071513,no
+primary,111,St. Lucie County,37,1,3,0.081081,0.027961,0.213007,0.077045,no
+primary,111,St. Lucie County,37,2,2,0.054054,0.014951,0.177047,0.052153,no
+primary,111,St. Lucie County,37,3,1,0.027027,0.004787,0.138241,0.055314,no
+primary,111,St. Lucie County,37,4,1,0.027027,0.004787,0.138241,0.032398,no
+primary,111,St. Lucie County,37,5,2,0.054054,0.014951,0.177047,0.042276,no
+primary,111,St. Lucie County,37,6,1,0.027027,0.004787,0.138241,0.037139,no
+primary,111,St. Lucie County,37,7,3,0.081081,0.027961,0.213007,0.046227,no
+primary,111,St. Lucie County,37,8,2,0.054054,0.014951,0.177047,0.049783,no
+primary,111,St. Lucie County,37,9,1,0.027027,0.004787,0.138241,0.035164,no
+primary,111,St. Lucie County,37,10,2,0.054054,0.014951,0.177047,0.050178,no
+primary,111,St. Lucie County,37,11,4,0.108108,0.042852,0.247085,0.038720,no
+primary,111,St. Lucie County,37,12,3,0.081081,0.027961,0.213007,0.054129,no
+primary,111,St. Lucie County,37,13,2,0.054054,0.014951,0.177047,0.031213,no
+primary,111,St. Lucie County,37,14,2,0.054054,0.014951,0.177047,0.086132,no
+primary,111,St. Lucie County,37,15,3,0.081081,0.027961,0.213007,0.037139,no
+primary,111,St. Lucie County,37,16,2,0.054054,0.014951,0.177047,0.060055,no
+primary,111,St. Lucie County,37,17,0,0.000000,0.000000,0.094058,0.032003,no
+primary,111,St. Lucie County,37,18,3,0.081081,0.027961,0.213007,0.038325,no
+primary,111,St. Lucie County,37,19,1,0.027027,0.004787,0.138241,0.043461,no
+primary,111,St. Lucie County,37,20,3,0.081081,0.027961,0.213007,0.071513,no
+primary,119,Sumter County,7,1,0,,,,0.077045,yes
+primary,119,Sumter County,7,2,0,,,,0.052153,yes
+primary,119,Sumter County,7,3,1,,,,0.055314,yes
+primary,119,Sumter County,7,4,0,,,,0.032398,yes
+primary,119,Sumter County,7,5,1,,,,0.042276,yes
+primary,119,Sumter County,7,6,0,,,,0.037139,yes
+primary,119,Sumter County,7,7,2,,,,0.046227,yes
+primary,119,Sumter County,7,8,1,,,,0.049783,yes
+primary,119,Sumter County,7,9,0,,,,0.035164,yes
+primary,119,Sumter County,7,10,1,,,,0.050178,yes
+primary,119,Sumter County,7,11,1,,,,0.038720,yes
+primary,119,Sumter County,7,12,2,,,,0.054129,yes
+primary,119,Sumter County,7,13,1,,,,0.031213,yes
+primary,119,Sumter County,7,14,0,,,,0.086132,yes
+primary,119,Sumter County,7,15,0,,,,0.037139,yes
+primary,119,Sumter County,7,16,2,,,,0.060055,yes
+primary,119,Sumter County,7,17,0,,,,0.032003,yes
+primary,119,Sumter County,7,18,0,,,,0.038325,yes
+primary,119,Sumter County,7,19,0,,,,0.043461,yes
+primary,119,Sumter County,7,20,3,,,,0.071513,yes
+primary,121,Suwannee County,2,1,0,,,,0.077045,yes
+primary,121,Suwannee County,2,2,0,,,,0.052153,yes
+primary,121,Suwannee County,2,3,0,,,,0.055314,yes
+primary,121,Suwannee County,2,4,0,,,,0.032398,yes
+primary,121,Suwannee County,2,5,0,,,,0.042276,yes
+primary,121,Suwannee County,2,6,0,,,,0.037139,yes
+primary,121,Suwannee County,2,7,0,,,,0.046227,yes
+primary,121,Suwannee County,2,8,0,,,,0.049783,yes
+primary,121,Suwannee County,2,9,0,,,,0.035164,yes
+primary,121,Suwannee County,2,10,0,,,,0.050178,yes
+primary,121,Suwannee County,2,11,0,,,,0.038720,yes
+primary,121,Suwannee County,2,12,0,,,,0.054129,yes
+primary,121,Suwannee County,2,13,0,,,,0.031213,yes
+primary,121,Suwannee County,2,14,0,,,,0.086132,yes
+primary,121,Suwannee County,2,15,0,,,,0.037139,yes
+primary,121,Suwannee County,2,16,0,,,,0.060055,yes
+primary,121,Suwannee County,2,17,0,,,,0.032003,yes
+primary,121,Suwannee County,2,18,0,,,,0.038325,yes
+primary,121,Suwannee County,2,19,0,,,,0.043461,yes
+primary,121,Suwannee County,2,20,0,,,,0.071513,yes
+primary,123,Taylor County,1,1,0,,,,0.077045,yes
+primary,123,Taylor County,1,2,0,,,,0.052153,yes
+primary,123,Taylor County,1,3,0,,,,0.055314,yes
+primary,123,Taylor County,1,4,0,,,,0.032398,yes
+primary,123,Taylor County,1,5,0,,,,0.042276,yes
+primary,123,Taylor County,1,6,0,,,,0.037139,yes
+primary,123,Taylor County,1,7,0,,,,0.046227,yes
+primary,123,Taylor County,1,8,0,,,,0.049783,yes
+primary,123,Taylor County,1,9,0,,,,0.035164,yes
+primary,123,Taylor County,1,10,0,,,,0.050178,yes
+primary,123,Taylor County,1,11,0,,,,0.038720,yes
+primary,123,Taylor County,1,12,0,,,,0.054129,yes
+primary,123,Taylor County,1,13,0,,,,0.031213,yes
+primary,123,Taylor County,1,14,0,,,,0.086132,yes
+primary,123,Taylor County,1,15,0,,,,0.037139,yes
+primary,123,Taylor County,1,16,0,,,,0.060055,yes
+primary,123,Taylor County,1,17,0,,,,0.032003,yes
+primary,123,Taylor County,1,18,0,,,,0.038325,yes
+primary,123,Taylor County,1,19,0,,,,0.043461,yes
+primary,123,Taylor County,1,20,0,,,,0.071513,yes
+primary,125,Union County,0,1,0,,,,0.077045,yes
+primary,125,Union County,0,2,0,,,,0.052153,yes
+primary,125,Union County,0,3,0,,,,0.055314,yes
+primary,125,Union County,0,4,0,,,,0.032398,yes
+primary,125,Union County,0,5,0,,,,0.042276,yes
+primary,125,Union County,0,6,0,,,,0.037139,yes
+primary,125,Union County,0,7,0,,,,0.046227,yes
+primary,125,Union County,0,8,0,,,,0.049783,yes
+primary,125,Union County,0,9,0,,,,0.035164,yes
+primary,125,Union County,0,10,0,,,,0.050178,yes
+primary,125,Union County,0,11,0,,,,0.038720,yes
+primary,125,Union County,0,12,0,,,,0.054129,yes
+primary,125,Union County,0,13,0,,,,0.031213,yes
+primary,125,Union County,0,14,0,,,,0.086132,yes
+primary,125,Union County,0,15,0,,,,0.037139,yes
+primary,125,Union County,0,16,0,,,,0.060055,yes
+primary,125,Union County,0,17,0,,,,0.032003,yes
+primary,125,Union County,0,18,0,,,,0.038325,yes
+primary,125,Union County,0,19,0,,,,0.043461,yes
+primary,125,Union County,0,20,0,,,,0.071513,yes
+primary,127,Volusia County,91,1,7,0.076923,0.037760,0.150359,0.077045,no
+primary,127,Volusia County,91,2,7,0.076923,0.037760,0.150359,0.052153,no
+primary,127,Volusia County,91,3,1,0.010989,0.001942,0.059649,0.055314,no
+primary,127,Volusia County,91,4,4,0.043956,0.017224,0.107631,0.032398,no
+primary,127,Volusia County,91,5,8,0.087912,0.045220,0.163986,0.042276,no
+primary,127,Volusia County,91,6,1,0.010989,0.001942,0.059649,0.037139,no
+primary,127,Volusia County,91,7,10,0.109890,0.060795,0.190588,0.046227,no
+primary,127,Volusia County,91,8,9,0.098901,0.052909,0.177386,0.049783,no
+primary,127,Volusia County,91,9,1,0.010989,0.001942,0.059649,0.035164,no
+primary,127,Volusia County,91,10,3,0.032967,0.011274,0.092493,0.050178,no
+primary,127,Volusia County,91,11,1,0.010989,0.001942,0.059649,0.038720,no
+primary,127,Volusia County,91,12,11,0.120879,0.068855,0.203615,0.054129,no
+primary,127,Volusia County,91,13,1,0.010989,0.001942,0.059649,0.031213,no
+primary,127,Volusia County,91,14,7,0.076923,0.037760,0.150359,0.086132,no
+primary,127,Volusia County,91,15,2,0.021978,0.006048,0.076632,0.037139,no
+primary,127,Volusia County,91,16,11,0.120879,0.068855,0.203615,0.060055,no
+primary,127,Volusia County,91,17,4,0.043956,0.017224,0.107631,0.032003,no
+primary,127,Volusia County,91,18,2,0.021978,0.006048,0.076632,0.038325,no
+primary,127,Volusia County,91,19,7,0.076923,0.037760,0.150359,0.043461,no
+primary,127,Volusia County,91,20,14,0.153846,0.093912,0.241821,0.071513,no
+primary,129,Wakulla County,0,1,0,,,,0.077045,yes
+primary,129,Wakulla County,0,2,0,,,,0.052153,yes
+primary,129,Wakulla County,0,3,0,,,,0.055314,yes
+primary,129,Wakulla County,0,4,0,,,,0.032398,yes
+primary,129,Wakulla County,0,5,0,,,,0.042276,yes
+primary,129,Wakulla County,0,6,0,,,,0.037139,yes
+primary,129,Wakulla County,0,7,0,,,,0.046227,yes
+primary,129,Wakulla County,0,8,0,,,,0.049783,yes
+primary,129,Wakulla County,0,9,0,,,,0.035164,yes
+primary,129,Wakulla County,0,10,0,,,,0.050178,yes
+primary,129,Wakulla County,0,11,0,,,,0.038720,yes
+primary,129,Wakulla County,0,12,0,,,,0.054129,yes
+primary,129,Wakulla County,0,13,0,,,,0.031213,yes
+primary,129,Wakulla County,0,14,0,,,,0.086132,yes
+primary,129,Wakulla County,0,15,0,,,,0.037139,yes
+primary,129,Wakulla County,0,16,0,,,,0.060055,yes
+primary,129,Wakulla County,0,17,0,,,,0.032003,yes
+primary,129,Wakulla County,0,18,0,,,,0.038325,yes
+primary,129,Wakulla County,0,19,0,,,,0.043461,yes
+primary,129,Wakulla County,0,20,0,,,,0.071513,yes
+primary,131,Walton County,3,1,0,,,,0.077045,yes
+primary,131,Walton County,3,2,0,,,,0.052153,yes
+primary,131,Walton County,3,3,0,,,,0.055314,yes
+primary,131,Walton County,3,4,0,,,,0.032398,yes
+primary,131,Walton County,3,5,0,,,,0.042276,yes
+primary,131,Walton County,3,6,0,,,,0.037139,yes
+primary,131,Walton County,3,7,0,,,,0.046227,yes
+primary,131,Walton County,3,8,0,,,,0.049783,yes
+primary,131,Walton County,3,9,0,,,,0.035164,yes
+primary,131,Walton County,3,10,0,,,,0.050178,yes
+primary,131,Walton County,3,11,0,,,,0.038720,yes
+primary,131,Walton County,3,12,0,,,,0.054129,yes
+primary,131,Walton County,3,13,0,,,,0.031213,yes
+primary,131,Walton County,3,14,0,,,,0.086132,yes
+primary,131,Walton County,3,15,1,,,,0.037139,yes
+primary,131,Walton County,3,16,0,,,,0.060055,yes
+primary,131,Walton County,3,17,0,,,,0.032003,yes
+primary,131,Walton County,3,18,1,,,,0.038325,yes
+primary,131,Walton County,3,19,0,,,,0.043461,yes
+primary,131,Walton County,3,20,0,,,,0.071513,yes
+primary,133,Washington County,0,1,0,,,,0.077045,yes
+primary,133,Washington County,0,2,0,,,,0.052153,yes
+primary,133,Washington County,0,3,0,,,,0.055314,yes
+primary,133,Washington County,0,4,0,,,,0.032398,yes
+primary,133,Washington County,0,5,0,,,,0.042276,yes
+primary,133,Washington County,0,6,0,,,,0.037139,yes
+primary,133,Washington County,0,7,0,,,,0.046227,yes
+primary,133,Washington County,0,8,0,,,,0.049783,yes
+primary,133,Washington County,0,9,0,,,,0.035164,yes
+primary,133,Washington County,0,10,0,,,,0.050178,yes
+primary,133,Washington County,0,11,0,,,,0.038720,yes
+primary,133,Washington County,0,12,0,,,,0.054129,yes
+primary,133,Washington County,0,13,0,,,,0.031213,yes
+primary,133,Washington County,0,14,0,,,,0.086132,yes
+primary,133,Washington County,0,15,0,,,,0.037139,yes
+primary,133,Washington County,0,16,0,,,,0.060055,yes
+primary,133,Washington County,0,17,0,,,,0.032003,yes
+primary,133,Washington County,0,18,0,,,,0.038325,yes
+primary,133,Washington County,0,19,0,,,,0.043461,yes
+primary,133,Washington County,0,20,0,,,,0.071513,yes
+roadway,state,Statewide (all 67 counties),3053,1,156,0.051097,0.043835,0.059488,0.052153,no
+roadway,state,Statewide (all 67 counties),3053,2,164,0.053718,0.046266,0.062291,0.055314,no
+roadway,state,Statewide (all 67 counties),3053,3,94,0.030789,0.025227,0.037531,0.032398,no
+roadway,state,Statewide (all 67 counties),3053,4,124,0.040616,0.034172,0.048215,0.042276,no
+roadway,state,Statewide (all 67 counties),3053,5,110,0.036030,0.029981,0.043245,0.037139,no
+roadway,state,Statewide (all 67 counties),3053,6,137,0.044874,0.038085,0.052807,0.046227,no
+roadway,state,Statewide (all 67 counties),3053,7,149,0.048804,0.041713,0.057030,0.049783,no
+roadway,state,Statewide (all 67 counties),3053,8,105,0.034392,0.028491,0.041464,0.035164,no
+roadway,state,Statewide (all 67 counties),3053,9,161,0.052735,0.045354,0.061240,0.050178,no
+roadway,state,Statewide (all 67 counties),3053,10,163,0.053390,0.045962,0.061941,0.054129,no
+roadway,state,Statewide (all 67 counties),3053,11,96,0.031444,0.025819,0.038248,0.031213,no
+roadway,state,Statewide (all 67 counties),3053,12,260,0.085162,0.075775,0.095592,0.086132,no
+roadway,state,Statewide (all 67 counties),3053,13,107,0.035047,0.029086,0.042177,0.037139,no
+roadway,state,Statewide (all 67 counties),3053,14,177,0.057976,0.050228,0.066834,0.060055,no
+roadway,state,Statewide (all 67 counties),3053,15,92,0.030134,0.024636,0.036814,0.032003,no
+roadway,state,Statewide (all 67 counties),3053,16,121,0.039633,0.033271,0.047152,0.038325,no
+roadway,state,Statewide (all 67 counties),3053,17,136,0.044546,0.037783,0.052455,0.043461,no
+roadway,state,Statewide (all 67 counties),3053,18,214,0.070095,0.061569,0.079702,0.071513,no
+roadway,state,Statewide (all 67 counties),3053,19,125,0.040943,0.034472,0.048569,0.043856,no
+roadway,state,Statewide (all 67 counties),3053,20,134,0.043891,0.037180,0.051749,0.042671,no
+roadway,big5,The five most populous counties,1370,1,67,0.048905,0.038693,0.061640,0.052153,no
+roadway,big5,The five most populous counties,1370,2,83,0.060584,0.049138,0.074487,0.055314,no
+roadway,big5,The five most populous counties,1370,3,44,0.032117,0.024011,0.042839,0.032398,no
+roadway,big5,The five most populous counties,1370,4,18,0.013139,0.008327,0.020673,0.042276,no
+roadway,big5,The five most populous counties,1370,5,54,0.039416,0.030334,0.051073,0.037139,no
+roadway,big5,The five most populous counties,1370,6,20,0.014599,0.009470,0.022442,0.046227,no
+roadway,big5,The five most populous counties,1370,7,21,0.015328,0.010047,0.023320,0.049783,no
+roadway,big5,The five most populous counties,1370,8,63,0.045985,0.036107,0.058403,0.035164,no
+roadway,big5,The five most populous counties,1370,9,89,0.064964,0.053091,0.079269,0.050178,no
+roadway,big5,The five most populous counties,1370,10,23,0.016788,0.011213,0.025066,0.054129,no
+roadway,big5,The five most populous counties,1370,11,44,0.032117,0.024011,0.042839,0.031213,no
+roadway,big5,The five most populous counties,1370,12,127,0.092701,0.078462,0.109217,0.086132,no
+roadway,big5,The five most populous counties,1370,13,31,0.022628,0.015986,0.031939,0.037139,no
+roadway,big5,The five most populous counties,1370,14,27,0.019708,0.013579,0.028523,0.060055,no
+roadway,big5,The five most populous counties,1370,15,37,0.027007,0.019657,0.037003,0.032003,no
+roadway,big5,The five most populous counties,1370,16,60,0.043796,0.034175,0.055967,0.038325,no
+roadway,big5,The five most populous counties,1370,17,54,0.039416,0.030334,0.051073,0.043461,no
+roadway,big5,The five most populous counties,1370,18,33,0.024088,0.017202,0.033634,0.071513,no
+roadway,big5,The five most populous counties,1370,19,35,0.025547,0.018426,0.035322,0.043856,no
+roadway,big5,The five most populous counties,1370,20,41,0.029927,0.022136,0.040347,0.042671,no
+roadway,other,The other 62 counties,1683,1,89,0.052882,0.043172,0.064628,0.052153,no
+roadway,other,The other 62 counties,1683,2,81,0.048128,0.038892,0.059423,0.055314,no
+roadway,other,The other 62 counties,1683,3,50,0.029709,0.022607,0.038953,0.032398,no
+roadway,other,The other 62 counties,1683,4,106,0.062983,0.052342,0.075614,0.042276,no
+roadway,other,The other 62 counties,1683,5,56,0.033274,0.025712,0.042961,0.037139,no
+roadway,other,The other 62 counties,1683,6,117,0.069519,0.058322,0.082676,0.046227,no
+roadway,other,The other 62 counties,1683,7,128,0.076055,0.064333,0.089707,0.049783,no
+roadway,other,The other 62 counties,1683,8,42,0.024955,0.018515,0.033559,0.035164,no
+roadway,other,The other 62 counties,1683,9,72,0.042781,0.034109,0.053535,0.050178,no
+roadway,other,The other 62 counties,1683,10,140,0.083185,0.070921,0.097347,0.054129,no
+roadway,other,The other 62 counties,1683,11,52,0.030897,0.023639,0.040292,0.031213,no
+roadway,other,The other 62 counties,1683,12,133,0.079026,0.067074,0.092894,0.086132,no
+roadway,other,The other 62 counties,1683,13,76,0.045157,0.036230,0.056157,0.037139,no
+roadway,other,The other 62 counties,1683,14,150,0.089127,0.076433,0.103691,0.060055,no
+roadway,other,The other 62 counties,1683,15,55,0.032680,0.025193,0.042295,0.032003,no
+roadway,other,The other 62 counties,1683,16,61,0.036245,0.028320,0.046282,0.038325,no
+roadway,other,The other 62 counties,1683,17,82,0.048723,0.039425,0.060075,0.043461,no
+roadway,other,The other 62 counties,1683,18,181,0.107546,0.093628,0.123251,0.071513,no
+roadway,other,The other 62 counties,1683,19,90,0.053476,0.043708,0.065277,0.043856,no
+roadway,other,The other 62 counties,1683,20,93,0.055258,0.045321,0.067222,0.042671,no
+roadway,001,Alachua County,30,1,1,0.033333,0.005909,0.166704,0.052153,no
+roadway,001,Alachua County,30,2,1,0.033333,0.005909,0.166704,0.055314,no
+roadway,001,Alachua County,30,3,1,0.033333,0.005909,0.166704,0.032398,no
+roadway,001,Alachua County,30,4,1,0.033333,0.005909,0.166704,0.042276,no
+roadway,001,Alachua County,30,5,1,0.033333,0.005909,0.166704,0.037139,no
+roadway,001,Alachua County,30,6,1,0.033333,0.005909,0.166704,0.046227,no
+roadway,001,Alachua County,30,7,3,0.100000,0.034600,0.256211,0.049783,no
+roadway,001,Alachua County,30,8,1,0.033333,0.005909,0.166704,0.035164,no
+roadway,001,Alachua County,30,9,1,0.033333,0.005909,0.166704,0.050178,no
+roadway,001,Alachua County,30,10,3,0.100000,0.034600,0.256211,0.054129,no
+roadway,001,Alachua County,30,11,0,0.000000,0.000000,0.113513,0.031213,no
+roadway,001,Alachua County,30,12,1,0.033333,0.005909,0.166704,0.086132,no
+roadway,001,Alachua County,30,13,0,0.000000,0.000000,0.113513,0.037139,no
+roadway,001,Alachua County,30,14,1,0.033333,0.005909,0.166704,0.060055,no
+roadway,001,Alachua County,30,15,0,0.000000,0.000000,0.113513,0.032003,no
+roadway,001,Alachua County,30,16,1,0.033333,0.005909,0.166704,0.038325,no
+roadway,001,Alachua County,30,17,2,0.066667,0.018477,0.213235,0.043461,no
+roadway,001,Alachua County,30,18,1,0.033333,0.005909,0.166704,0.071513,no
+roadway,001,Alachua County,30,19,0,0.000000,0.000000,0.113513,0.043856,no
+roadway,001,Alachua County,30,20,1,0.033333,0.005909,0.166704,0.042671,no
+roadway,003,Baker County,1,1,0,,,,0.052153,yes
+roadway,003,Baker County,1,2,0,,,,0.055314,yes
+roadway,003,Baker County,1,3,0,,,,0.032398,yes
+roadway,003,Baker County,1,4,0,,,,0.042276,yes
+roadway,003,Baker County,1,5,0,,,,0.037139,yes
+roadway,003,Baker County,1,6,0,,,,0.046227,yes
+roadway,003,Baker County,1,7,0,,,,0.049783,yes
+roadway,003,Baker County,1,8,0,,,,0.035164,yes
+roadway,003,Baker County,1,9,0,,,,0.050178,yes
+roadway,003,Baker County,1,10,0,,,,0.054129,yes
+roadway,003,Baker County,1,11,0,,,,0.031213,yes
+roadway,003,Baker County,1,12,0,,,,0.086132,yes
+roadway,003,Baker County,1,13,0,,,,0.037139,yes
+roadway,003,Baker County,1,14,0,,,,0.060055,yes
+roadway,003,Baker County,1,15,0,,,,0.032003,yes
+roadway,003,Baker County,1,16,0,,,,0.038325,yes
+roadway,003,Baker County,1,17,0,,,,0.043461,yes
+roadway,003,Baker County,1,18,0,,,,0.071513,yes
+roadway,003,Baker County,1,19,0,,,,0.043856,yes
+roadway,003,Baker County,1,20,0,,,,0.042671,yes
+roadway,005,Bay County,30,1,1,0.033333,0.005909,0.166704,0.052153,no
+roadway,005,Bay County,30,2,0,0.000000,0.000000,0.113513,0.055314,no
+roadway,005,Bay County,30,3,0,0.000000,0.000000,0.113513,0.032398,no
+roadway,005,Bay County,30,4,4,0.133333,0.053097,0.296813,0.042276,no
+roadway,005,Bay County,30,5,0,0.000000,0.000000,0.113513,0.037139,no
+roadway,005,Bay County,30,6,4,0.133333,0.053097,0.296813,0.046227,no
+roadway,005,Bay County,30,7,5,0.166667,0.073365,0.335644,0.049783,no
+roadway,005,Bay County,30,8,0,0.000000,0.000000,0.113513,0.035164,no
+roadway,005,Bay County,30,9,0,0.000000,0.000000,0.113513,0.050178,no
+roadway,005,Bay County,30,10,5,0.166667,0.073365,0.335644,0.054129,no
+roadway,005,Bay County,30,11,0,0.000000,0.000000,0.113513,0.031213,no
+roadway,005,Bay County,30,12,1,0.033333,0.005909,0.166704,0.086132,no
+roadway,005,Bay County,30,13,3,0.100000,0.034600,0.256211,0.037139,no
+roadway,005,Bay County,30,14,4,0.133333,0.053097,0.296813,0.060055,no
+roadway,005,Bay County,30,15,2,0.066667,0.018477,0.213235,0.032003,no
+roadway,005,Bay County,30,16,0,0.000000,0.000000,0.113513,0.038325,no
+roadway,005,Bay County,30,17,1,0.033333,0.005909,0.166704,0.043461,no
+roadway,005,Bay County,30,18,4,0.133333,0.053097,0.296813,0.071513,no
+roadway,005,Bay County,30,19,3,0.100000,0.034600,0.256211,0.043856,no
+roadway,005,Bay County,30,20,2,0.066667,0.018477,0.213235,0.042671,no
+roadway,007,Bradford County,2,1,0,,,,0.052153,yes
+roadway,007,Bradford County,2,2,0,,,,0.055314,yes
+roadway,007,Bradford County,2,3,0,,,,0.032398,yes
+roadway,007,Bradford County,2,4,1,,,,0.042276,yes
+roadway,007,Bradford County,2,5,0,,,,0.037139,yes
+roadway,007,Bradford County,2,6,1,,,,0.046227,yes
+roadway,007,Bradford County,2,7,1,,,,0.049783,yes
+roadway,007,Bradford County,2,8,0,,,,0.035164,yes
+roadway,007,Bradford County,2,9,0,,,,0.050178,yes
+roadway,007,Bradford County,2,10,1,,,,0.054129,yes
+roadway,007,Bradford County,2,11,0,,,,0.031213,yes
+roadway,007,Bradford County,2,12,0,,,,0.086132,yes
+roadway,007,Bradford County,2,13,1,,,,0.037139,yes
+roadway,007,Bradford County,2,14,1,,,,0.060055,yes
+roadway,007,Bradford County,2,15,0,,,,0.032003,yes
+roadway,007,Bradford County,2,16,0,,,,0.038325,yes
+roadway,007,Bradford County,2,17,0,,,,0.043461,yes
+roadway,007,Bradford County,2,18,1,,,,0.071513,yes
+roadway,007,Bradford County,2,19,1,,,,0.043856,yes
+roadway,007,Bradford County,2,20,0,,,,0.042671,yes
+roadway,009,Brevard County,106,1,6,0.056604,0.026198,0.118024,0.052153,no
+roadway,009,Brevard County,106,2,2,0.018868,0.005190,0.066199,0.055314,no
+roadway,009,Brevard County,106,3,2,0.018868,0.005190,0.066199,0.032398,no
+roadway,009,Brevard County,106,4,12,0.113208,0.065957,0.187513,0.042276,no
+roadway,009,Brevard County,106,5,2,0.018868,0.005190,0.066199,0.037139,no
+roadway,009,Brevard County,106,6,12,0.113208,0.065957,0.187513,0.046227,no
+roadway,009,Brevard County,106,7,12,0.113208,0.065957,0.187513,0.049783,no
+roadway,009,Brevard County,106,8,2,0.018868,0.005190,0.066199,0.035164,no
+roadway,009,Brevard County,106,9,2,0.018868,0.005190,0.066199,0.050178,no
+roadway,009,Brevard County,106,10,12,0.113208,0.065957,0.187513,0.054129,no
+roadway,009,Brevard County,106,11,2,0.018868,0.005190,0.066199,0.031213,no
+roadway,009,Brevard County,106,12,3,0.028302,0.009671,0.079926,0.086132,no
+roadway,009,Brevard County,106,13,5,0.047170,0.020314,0.105699,0.037139,no
+roadway,009,Brevard County,106,14,17,0.160377,0.102610,0.241900,0.060055,no
+roadway,009,Brevard County,106,15,1,0.009434,0.001667,0.051514,0.032003,no
+roadway,009,Brevard County,106,16,1,0.009434,0.001667,0.051514,0.038325,no
+roadway,009,Brevard County,106,17,4,0.037736,0.014771,0.093034,0.043461,no
+roadway,009,Brevard County,106,18,17,0.160377,0.102610,0.241900,0.071513,no
+roadway,009,Brevard County,106,19,5,0.047170,0.020314,0.105699,0.043856,no
+roadway,009,Brevard County,106,20,7,0.066038,0.032354,0.130075,0.042671,no
+roadway,011,Broward County,304,1,19,0.062500,0.040374,0.095545,0.052153,no
+roadway,011,Broward County,304,2,16,0.052632,0.032653,0.083775,0.055314,no
+roadway,011,Broward County,304,3,15,0.049342,0.030127,0.079805,0.032398,no
+roadway,011,Broward County,304,4,2,0.006579,0.001806,0.023666,0.042276,no
+roadway,011,Broward County,304,5,8,0.026316,0.013394,0.051060,0.037139,no
+roadway,011,Broward County,304,6,2,0.006579,0.001806,0.023666,0.046227,no
+roadway,011,Broward County,304,7,2,0.006579,0.001806,0.023666,0.049783,no
+roadway,011,Broward County,304,8,13,0.042763,0.025159,0.071779,0.035164,no
+roadway,011,Broward County,304,9,18,0.059211,0.037778,0.091644,0.050178,no
+roadway,011,Broward County,304,10,2,0.006579,0.001806,0.023666,0.054129,no
+roadway,011,Broward County,304,11,10,0.032895,0.017964,0.059483,0.031213,no
+roadway,011,Broward County,304,12,37,0.121711,0.089604,0.163258,0.086132,no
+roadway,011,Broward County,304,13,3,0.009868,0.003362,0.028608,0.037139,no
+roadway,011,Broward County,304,14,2,0.006579,0.001806,0.023666,0.060055,no
+roadway,011,Broward County,304,15,10,0.032895,0.017964,0.059483,0.032003,no
+roadway,011,Broward County,304,16,15,0.049342,0.030127,0.079805,0.038325,no
+roadway,011,Broward County,304,17,6,0.019737,0.009076,0.042384,0.043461,no
+roadway,011,Broward County,304,18,2,0.006579,0.001806,0.023666,0.071513,no
+roadway,011,Broward County,304,19,3,0.009868,0.003362,0.028608,0.043856,no
+roadway,011,Broward County,304,20,6,0.019737,0.009076,0.042384,0.042671,no
+roadway,013,Calhoun County,0,1,0,,,,0.052153,yes
+roadway,013,Calhoun County,0,2,0,,,,0.055314,yes
+roadway,013,Calhoun County,0,3,0,,,,0.032398,yes
+roadway,013,Calhoun County,0,4,0,,,,0.042276,yes
+roadway,013,Calhoun County,0,5,0,,,,0.037139,yes
+roadway,013,Calhoun County,0,6,0,,,,0.046227,yes
+roadway,013,Calhoun County,0,7,0,,,,0.049783,yes
+roadway,013,Calhoun County,0,8,0,,,,0.035164,yes
+roadway,013,Calhoun County,0,9,0,,,,0.050178,yes
+roadway,013,Calhoun County,0,10,0,,,,0.054129,yes
+roadway,013,Calhoun County,0,11,0,,,,0.031213,yes
+roadway,013,Calhoun County,0,12,0,,,,0.086132,yes
+roadway,013,Calhoun County,0,13,0,,,,0.037139,yes
+roadway,013,Calhoun County,0,14,0,,,,0.060055,yes
+roadway,013,Calhoun County,0,15,0,,,,0.032003,yes
+roadway,013,Calhoun County,0,16,0,,,,0.038325,yes
+roadway,013,Calhoun County,0,17,0,,,,0.043461,yes
+roadway,013,Calhoun County,0,18,0,,,,0.071513,yes
+roadway,013,Calhoun County,0,19,0,,,,0.043856,yes
+roadway,013,Calhoun County,0,20,0,,,,0.042671,yes
+roadway,015,Charlotte County,14,1,0,,,,0.052153,yes
+roadway,015,Charlotte County,14,2,1,,,,0.055314,yes
+roadway,015,Charlotte County,14,3,0,,,,0.032398,yes
+roadway,015,Charlotte County,14,4,0,,,,0.042276,yes
+roadway,015,Charlotte County,14,5,1,,,,0.037139,yes
+roadway,015,Charlotte County,14,6,0,,,,0.046227,yes
+roadway,015,Charlotte County,14,7,0,,,,0.049783,yes
+roadway,015,Charlotte County,14,8,0,,,,0.035164,yes
+roadway,015,Charlotte County,14,9,0,,,,0.050178,yes
+roadway,015,Charlotte County,14,10,0,,,,0.054129,yes
+roadway,015,Charlotte County,14,11,0,,,,0.031213,yes
+roadway,015,Charlotte County,14,12,1,,,,0.086132,yes
+roadway,015,Charlotte County,14,13,1,,,,0.037139,yes
+roadway,015,Charlotte County,14,14,0,,,,0.060055,yes
+roadway,015,Charlotte County,14,15,0,,,,0.032003,yes
+roadway,015,Charlotte County,14,16,0,,,,0.038325,yes
+roadway,015,Charlotte County,14,17,2,,,,0.043461,yes
+roadway,015,Charlotte County,14,18,0,,,,0.071513,yes
+roadway,015,Charlotte County,14,19,1,,,,0.043856,yes
+roadway,015,Charlotte County,14,20,3,,,,0.042671,yes
+roadway,017,Citrus County,23,1,2,0.086957,0.024180,0.267960,0.052153,no
+roadway,017,Citrus County,23,2,0,0.000000,0.000000,0.143117,0.055314,no
+roadway,017,Citrus County,23,3,2,0.086957,0.024180,0.267960,0.032398,no
+roadway,017,Citrus County,23,4,1,0.043478,0.007717,0.209912,0.042276,no
+roadway,017,Citrus County,23,5,0,0.000000,0.000000,0.143117,0.037139,no
+roadway,017,Citrus County,23,6,1,0.043478,0.007717,0.209912,0.046227,no
+roadway,017,Citrus County,23,7,1,0.043478,0.007717,0.209912,0.049783,no
+roadway,017,Citrus County,23,8,0,0.000000,0.000000,0.143117,0.035164,no
+roadway,017,Citrus County,23,9,1,0.043478,0.007717,0.209912,0.050178,no
+roadway,017,Citrus County,23,10,1,0.043478,0.007717,0.209912,0.054129,no
+roadway,017,Citrus County,23,11,0,0.000000,0.000000,0.143117,0.031213,no
+roadway,017,Citrus County,23,12,1,0.043478,0.007717,0.209912,0.086132,no
+roadway,017,Citrus County,23,13,1,0.043478,0.007717,0.209912,0.037139,no
+roadway,017,Citrus County,23,14,3,0.130435,0.045377,0.321275,0.060055,no
+roadway,017,Citrus County,23,15,0,0.000000,0.000000,0.143117,0.032003,no
+roadway,017,Citrus County,23,16,0,0.000000,0.000000,0.143117,0.038325,no
+roadway,017,Citrus County,23,17,0,0.000000,0.000000,0.143117,0.043461,no
+roadway,017,Citrus County,23,18,3,0.130435,0.045377,0.321275,0.071513,no
+roadway,017,Citrus County,23,19,1,0.043478,0.007717,0.209912,0.043856,no
+roadway,017,Citrus County,23,20,3,0.130435,0.045377,0.321275,0.042671,no
+roadway,019,Clay County,21,1,3,0.142857,0.049810,0.346361,0.052153,no
+roadway,019,Clay County,21,2,0,0.000000,0.000000,0.154639,0.055314,no
+roadway,019,Clay County,21,3,3,0.142857,0.049810,0.346361,0.032398,no
+roadway,019,Clay County,21,4,2,0.095238,0.026519,0.289141,0.042276,no
+roadway,019,Clay County,21,5,0,0.000000,0.000000,0.154639,0.037139,no
+roadway,019,Clay County,21,6,2,0.095238,0.026519,0.289141,0.046227,no
+roadway,019,Clay County,21,7,2,0.095238,0.026519,0.289141,0.049783,no
+roadway,019,Clay County,21,8,0,0.000000,0.000000,0.154639,0.035164,no
+roadway,019,Clay County,21,9,0,0.000000,0.000000,0.154639,0.050178,no
+roadway,019,Clay County,21,10,2,0.095238,0.026519,0.289141,0.054129,no
+roadway,019,Clay County,21,11,0,0.000000,0.000000,0.154639,0.031213,no
+roadway,019,Clay County,21,12,4,0.190476,0.076676,0.400006,0.086132,no
+roadway,019,Clay County,21,13,0,0.000000,0.000000,0.154639,0.037139,no
+roadway,019,Clay County,21,14,4,0.190476,0.076676,0.400006,0.060055,no
+roadway,019,Clay County,21,15,2,0.095238,0.026519,0.289141,0.032003,no
+roadway,019,Clay County,21,16,2,0.095238,0.026519,0.289141,0.038325,no
+roadway,019,Clay County,21,17,2,0.095238,0.026519,0.289141,0.043461,no
+roadway,019,Clay County,21,18,5,0.238095,0.106280,0.450912,0.071513,no
+roadway,019,Clay County,21,19,0,0.000000,0.000000,0.154639,0.043856,no
+roadway,019,Clay County,21,20,2,0.095238,0.026519,0.289141,0.042671,no
+roadway,021,Collier County,22,1,1,0.045455,0.008069,0.217980,0.052153,no
+roadway,021,Collier County,22,2,1,0.045455,0.008069,0.217980,0.055314,no
+roadway,021,Collier County,22,3,1,0.045455,0.008069,0.217980,0.032398,no
+roadway,021,Collier County,22,4,1,0.045455,0.008069,0.217980,0.042276,no
+roadway,021,Collier County,22,5,0,0.000000,0.000000,0.148655,0.037139,no
+roadway,021,Collier County,22,6,1,0.045455,0.008069,0.217980,0.046227,no
+roadway,021,Collier County,22,7,1,0.045455,0.008069,0.217980,0.049783,no
+roadway,021,Collier County,22,8,0,0.000000,0.000000,0.148655,0.035164,no
+roadway,021,Collier County,22,9,1,0.045455,0.008069,0.217980,0.050178,no
+roadway,021,Collier County,22,10,1,0.045455,0.008069,0.217980,0.054129,no
+roadway,021,Collier County,22,11,0,0.000000,0.000000,0.148655,0.031213,no
+roadway,021,Collier County,22,12,4,0.181818,0.073069,0.385166,0.086132,no
+roadway,021,Collier County,22,13,1,0.045455,0.008069,0.217980,0.037139,no
+roadway,021,Collier County,22,14,1,0.045455,0.008069,0.217980,0.060055,no
+roadway,021,Collier County,22,15,0,0.000000,0.000000,0.148655,0.032003,no
+roadway,021,Collier County,22,16,0,0.000000,0.000000,0.148655,0.038325,no
+roadway,021,Collier County,22,17,2,0.090909,0.025295,0.278149,0.043461,no
+roadway,021,Collier County,22,18,2,0.090909,0.025295,0.278149,0.071513,no
+roadway,021,Collier County,22,19,1,0.045455,0.008069,0.217980,0.043856,no
+roadway,021,Collier County,22,20,2,0.090909,0.025295,0.278149,0.042671,no
+roadway,023,Columbia County,5,1,1,,,,0.052153,yes
+roadway,023,Columbia County,5,2,0,,,,0.055314,yes
+roadway,023,Columbia County,5,3,0,,,,0.032398,yes
+roadway,023,Columbia County,5,4,1,,,,0.042276,yes
+roadway,023,Columbia County,5,5,0,,,,0.037139,yes
+roadway,023,Columbia County,5,6,1,,,,0.046227,yes
+roadway,023,Columbia County,5,7,1,,,,0.049783,yes
+roadway,023,Columbia County,5,8,0,,,,0.035164,yes
+roadway,023,Columbia County,5,9,0,,,,0.050178,yes
+roadway,023,Columbia County,5,10,1,,,,0.054129,yes
+roadway,023,Columbia County,5,11,0,,,,0.031213,yes
+roadway,023,Columbia County,5,12,0,,,,0.086132,yes
+roadway,023,Columbia County,5,13,0,,,,0.037139,yes
+roadway,023,Columbia County,5,14,1,,,,0.060055,yes
+roadway,023,Columbia County,5,15,0,,,,0.032003,yes
+roadway,023,Columbia County,5,16,0,,,,0.038325,yes
+roadway,023,Columbia County,5,17,0,,,,0.043461,yes
+roadway,023,Columbia County,5,18,1,,,,0.071513,yes
+roadway,023,Columbia County,5,19,0,,,,0.043856,yes
+roadway,023,Columbia County,5,20,0,,,,0.042671,yes
+roadway,027,DeSoto County,8,1,1,,,,0.052153,yes
+roadway,027,DeSoto County,8,2,0,,,,0.055314,yes
+roadway,027,DeSoto County,8,3,2,,,,0.032398,yes
+roadway,027,DeSoto County,8,4,0,,,,0.042276,yes
+roadway,027,DeSoto County,8,5,0,,,,0.037139,yes
+roadway,027,DeSoto County,8,6,0,,,,0.046227,yes
+roadway,027,DeSoto County,8,7,2,,,,0.049783,yes
+roadway,027,DeSoto County,8,8,0,,,,0.035164,yes
+roadway,027,DeSoto County,8,9,1,,,,0.050178,yes
+roadway,027,DeSoto County,8,10,2,,,,0.054129,yes
+roadway,027,DeSoto County,8,11,0,,,,0.031213,yes
+roadway,027,DeSoto County,8,12,0,,,,0.086132,yes
+roadway,027,DeSoto County,8,13,1,,,,0.037139,yes
+roadway,027,DeSoto County,8,14,0,,,,0.060055,yes
+roadway,027,DeSoto County,8,15,0,,,,0.032003,yes
+roadway,027,DeSoto County,8,16,0,,,,0.038325,yes
+roadway,027,DeSoto County,8,17,0,,,,0.043461,yes
+roadway,027,DeSoto County,8,18,0,,,,0.071513,yes
+roadway,027,DeSoto County,8,19,1,,,,0.043856,yes
+roadway,027,DeSoto County,8,20,3,,,,0.042671,yes
+roadway,029,Dixie County,1,1,0,,,,0.052153,yes
+roadway,029,Dixie County,1,2,0,,,,0.055314,yes
+roadway,029,Dixie County,1,3,0,,,,0.032398,yes
+roadway,029,Dixie County,1,4,0,,,,0.042276,yes
+roadway,029,Dixie County,1,5,0,,,,0.037139,yes
+roadway,029,Dixie County,1,6,0,,,,0.046227,yes
+roadway,029,Dixie County,1,7,0,,,,0.049783,yes
+roadway,029,Dixie County,1,8,0,,,,0.035164,yes
+roadway,029,Dixie County,1,9,0,,,,0.050178,yes
+roadway,029,Dixie County,1,10,0,,,,0.054129,yes
+roadway,029,Dixie County,1,11,0,,,,0.031213,yes
+roadway,029,Dixie County,1,12,0,,,,0.086132,yes
+roadway,029,Dixie County,1,13,0,,,,0.037139,yes
+roadway,029,Dixie County,1,14,0,,,,0.060055,yes
+roadway,029,Dixie County,1,15,0,,,,0.032003,yes
+roadway,029,Dixie County,1,16,0,,,,0.038325,yes
+roadway,029,Dixie County,1,17,1,,,,0.043461,yes
+roadway,029,Dixie County,1,18,0,,,,0.071513,yes
+roadway,029,Dixie County,1,19,0,,,,0.043856,yes
+roadway,029,Dixie County,1,20,1,,,,0.042671,yes
+roadway,031,Duval County,164,1,7,0.042683,0.020827,0.085472,0.052153,no
+roadway,031,Duval County,164,2,6,0.036585,0.016873,0.077510,0.055314,no
+roadway,031,Duval County,164,3,4,0.024390,0.009525,0.061027,0.032398,no
+roadway,031,Duval County,164,4,1,0.006098,0.001077,0.033726,0.042276,no
+roadway,031,Duval County,164,5,6,0.036585,0.016873,0.077510,0.037139,no
+roadway,031,Duval County,164,6,2,0.012195,0.003351,0.043369,0.046227,no
+roadway,031,Duval County,164,7,1,0.006098,0.001077,0.033726,0.049783,no
+roadway,031,Duval County,164,8,21,0.128049,0.085299,0.187825,0.035164,no
+roadway,031,Duval County,164,9,9,0.054878,0.029137,0.100995,0.050178,no
+roadway,031,Duval County,164,10,2,0.012195,0.003351,0.043369,0.054129,no
+roadway,031,Duval County,164,11,6,0.036585,0.016873,0.077510,0.031213,no
+roadway,031,Duval County,164,12,15,0.091463,0.056212,0.145416,0.086132,no
+roadway,031,Duval County,164,13,5,0.030488,0.013091,0.069376,0.037139,no
+roadway,031,Duval County,164,14,1,0.006098,0.001077,0.033726,0.060055,no
+roadway,031,Duval County,164,15,15,0.091463,0.056212,0.145416,0.032003,no
+roadway,031,Duval County,164,16,10,0.060976,0.033455,0.108593,0.038325,no
+roadway,031,Duval County,164,17,9,0.054878,0.029137,0.100995,0.043461,no
+roadway,031,Duval County,164,18,4,0.024390,0.009525,0.061027,0.071513,no
+roadway,031,Duval County,164,19,7,0.042683,0.020827,0.085472,0.043856,no
+roadway,031,Duval County,164,20,5,0.030488,0.013091,0.069376,0.042671,no
+roadway,033,Escambia County,69,1,2,0.028986,0.007985,0.099666,0.052153,no
+roadway,033,Escambia County,69,2,2,0.028986,0.007985,0.099666,0.055314,no
+roadway,033,Escambia County,69,3,0,0.000000,0.000000,0.052737,0.032398,no
+roadway,033,Escambia County,69,4,0,0.000000,0.000000,0.052737,0.042276,no
+roadway,033,Escambia County,69,5,2,0.028986,0.007985,0.099666,0.037139,no
+roadway,033,Escambia County,69,6,0,0.000000,0.000000,0.052737,0.046227,no
+roadway,033,Escambia County,69,7,0,0.000000,0.000000,0.052737,0.049783,no
+roadway,033,Escambia County,69,8,7,0.101449,0.050017,0.194919,0.035164,no
+roadway,033,Escambia County,69,9,1,0.014493,0.002563,0.077631,0.050178,no
+roadway,033,Escambia County,69,10,0,0.000000,0.000000,0.052737,0.054129,no
+roadway,033,Escambia County,69,11,1,0.014493,0.002563,0.077631,0.031213,no
+roadway,033,Escambia County,69,12,0,0.000000,0.000000,0.052737,0.086132,no
+roadway,033,Escambia County,69,13,6,0.086957,0.040464,0.177015,0.037139,no
+roadway,033,Escambia County,69,14,0,0.000000,0.000000,0.052737,0.060055,no
+roadway,033,Escambia County,69,15,1,0.014493,0.002563,0.077631,0.032003,no
+roadway,033,Escambia County,69,16,0,0.000000,0.000000,0.052737,0.038325,no
+roadway,033,Escambia County,69,17,5,0.072464,0.031348,0.158674,0.043461,no
+roadway,033,Escambia County,69,18,0,0.000000,0.000000,0.052737,0.071513,no
+roadway,033,Escambia County,69,19,9,0.130435,0.070166,0.229683,0.043856,no
+roadway,033,Escambia County,69,20,5,0.072464,0.031348,0.158674,0.042671,no
+roadway,035,Flagler County,10,1,1,,,,0.052153,yes
+roadway,035,Flagler County,10,2,0,,,,0.055314,yes
+roadway,035,Flagler County,10,3,1,,,,0.032398,yes
+roadway,035,Flagler County,10,4,2,,,,0.042276,yes
+roadway,035,Flagler County,10,5,0,,,,0.037139,yes
+roadway,035,Flagler County,10,6,3,,,,0.046227,yes
+roadway,035,Flagler County,10,7,2,,,,0.049783,yes
+roadway,035,Flagler County,10,8,0,,,,0.035164,yes
+roadway,035,Flagler County,10,9,0,,,,0.050178,yes
+roadway,035,Flagler County,10,10,3,,,,0.054129,yes
+roadway,035,Flagler County,10,11,0,,,,0.031213,yes
+roadway,035,Flagler County,10,12,0,,,,0.086132,yes
+roadway,035,Flagler County,10,13,0,,,,0.037139,yes
+roadway,035,Flagler County,10,14,2,,,,0.060055,yes
+roadway,035,Flagler County,10,15,0,,,,0.032003,yes
+roadway,035,Flagler County,10,16,0,,,,0.038325,yes
+roadway,035,Flagler County,10,17,0,,,,0.043461,yes
+roadway,035,Flagler County,10,18,4,,,,0.071513,yes
+roadway,035,Flagler County,10,19,0,,,,0.043856,yes
+roadway,035,Flagler County,10,20,0,,,,0.042671,yes
+roadway,037,Franklin County,0,1,0,,,,0.052153,yes
+roadway,037,Franklin County,0,2,0,,,,0.055314,yes
+roadway,037,Franklin County,0,3,0,,,,0.032398,yes
+roadway,037,Franklin County,0,4,0,,,,0.042276,yes
+roadway,037,Franklin County,0,5,0,,,,0.037139,yes
+roadway,037,Franklin County,0,6,0,,,,0.046227,yes
+roadway,037,Franklin County,0,7,0,,,,0.049783,yes
+roadway,037,Franklin County,0,8,0,,,,0.035164,yes
+roadway,037,Franklin County,0,9,0,,,,0.050178,yes
+roadway,037,Franklin County,0,10,0,,,,0.054129,yes
+roadway,037,Franklin County,0,11,0,,,,0.031213,yes
+roadway,037,Franklin County,0,12,0,,,,0.086132,yes
+roadway,037,Franklin County,0,13,0,,,,0.037139,yes
+roadway,037,Franklin County,0,14,0,,,,0.060055,yes
+roadway,037,Franklin County,0,15,0,,,,0.032003,yes
+roadway,037,Franklin County,0,16,0,,,,0.038325,yes
+roadway,037,Franklin County,0,17,0,,,,0.043461,yes
+roadway,037,Franklin County,0,18,0,,,,0.071513,yes
+roadway,037,Franklin County,0,19,0,,,,0.043856,yes
+roadway,037,Franklin County,0,20,0,,,,0.042671,yes
+roadway,039,Gadsden County,4,1,1,,,,0.052153,yes
+roadway,039,Gadsden County,4,2,0,,,,0.055314,yes
+roadway,039,Gadsden County,4,3,0,,,,0.032398,yes
+roadway,039,Gadsden County,4,4,0,,,,0.042276,yes
+roadway,039,Gadsden County,4,5,0,,,,0.037139,yes
+roadway,039,Gadsden County,4,6,0,,,,0.046227,yes
+roadway,039,Gadsden County,4,7,0,,,,0.049783,yes
+roadway,039,Gadsden County,4,8,0,,,,0.035164,yes
+roadway,039,Gadsden County,4,9,0,,,,0.050178,yes
+roadway,039,Gadsden County,4,10,0,,,,0.054129,yes
+roadway,039,Gadsden County,4,11,0,,,,0.031213,yes
+roadway,039,Gadsden County,4,12,0,,,,0.086132,yes
+roadway,039,Gadsden County,4,13,0,,,,0.037139,yes
+roadway,039,Gadsden County,4,14,0,,,,0.060055,yes
+roadway,039,Gadsden County,4,15,0,,,,0.032003,yes
+roadway,039,Gadsden County,4,16,0,,,,0.038325,yes
+roadway,039,Gadsden County,4,17,0,,,,0.043461,yes
+roadway,039,Gadsden County,4,18,0,,,,0.071513,yes
+roadway,039,Gadsden County,4,19,0,,,,0.043856,yes
+roadway,039,Gadsden County,4,20,0,,,,0.042671,yes
+roadway,041,Gilchrist County,0,1,0,,,,0.052153,yes
+roadway,041,Gilchrist County,0,2,0,,,,0.055314,yes
+roadway,041,Gilchrist County,0,3,0,,,,0.032398,yes
+roadway,041,Gilchrist County,0,4,0,,,,0.042276,yes
+roadway,041,Gilchrist County,0,5,0,,,,0.037139,yes
+roadway,041,Gilchrist County,0,6,0,,,,0.046227,yes
+roadway,041,Gilchrist County,0,7,0,,,,0.049783,yes
+roadway,041,Gilchrist County,0,8,0,,,,0.035164,yes
+roadway,041,Gilchrist County,0,9,0,,,,0.050178,yes
+roadway,041,Gilchrist County,0,10,0,,,,0.054129,yes
+roadway,041,Gilchrist County,0,11,0,,,,0.031213,yes
+roadway,041,Gilchrist County,0,12,0,,,,0.086132,yes
+roadway,041,Gilchrist County,0,13,0,,,,0.037139,yes
+roadway,041,Gilchrist County,0,14,0,,,,0.060055,yes
+roadway,041,Gilchrist County,0,15,0,,,,0.032003,yes
+roadway,041,Gilchrist County,0,16,0,,,,0.038325,yes
+roadway,041,Gilchrist County,0,17,0,,,,0.043461,yes
+roadway,041,Gilchrist County,0,18,0,,,,0.071513,yes
+roadway,041,Gilchrist County,0,19,0,,,,0.043856,yes
+roadway,041,Gilchrist County,0,20,0,,,,0.042671,yes
+roadway,043,Glades County,0,1,0,,,,0.052153,yes
+roadway,043,Glades County,0,2,0,,,,0.055314,yes
+roadway,043,Glades County,0,3,0,,,,0.032398,yes
+roadway,043,Glades County,0,4,0,,,,0.042276,yes
+roadway,043,Glades County,0,5,0,,,,0.037139,yes
+roadway,043,Glades County,0,6,0,,,,0.046227,yes
+roadway,043,Glades County,0,7,0,,,,0.049783,yes
+roadway,043,Glades County,0,8,0,,,,0.035164,yes
+roadway,043,Glades County,0,9,0,,,,0.050178,yes
+roadway,043,Glades County,0,10,0,,,,0.054129,yes
+roadway,043,Glades County,0,11,0,,,,0.031213,yes
+roadway,043,Glades County,0,12,0,,,,0.086132,yes
+roadway,043,Glades County,0,13,0,,,,0.037139,yes
+roadway,043,Glades County,0,14,0,,,,0.060055,yes
+roadway,043,Glades County,0,15,0,,,,0.032003,yes
+roadway,043,Glades County,0,16,0,,,,0.038325,yes
+roadway,043,Glades County,0,17,0,,,,0.043461,yes
+roadway,043,Glades County,0,18,0,,,,0.071513,yes
+roadway,043,Glades County,0,19,0,,,,0.043856,yes
+roadway,043,Glades County,0,20,0,,,,0.042671,yes
+roadway,045,Gulf County,0,1,0,,,,0.052153,yes
+roadway,045,Gulf County,0,2,0,,,,0.055314,yes
+roadway,045,Gulf County,0,3,0,,,,0.032398,yes
+roadway,045,Gulf County,0,4,0,,,,0.042276,yes
+roadway,045,Gulf County,0,5,0,,,,0.037139,yes
+roadway,045,Gulf County,0,6,0,,,,0.046227,yes
+roadway,045,Gulf County,0,7,0,,,,0.049783,yes
+roadway,045,Gulf County,0,8,0,,,,0.035164,yes
+roadway,045,Gulf County,0,9,0,,,,0.050178,yes
+roadway,045,Gulf County,0,10,0,,,,0.054129,yes
+roadway,045,Gulf County,0,11,0,,,,0.031213,yes
+roadway,045,Gulf County,0,12,0,,,,0.086132,yes
+roadway,045,Gulf County,0,13,0,,,,0.037139,yes
+roadway,045,Gulf County,0,14,0,,,,0.060055,yes
+roadway,045,Gulf County,0,15,0,,,,0.032003,yes
+roadway,045,Gulf County,0,16,0,,,,0.038325,yes
+roadway,045,Gulf County,0,17,0,,,,0.043461,yes
+roadway,045,Gulf County,0,18,0,,,,0.071513,yes
+roadway,045,Gulf County,0,19,0,,,,0.043856,yes
+roadway,045,Gulf County,0,20,0,,,,0.042671,yes
+roadway,047,Hamilton County,0,1,0,,,,0.052153,yes
+roadway,047,Hamilton County,0,2,0,,,,0.055314,yes
+roadway,047,Hamilton County,0,3,0,,,,0.032398,yes
+roadway,047,Hamilton County,0,4,0,,,,0.042276,yes
+roadway,047,Hamilton County,0,5,0,,,,0.037139,yes
+roadway,047,Hamilton County,0,6,0,,,,0.046227,yes
+roadway,047,Hamilton County,0,7,0,,,,0.049783,yes
+roadway,047,Hamilton County,0,8,0,,,,0.035164,yes
+roadway,047,Hamilton County,0,9,0,,,,0.050178,yes
+roadway,047,Hamilton County,0,10,0,,,,0.054129,yes
+roadway,047,Hamilton County,0,11,0,,,,0.031213,yes
+roadway,047,Hamilton County,0,12,0,,,,0.086132,yes
+roadway,047,Hamilton County,0,13,0,,,,0.037139,yes
+roadway,047,Hamilton County,0,14,0,,,,0.060055,yes
+roadway,047,Hamilton County,0,15,0,,,,0.032003,yes
+roadway,047,Hamilton County,0,16,0,,,,0.038325,yes
+roadway,047,Hamilton County,0,17,0,,,,0.043461,yes
+roadway,047,Hamilton County,0,18,0,,,,0.071513,yes
+roadway,047,Hamilton County,0,19,0,,,,0.043856,yes
+roadway,047,Hamilton County,0,20,0,,,,0.042671,yes
+roadway,049,Hardee County,8,1,0,,,,0.052153,yes
+roadway,049,Hardee County,8,2,0,,,,0.055314,yes
+roadway,049,Hardee County,8,3,0,,,,0.032398,yes
+roadway,049,Hardee County,8,4,6,,,,0.042276,yes
+roadway,049,Hardee County,8,5,0,,,,0.037139,yes
+roadway,049,Hardee County,8,6,6,,,,0.046227,yes
+roadway,049,Hardee County,8,7,6,,,,0.049783,yes
+roadway,049,Hardee County,8,8,0,,,,0.035164,yes
+roadway,049,Hardee County,8,9,0,,,,0.050178,yes
+roadway,049,Hardee County,8,10,6,,,,0.054129,yes
+roadway,049,Hardee County,8,11,0,,,,0.031213,yes
+roadway,049,Hardee County,8,12,0,,,,0.086132,yes
+roadway,049,Hardee County,8,13,0,,,,0.037139,yes
+roadway,049,Hardee County,8,14,6,,,,0.060055,yes
+roadway,049,Hardee County,8,15,0,,,,0.032003,yes
+roadway,049,Hardee County,8,16,0,,,,0.038325,yes
+roadway,049,Hardee County,8,17,0,,,,0.043461,yes
+roadway,049,Hardee County,8,18,6,,,,0.071513,yes
+roadway,049,Hardee County,8,19,0,,,,0.043856,yes
+roadway,049,Hardee County,8,20,0,,,,0.042671,yes
+roadway,051,Hendry County,3,1,0,,,,0.052153,yes
+roadway,051,Hendry County,3,2,0,,,,0.055314,yes
+roadway,051,Hendry County,3,3,0,,,,0.032398,yes
+roadway,051,Hendry County,3,4,0,,,,0.042276,yes
+roadway,051,Hendry County,3,5,0,,,,0.037139,yes
+roadway,051,Hendry County,3,6,0,,,,0.046227,yes
+roadway,051,Hendry County,3,7,0,,,,0.049783,yes
+roadway,051,Hendry County,3,8,0,,,,0.035164,yes
+roadway,051,Hendry County,3,9,0,,,,0.050178,yes
+roadway,051,Hendry County,3,10,0,,,,0.054129,yes
+roadway,051,Hendry County,3,11,0,,,,0.031213,yes
+roadway,051,Hendry County,3,12,0,,,,0.086132,yes
+roadway,051,Hendry County,3,13,0,,,,0.037139,yes
+roadway,051,Hendry County,3,14,0,,,,0.060055,yes
+roadway,051,Hendry County,3,15,0,,,,0.032003,yes
+roadway,051,Hendry County,3,16,0,,,,0.038325,yes
+roadway,051,Hendry County,3,17,0,,,,0.043461,yes
+roadway,051,Hendry County,3,18,0,,,,0.071513,yes
+roadway,051,Hendry County,3,19,0,,,,0.043856,yes
+roadway,051,Hendry County,3,20,0,,,,0.042671,yes
+roadway,053,Hernando County,21,1,4,0.190476,0.076676,0.400006,0.052153,no
+roadway,053,Hernando County,21,2,2,0.095238,0.026519,0.289141,0.055314,no
+roadway,053,Hernando County,21,3,3,0.142857,0.049810,0.346361,0.032398,no
+roadway,053,Hernando County,21,4,2,0.095238,0.026519,0.289141,0.042276,no
+roadway,053,Hernando County,21,5,2,0.095238,0.026519,0.289141,0.037139,no
+roadway,053,Hernando County,21,6,3,0.142857,0.049810,0.346361,0.046227,no
+roadway,053,Hernando County,21,7,3,0.142857,0.049810,0.346361,0.049783,no
+roadway,053,Hernando County,21,8,0,0.000000,0.000000,0.154639,0.035164,no
+roadway,053,Hernando County,21,9,1,0.047619,0.008456,0.226694,0.050178,no
+roadway,053,Hernando County,21,10,4,0.190476,0.076676,0.400006,0.054129,no
+roadway,053,Hernando County,21,11,1,0.047619,0.008456,0.226694,0.031213,no
+roadway,053,Hernando County,21,12,0,0.000000,0.000000,0.154639,0.086132,no
+roadway,053,Hernando County,21,13,1,0.047619,0.008456,0.226694,0.037139,no
+roadway,053,Hernando County,21,14,5,0.238095,0.106280,0.450912,0.060055,no
+roadway,053,Hernando County,21,15,0,0.000000,0.000000,0.154639,0.032003,no
+roadway,053,Hernando County,21,16,0,0.000000,0.000000,0.154639,0.038325,no
+roadway,053,Hernando County,21,17,1,0.047619,0.008456,0.226694,0.043461,no
+roadway,053,Hernando County,21,18,6,0.285714,0.138139,0.499564,0.071513,no
+roadway,053,Hernando County,21,19,1,0.047619,0.008456,0.226694,0.043856,no
+roadway,053,Hernando County,21,20,3,0.142857,0.049810,0.346361,0.042671,no
+roadway,055,Highlands County,11,1,0,,,,0.052153,yes
+roadway,055,Highlands County,11,2,0,,,,0.055314,yes
+roadway,055,Highlands County,11,3,0,,,,0.032398,yes
+roadway,055,Highlands County,11,4,4,,,,0.042276,yes
+roadway,055,Highlands County,11,5,0,,,,0.037139,yes
+roadway,055,Highlands County,11,6,4,,,,0.046227,yes
+roadway,055,Highlands County,11,7,4,,,,0.049783,yes
+roadway,055,Highlands County,11,8,0,,,,0.035164,yes
+roadway,055,Highlands County,11,9,0,,,,0.050178,yes
+roadway,055,Highlands County,11,10,4,,,,0.054129,yes
+roadway,055,Highlands County,11,11,0,,,,0.031213,yes
+roadway,055,Highlands County,11,12,1,,,,0.086132,yes
+roadway,055,Highlands County,11,13,1,,,,0.037139,yes
+roadway,055,Highlands County,11,14,6,,,,0.060055,yes
+roadway,055,Highlands County,11,15,0,,,,0.032003,yes
+roadway,055,Highlands County,11,16,0,,,,0.038325,yes
+roadway,055,Highlands County,11,17,0,,,,0.043461,yes
+roadway,055,Highlands County,11,18,7,,,,0.071513,yes
+roadway,055,Highlands County,11,19,1,,,,0.043856,yes
+roadway,055,Highlands County,11,20,1,,,,0.042671,yes
+roadway,057,Hillsborough County,234,1,9,0.038462,0.020364,0.071468,0.052153,no
+roadway,057,Hillsborough County,234,2,12,0.051282,0.029576,0.087483,0.055314,no
+roadway,057,Hillsborough County,234,3,5,0.021368,0.009161,0.049036,0.032398,no
+roadway,057,Hillsborough County,234,4,8,0.034188,0.017424,0.066000,0.042276,no
+roadway,057,Hillsborough County,234,5,11,0.047009,0.026449,0.082201,0.037139,no
+roadway,057,Hillsborough County,234,6,8,0.034188,0.017424,0.066000,0.046227,no
+roadway,057,Hillsborough County,234,7,9,0.038462,0.020364,0.071468,0.049783,no
+roadway,057,Hillsborough County,234,8,4,0.017094,0.006667,0.043120,0.035164,no
+roadway,057,Hillsborough County,234,9,8,0.034188,0.017424,0.066000,0.050178,no
+roadway,057,Hillsborough County,234,10,9,0.038462,0.020364,0.071468,0.054129,no
+roadway,057,Hillsborough County,234,11,3,0.012821,0.004370,0.037009,0.031213,no
+roadway,057,Hillsborough County,234,12,24,0.102564,0.069895,0.148071,0.086132,no
+roadway,057,Hillsborough County,234,13,16,0.068376,0.042523,0.108172,0.037139,no
+roadway,057,Hillsborough County,234,14,13,0.055556,0.032751,0.092717,0.060055,no
+roadway,057,Hillsborough County,234,15,6,0.025641,0.011803,0.054802,0.032003,no
+roadway,057,Hillsborough County,234,16,16,0.068376,0.042523,0.108172,0.038325,no
+roadway,057,Hillsborough County,234,17,12,0.051282,0.029576,0.087483,0.043461,no
+roadway,057,Hillsborough County,234,18,17,0.072650,0.045850,0.113253,0.071513,no
+roadway,057,Hillsborough County,234,19,18,0.076923,0.049209,0.118304,0.043856,no
+roadway,057,Hillsborough County,234,20,14,0.059829,0.035970,0.097907,0.042671,no
+roadway,059,Holmes County,0,1,0,,,,0.052153,yes
+roadway,059,Holmes County,0,2,0,,,,0.055314,yes
+roadway,059,Holmes County,0,3,0,,,,0.032398,yes
+roadway,059,Holmes County,0,4,0,,,,0.042276,yes
+roadway,059,Holmes County,0,5,0,,,,0.037139,yes
+roadway,059,Holmes County,0,6,0,,,,0.046227,yes
+roadway,059,Holmes County,0,7,0,,,,0.049783,yes
+roadway,059,Holmes County,0,8,0,,,,0.035164,yes
+roadway,059,Holmes County,0,9,0,,,,0.050178,yes
+roadway,059,Holmes County,0,10,0,,,,0.054129,yes
+roadway,059,Holmes County,0,11,0,,,,0.031213,yes
+roadway,059,Holmes County,0,12,0,,,,0.086132,yes
+roadway,059,Holmes County,0,13,0,,,,0.037139,yes
+roadway,059,Holmes County,0,14,0,,,,0.060055,yes
+roadway,059,Holmes County,0,15,0,,,,0.032003,yes
+roadway,059,Holmes County,0,16,0,,,,0.038325,yes
+roadway,059,Holmes County,0,17,0,,,,0.043461,yes
+roadway,059,Holmes County,0,18,0,,,,0.071513,yes
+roadway,059,Holmes County,0,19,0,,,,0.043856,yes
+roadway,059,Holmes County,0,20,0,,,,0.042671,yes
+roadway,061,Indian River County,13,1,1,,,,0.052153,yes
+roadway,061,Indian River County,13,2,0,,,,0.055314,yes
+roadway,061,Indian River County,13,3,0,,,,0.032398,yes
+roadway,061,Indian River County,13,4,0,,,,0.042276,yes
+roadway,061,Indian River County,13,5,0,,,,0.037139,yes
+roadway,061,Indian River County,13,6,0,,,,0.046227,yes
+roadway,061,Indian River County,13,7,0,,,,0.049783,yes
+roadway,061,Indian River County,13,8,1,,,,0.035164,yes
+roadway,061,Indian River County,13,9,1,,,,0.050178,yes
+roadway,061,Indian River County,13,10,0,,,,0.054129,yes
+roadway,061,Indian River County,13,11,0,,,,0.031213,yes
+roadway,061,Indian River County,13,12,0,,,,0.086132,yes
+roadway,061,Indian River County,13,13,1,,,,0.037139,yes
+roadway,061,Indian River County,13,14,0,,,,0.060055,yes
+roadway,061,Indian River County,13,15,0,,,,0.032003,yes
+roadway,061,Indian River County,13,16,1,,,,0.038325,yes
+roadway,061,Indian River County,13,17,1,,,,0.043461,yes
+roadway,061,Indian River County,13,18,0,,,,0.071513,yes
+roadway,061,Indian River County,13,19,1,,,,0.043856,yes
+roadway,061,Indian River County,13,20,3,,,,0.042671,yes
+roadway,063,Jackson County,1,1,0,,,,0.052153,yes
+roadway,063,Jackson County,1,2,0,,,,0.055314,yes
+roadway,063,Jackson County,1,3,0,,,,0.032398,yes
+roadway,063,Jackson County,1,4,1,,,,0.042276,yes
+roadway,063,Jackson County,1,5,0,,,,0.037139,yes
+roadway,063,Jackson County,1,6,1,,,,0.046227,yes
+roadway,063,Jackson County,1,7,1,,,,0.049783,yes
+roadway,063,Jackson County,1,8,0,,,,0.035164,yes
+roadway,063,Jackson County,1,9,0,,,,0.050178,yes
+roadway,063,Jackson County,1,10,1,,,,0.054129,yes
+roadway,063,Jackson County,1,11,0,,,,0.031213,yes
+roadway,063,Jackson County,1,12,0,,,,0.086132,yes
+roadway,063,Jackson County,1,13,0,,,,0.037139,yes
+roadway,063,Jackson County,1,14,1,,,,0.060055,yes
+roadway,063,Jackson County,1,15,0,,,,0.032003,yes
+roadway,063,Jackson County,1,16,0,,,,0.038325,yes
+roadway,063,Jackson County,1,17,0,,,,0.043461,yes
+roadway,063,Jackson County,1,18,1,,,,0.071513,yes
+roadway,063,Jackson County,1,19,0,,,,0.043856,yes
+roadway,063,Jackson County,1,20,0,,,,0.042671,yes
+roadway,065,Jefferson County,0,1,0,,,,0.052153,yes
+roadway,065,Jefferson County,0,2,0,,,,0.055314,yes
+roadway,065,Jefferson County,0,3,0,,,,0.032398,yes
+roadway,065,Jefferson County,0,4,0,,,,0.042276,yes
+roadway,065,Jefferson County,0,5,0,,,,0.037139,yes
+roadway,065,Jefferson County,0,6,0,,,,0.046227,yes
+roadway,065,Jefferson County,0,7,0,,,,0.049783,yes
+roadway,065,Jefferson County,0,8,0,,,,0.035164,yes
+roadway,065,Jefferson County,0,9,0,,,,0.050178,yes
+roadway,065,Jefferson County,0,10,0,,,,0.054129,yes
+roadway,065,Jefferson County,0,11,0,,,,0.031213,yes
+roadway,065,Jefferson County,0,12,0,,,,0.086132,yes
+roadway,065,Jefferson County,0,13,0,,,,0.037139,yes
+roadway,065,Jefferson County,0,14,0,,,,0.060055,yes
+roadway,065,Jefferson County,0,15,0,,,,0.032003,yes
+roadway,065,Jefferson County,0,16,0,,,,0.038325,yes
+roadway,065,Jefferson County,0,17,0,,,,0.043461,yes
+roadway,065,Jefferson County,0,18,0,,,,0.071513,yes
+roadway,065,Jefferson County,0,19,0,,,,0.043856,yes
+roadway,065,Jefferson County,0,20,0,,,,0.042671,yes
+roadway,067,Lafayette County,0,1,0,,,,0.052153,yes
+roadway,067,Lafayette County,0,2,0,,,,0.055314,yes
+roadway,067,Lafayette County,0,3,0,,,,0.032398,yes
+roadway,067,Lafayette County,0,4,0,,,,0.042276,yes
+roadway,067,Lafayette County,0,5,0,,,,0.037139,yes
+roadway,067,Lafayette County,0,6,0,,,,0.046227,yes
+roadway,067,Lafayette County,0,7,0,,,,0.049783,yes
+roadway,067,Lafayette County,0,8,0,,,,0.035164,yes
+roadway,067,Lafayette County,0,9,0,,,,0.050178,yes
+roadway,067,Lafayette County,0,10,0,,,,0.054129,yes
+roadway,067,Lafayette County,0,11,0,,,,0.031213,yes
+roadway,067,Lafayette County,0,12,0,,,,0.086132,yes
+roadway,067,Lafayette County,0,13,0,,,,0.037139,yes
+roadway,067,Lafayette County,0,14,0,,,,0.060055,yes
+roadway,067,Lafayette County,0,15,0,,,,0.032003,yes
+roadway,067,Lafayette County,0,16,0,,,,0.038325,yes
+roadway,067,Lafayette County,0,17,0,,,,0.043461,yes
+roadway,067,Lafayette County,0,18,0,,,,0.071513,yes
+roadway,067,Lafayette County,0,19,0,,,,0.043856,yes
+roadway,067,Lafayette County,0,20,0,,,,0.042671,yes
+roadway,069,Lake County,34,1,0,0.000000,0.000000,0.101515,0.052153,no
+roadway,069,Lake County,34,2,4,0.117647,0.046714,0.266208,0.055314,no
+roadway,069,Lake County,34,3,0,0.000000,0.000000,0.101515,0.032398,no
+roadway,069,Lake County,34,4,3,0.088235,0.030466,0.229605,0.042276,no
+roadway,069,Lake County,34,5,4,0.117647,0.046714,0.266208,0.037139,no
+roadway,069,Lake County,34,6,3,0.088235,0.030466,0.229605,0.046227,no
+roadway,069,Lake County,34,7,5,0.147059,0.064494,0.301281,0.049783,no
+roadway,069,Lake County,34,8,0,0.000000,0.000000,0.101515,0.035164,no
+roadway,069,Lake County,34,9,3,0.088235,0.030466,0.229605,0.050178,no
+roadway,069,Lake County,34,10,5,0.147059,0.064494,0.301281,0.054129,no
+roadway,069,Lake County,34,11,3,0.088235,0.030466,0.229605,0.031213,no
+roadway,069,Lake County,34,12,2,0.058824,0.016283,0.190936,0.086132,no
+roadway,069,Lake County,34,13,0,0.000000,0.000000,0.101515,0.037139,no
+roadway,069,Lake County,34,14,3,0.088235,0.030466,0.229605,0.060055,no
+roadway,069,Lake County,34,15,0,0.000000,0.000000,0.101515,0.032003,no
+roadway,069,Lake County,34,16,1,0.029412,0.005211,0.149156,0.038325,no
+roadway,069,Lake County,34,17,4,0.117647,0.046714,0.266208,0.043461,no
+roadway,069,Lake County,34,18,5,0.147059,0.064494,0.301281,0.071513,no
+roadway,069,Lake County,34,19,1,0.029412,0.005211,0.149156,0.043856,no
+roadway,069,Lake County,34,20,5,0.147059,0.064494,0.301281,0.042671,no
+roadway,071,Lee County,106,1,4,0.037736,0.014771,0.093034,0.052153,no
+roadway,071,Lee County,106,2,9,0.084906,0.045312,0.153534,0.055314,no
+roadway,071,Lee County,106,3,3,0.028302,0.009671,0.079926,0.032398,no
+roadway,071,Lee County,106,4,2,0.018868,0.005190,0.066199,0.042276,no
+roadway,071,Lee County,106,5,7,0.066038,0.032354,0.130075,0.037139,no
+roadway,071,Lee County,106,6,3,0.028302,0.009671,0.079926,0.046227,no
+roadway,071,Lee County,106,7,2,0.018868,0.005190,0.066199,0.049783,no
+roadway,071,Lee County,106,8,1,0.009434,0.001667,0.051514,0.035164,no
+roadway,071,Lee County,106,9,6,0.056604,0.026198,0.118024,0.050178,no
+roadway,071,Lee County,106,10,3,0.028302,0.009671,0.079926,0.054129,no
+roadway,071,Lee County,106,11,6,0.056604,0.026198,0.118024,0.031213,no
+roadway,071,Lee County,106,12,4,0.037736,0.014771,0.093034,0.086132,no
+roadway,071,Lee County,106,13,4,0.037736,0.014771,0.093034,0.037139,no
+roadway,071,Lee County,106,14,3,0.028302,0.009671,0.079926,0.060055,no
+roadway,071,Lee County,106,15,2,0.018868,0.005190,0.066199,0.032003,no
+roadway,071,Lee County,106,16,4,0.037736,0.014771,0.093034,0.038325,no
+roadway,071,Lee County,106,17,2,0.018868,0.005190,0.066199,0.043461,no
+roadway,071,Lee County,106,18,5,0.047170,0.020314,0.105699,0.071513,no
+roadway,071,Lee County,106,19,5,0.047170,0.020314,0.105699,0.043856,no
+roadway,071,Lee County,106,20,7,0.066038,0.032354,0.130075,0.042671,no
+roadway,073,Leon County,46,1,4,0.086957,0.034336,0.203247,0.052153,no
+roadway,073,Leon County,46,2,3,0.065217,0.022428,0.175027,0.055314,no
+roadway,073,Leon County,46,3,3,0.065217,0.022428,0.175027,0.032398,no
+roadway,073,Leon County,46,4,2,0.043478,0.012005,0.145323,0.042276,no
+roadway,073,Leon County,46,5,1,0.021739,0.003848,0.113353,0.037139,no
+roadway,073,Leon County,46,6,2,0.043478,0.012005,0.145323,0.046227,no
+roadway,073,Leon County,46,7,2,0.043478,0.012005,0.145323,0.049783,no
+roadway,073,Leon County,46,8,0,0.000000,0.000000,0.077074,0.035164,no
+roadway,073,Leon County,46,9,1,0.021739,0.003848,0.113353,0.050178,no
+roadway,073,Leon County,46,10,2,0.043478,0.012005,0.145323,0.054129,no
+roadway,073,Leon County,46,11,1,0.021739,0.003848,0.113353,0.031213,no
+roadway,073,Leon County,46,12,4,0.086957,0.034336,0.203247,0.086132,no
+roadway,073,Leon County,46,13,2,0.043478,0.012005,0.145323,0.037139,no
+roadway,073,Leon County,46,14,2,0.043478,0.012005,0.145323,0.060055,no
+roadway,073,Leon County,46,15,2,0.043478,0.012005,0.145323,0.032003,no
+roadway,073,Leon County,46,16,0,0.000000,0.000000,0.077074,0.038325,no
+roadway,073,Leon County,46,17,2,0.043478,0.012005,0.145323,0.043461,no
+roadway,073,Leon County,46,18,2,0.043478,0.012005,0.145323,0.071513,no
+roadway,073,Leon County,46,19,2,0.043478,0.012005,0.145323,0.043856,no
+roadway,073,Leon County,46,20,0,0.000000,0.000000,0.077074,0.042671,no
+roadway,075,Levy County,1,1,0,,,,0.052153,yes
+roadway,075,Levy County,1,2,0,,,,0.055314,yes
+roadway,075,Levy County,1,3,0,,,,0.032398,yes
+roadway,075,Levy County,1,4,1,,,,0.042276,yes
+roadway,075,Levy County,1,5,0,,,,0.037139,yes
+roadway,075,Levy County,1,6,1,,,,0.046227,yes
+roadway,075,Levy County,1,7,1,,,,0.049783,yes
+roadway,075,Levy County,1,8,0,,,,0.035164,yes
+roadway,075,Levy County,1,9,0,,,,0.050178,yes
+roadway,075,Levy County,1,10,1,,,,0.054129,yes
+roadway,075,Levy County,1,11,0,,,,0.031213,yes
+roadway,075,Levy County,1,12,0,,,,0.086132,yes
+roadway,075,Levy County,1,13,0,,,,0.037139,yes
+roadway,075,Levy County,1,14,1,,,,0.060055,yes
+roadway,075,Levy County,1,15,0,,,,0.032003,yes
+roadway,075,Levy County,1,16,0,,,,0.038325,yes
+roadway,075,Levy County,1,17,0,,,,0.043461,yes
+roadway,075,Levy County,1,18,1,,,,0.071513,yes
+roadway,075,Levy County,1,19,0,,,,0.043856,yes
+roadway,075,Levy County,1,20,0,,,,0.042671,yes
+roadway,077,Liberty County,0,1,0,,,,0.052153,yes
+roadway,077,Liberty County,0,2,0,,,,0.055314,yes
+roadway,077,Liberty County,0,3,0,,,,0.032398,yes
+roadway,077,Liberty County,0,4,0,,,,0.042276,yes
+roadway,077,Liberty County,0,5,0,,,,0.037139,yes
+roadway,077,Liberty County,0,6,0,,,,0.046227,yes
+roadway,077,Liberty County,0,7,0,,,,0.049783,yes
+roadway,077,Liberty County,0,8,0,,,,0.035164,yes
+roadway,077,Liberty County,0,9,0,,,,0.050178,yes
+roadway,077,Liberty County,0,10,0,,,,0.054129,yes
+roadway,077,Liberty County,0,11,0,,,,0.031213,yes
+roadway,077,Liberty County,0,12,0,,,,0.086132,yes
+roadway,077,Liberty County,0,13,0,,,,0.037139,yes
+roadway,077,Liberty County,0,14,0,,,,0.060055,yes
+roadway,077,Liberty County,0,15,0,,,,0.032003,yes
+roadway,077,Liberty County,0,16,0,,,,0.038325,yes
+roadway,077,Liberty County,0,17,0,,,,0.043461,yes
+roadway,077,Liberty County,0,18,0,,,,0.071513,yes
+roadway,077,Liberty County,0,19,0,,,,0.043856,yes
+roadway,077,Liberty County,0,20,0,,,,0.042671,yes
+roadway,079,Madison County,0,1,0,,,,0.052153,yes
+roadway,079,Madison County,0,2,0,,,,0.055314,yes
+roadway,079,Madison County,0,3,0,,,,0.032398,yes
+roadway,079,Madison County,0,4,0,,,,0.042276,yes
+roadway,079,Madison County,0,5,0,,,,0.037139,yes
+roadway,079,Madison County,0,6,0,,,,0.046227,yes
+roadway,079,Madison County,0,7,0,,,,0.049783,yes
+roadway,079,Madison County,0,8,0,,,,0.035164,yes
+roadway,079,Madison County,0,9,0,,,,0.050178,yes
+roadway,079,Madison County,0,10,0,,,,0.054129,yes
+roadway,079,Madison County,0,11,0,,,,0.031213,yes
+roadway,079,Madison County,0,12,0,,,,0.086132,yes
+roadway,079,Madison County,0,13,0,,,,0.037139,yes
+roadway,079,Madison County,0,14,0,,,,0.060055,yes
+roadway,079,Madison County,0,15,0,,,,0.032003,yes
+roadway,079,Madison County,0,16,0,,,,0.038325,yes
+roadway,079,Madison County,0,17,0,,,,0.043461,yes
+roadway,079,Madison County,0,18,0,,,,0.071513,yes
+roadway,079,Madison County,0,19,0,,,,0.043856,yes
+roadway,079,Madison County,0,20,0,,,,0.042671,yes
+roadway,081,Manatee County,85,1,3,0.035294,0.012075,0.098700,0.052153,no
+roadway,081,Manatee County,85,2,3,0.035294,0.012075,0.098700,0.055314,no
+roadway,081,Manatee County,85,3,1,0.011765,0.002080,0.063672,0.032398,no
+roadway,081,Manatee County,85,4,5,0.058824,0.025385,0.130414,0.042276,no
+roadway,081,Manatee County,85,5,1,0.011765,0.002080,0.063672,0.037139,no
+roadway,081,Manatee County,85,6,5,0.058824,0.025385,0.130414,0.046227,no
+roadway,081,Manatee County,85,7,5,0.058824,0.025385,0.130414,0.049783,no
+roadway,081,Manatee County,85,8,0,0.000000,0.000000,0.043239,0.035164,no
+roadway,081,Manatee County,85,9,6,0.070588,0.032751,0.145561,0.050178,no
+roadway,081,Manatee County,85,10,5,0.058824,0.025385,0.130414,0.054129,no
+roadway,081,Manatee County,85,11,4,0.047059,0.018450,0.114837,0.031213,no
+roadway,081,Manatee County,85,12,5,0.058824,0.025385,0.130414,0.086132,no
+roadway,081,Manatee County,85,13,3,0.035294,0.012075,0.098700,0.037139,no
+roadway,081,Manatee County,85,14,6,0.070588,0.032751,0.145561,0.060055,no
+roadway,081,Manatee County,85,15,1,0.011765,0.002080,0.063672,0.032003,no
+roadway,081,Manatee County,85,16,1,0.011765,0.002080,0.063672,0.038325,no
+roadway,081,Manatee County,85,17,10,0.117647,0.065174,0.203186,0.043461,no
+roadway,081,Manatee County,85,18,7,0.082353,0.040464,0.160360,0.071513,no
+roadway,081,Manatee County,85,19,3,0.035294,0.012075,0.098700,0.043856,no
+roadway,081,Manatee County,85,20,4,0.047059,0.018450,0.114837,0.042671,no
+roadway,083,Marion County,65,1,3,0.046154,0.015820,0.127138,0.052153,no
+roadway,083,Marion County,65,2,3,0.046154,0.015820,0.127138,0.055314,no
+roadway,083,Marion County,65,3,5,0.076923,0.033304,0.167759,0.032398,no
+roadway,083,Marion County,65,4,6,0.092308,0.042995,0.187120,0.042276,no
+roadway,083,Marion County,65,5,3,0.046154,0.015820,0.127138,0.037139,no
+roadway,083,Marion County,65,6,7,0.107692,0.053154,0.206013,0.046227,no
+roadway,083,Marion County,65,7,9,0.138462,0.074591,0.242681,0.049783,no
+roadway,083,Marion County,65,8,0,0.000000,0.000000,0.055802,0.035164,no
+roadway,083,Marion County,65,9,2,0.030769,0.008479,0.105427,0.050178,no
+roadway,083,Marion County,65,10,10,0.153846,0.085771,0.260553,0.054129,no
+roadway,083,Marion County,65,11,2,0.030769,0.008479,0.105427,0.031213,no
+roadway,083,Marion County,65,12,6,0.092308,0.042995,0.187120,0.086132,no
+roadway,083,Marion County,65,13,6,0.092308,0.042995,0.187120,0.037139,no
+roadway,083,Marion County,65,14,8,0.123077,0.063705,0.224515,0.060055,no
+roadway,083,Marion County,65,15,2,0.030769,0.008479,0.105427,0.032003,no
+roadway,083,Marion County,65,16,1,0.015385,0.002721,0.082133,0.038325,no
+roadway,083,Marion County,65,17,4,0.061538,0.024189,0.147822,0.043461,no
+roadway,083,Marion County,65,18,9,0.138462,0.074591,0.242681,0.071513,no
+roadway,083,Marion County,65,19,8,0.123077,0.063705,0.224515,0.043856,no
+roadway,083,Marion County,65,20,9,0.138462,0.074591,0.242681,0.042671,no
+roadway,085,Martin County,7,1,0,,,,0.052153,yes
+roadway,085,Martin County,7,2,1,,,,0.055314,yes
+roadway,085,Martin County,7,3,0,,,,0.032398,yes
+roadway,085,Martin County,7,4,0,,,,0.042276,yes
+roadway,085,Martin County,7,5,1,,,,0.037139,yes
+roadway,085,Martin County,7,6,0,,,,0.046227,yes
+roadway,085,Martin County,7,7,0,,,,0.049783,yes
+roadway,085,Martin County,7,8,0,,,,0.035164,yes
+roadway,085,Martin County,7,9,0,,,,0.050178,yes
+roadway,085,Martin County,7,10,0,,,,0.054129,yes
+roadway,085,Martin County,7,11,0,,,,0.031213,yes
+roadway,085,Martin County,7,12,0,,,,0.086132,yes
+roadway,085,Martin County,7,13,0,,,,0.037139,yes
+roadway,085,Martin County,7,14,0,,,,0.060055,yes
+roadway,085,Martin County,7,15,0,,,,0.032003,yes
+roadway,085,Martin County,7,16,1,,,,0.038325,yes
+roadway,085,Martin County,7,17,1,,,,0.043461,yes
+roadway,085,Martin County,7,18,0,,,,0.071513,yes
+roadway,085,Martin County,7,19,0,,,,0.043856,yes
+roadway,085,Martin County,7,20,0,,,,0.042671,yes
+roadway,086,Miami-Dade County,384,1,20,0.052083,0.033966,0.079074,0.052153,no
+roadway,086,Miami-Dade County,384,2,33,0.085938,0.061845,0.118232,0.055314,no
+roadway,086,Miami-Dade County,384,3,13,0.033854,0.019889,0.057053,0.032398,no
+roadway,086,Miami-Dade County,384,4,0,0.000000,0.000000,0.009905,0.042276,no
+roadway,086,Miami-Dade County,384,5,23,0.059896,0.040240,0.088270,0.037139,no
+roadway,086,Miami-Dade County,384,6,0,0.000000,0.000000,0.009905,0.046227,no
+roadway,086,Miami-Dade County,384,7,0,0.000000,0.000000,0.009905,0.049783,no
+roadway,086,Miami-Dade County,384,8,23,0.059896,0.040240,0.088270,0.035164,no
+roadway,086,Miami-Dade County,384,9,42,0.109375,0.081942,0.144546,0.050178,no
+roadway,086,Miami-Dade County,384,10,0,0.000000,0.000000,0.009905,0.054129,no
+roadway,086,Miami-Dade County,384,11,16,0.041667,0.025808,0.066605,0.031213,no
+roadway,086,Miami-Dade County,384,12,15,0.039062,0.023813,0.063443,0.086132,no
+roadway,086,Miami-Dade County,384,13,3,0.007812,0.002660,0.022715,0.037139,no
+roadway,086,Miami-Dade County,384,14,2,0.005208,0.001429,0.018789,0.060055,no
+roadway,086,Miami-Dade County,384,15,11,0.028646,0.016069,0.050560,0.032003,no
+roadway,086,Miami-Dade County,384,16,8,0.020833,0.010594,0.040565,0.038325,no
+roadway,086,Miami-Dade County,384,17,12,0.031250,0.017965,0.053821,0.043461,no
+roadway,086,Miami-Dade County,384,18,2,0.005208,0.001429,0.018789,0.071513,no
+roadway,086,Miami-Dade County,384,19,3,0.007812,0.002660,0.022715,0.043856,no
+roadway,086,Miami-Dade County,384,20,6,0.015625,0.007180,0.033665,0.042671,no
+roadway,087,Monroe County,12,1,1,,,,0.052153,yes
+roadway,087,Monroe County,12,2,0,,,,0.055314,yes
+roadway,087,Monroe County,12,3,1,,,,0.032398,yes
+roadway,087,Monroe County,12,4,0,,,,0.042276,yes
+roadway,087,Monroe County,12,5,0,,,,0.037139,yes
+roadway,087,Monroe County,12,6,0,,,,0.046227,yes
+roadway,087,Monroe County,12,7,0,,,,0.049783,yes
+roadway,087,Monroe County,12,8,0,,,,0.035164,yes
+roadway,087,Monroe County,12,9,0,,,,0.050178,yes
+roadway,087,Monroe County,12,10,0,,,,0.054129,yes
+roadway,087,Monroe County,12,11,0,,,,0.031213,yes
+roadway,087,Monroe County,12,12,1,,,,0.086132,yes
+roadway,087,Monroe County,12,13,0,,,,0.037139,yes
+roadway,087,Monroe County,12,14,0,,,,0.060055,yes
+roadway,087,Monroe County,12,15,0,,,,0.032003,yes
+roadway,087,Monroe County,12,16,0,,,,0.038325,yes
+roadway,087,Monroe County,12,17,0,,,,0.043461,yes
+roadway,087,Monroe County,12,18,0,,,,0.071513,yes
+roadway,087,Monroe County,12,19,0,,,,0.043856,yes
+roadway,087,Monroe County,12,20,0,,,,0.042671,yes
+roadway,089,Nassau County,2,1,2,,,,0.052153,yes
+roadway,089,Nassau County,2,2,0,,,,0.055314,yes
+roadway,089,Nassau County,2,3,1,,,,0.032398,yes
+roadway,089,Nassau County,2,4,0,,,,0.042276,yes
+roadway,089,Nassau County,2,5,0,,,,0.037139,yes
+roadway,089,Nassau County,2,6,0,,,,0.046227,yes
+roadway,089,Nassau County,2,7,0,,,,0.049783,yes
+roadway,089,Nassau County,2,8,0,,,,0.035164,yes
+roadway,089,Nassau County,2,9,0,,,,0.050178,yes
+roadway,089,Nassau County,2,10,0,,,,0.054129,yes
+roadway,089,Nassau County,2,11,0,,,,0.031213,yes
+roadway,089,Nassau County,2,12,0,,,,0.086132,yes
+roadway,089,Nassau County,2,13,0,,,,0.037139,yes
+roadway,089,Nassau County,2,14,1,,,,0.060055,yes
+roadway,089,Nassau County,2,15,0,,,,0.032003,yes
+roadway,089,Nassau County,2,16,0,,,,0.038325,yes
+roadway,089,Nassau County,2,17,1,,,,0.043461,yes
+roadway,089,Nassau County,2,18,1,,,,0.071513,yes
+roadway,089,Nassau County,2,19,0,,,,0.043856,yes
+roadway,089,Nassau County,2,20,0,,,,0.042671,yes
+roadway,091,Okaloosa County,28,1,1,0.035714,0.006333,0.177122,0.052153,no
+roadway,091,Okaloosa County,28,2,4,0.142857,0.056990,0.314898,0.055314,no
+roadway,091,Okaloosa County,28,3,1,0.035714,0.006333,0.177122,0.032398,no
+roadway,091,Okaloosa County,28,4,6,0.214286,0.102125,0.395386,0.042276,no
+roadway,091,Okaloosa County,28,5,3,0.107143,0.037118,0.271959,0.037139,no
+roadway,091,Okaloosa County,28,6,6,0.214286,0.102125,0.395386,0.046227,no
+roadway,091,Okaloosa County,28,7,6,0.214286,0.102125,0.395386,0.049783,no
+roadway,091,Okaloosa County,28,8,0,0.000000,0.000000,0.120643,0.035164,no
+roadway,091,Okaloosa County,28,9,1,0.035714,0.006333,0.177122,0.050178,no
+roadway,091,Okaloosa County,28,10,6,0.214286,0.102125,0.395386,0.054129,no
+roadway,091,Okaloosa County,28,11,1,0.035714,0.006333,0.177122,0.031213,no
+roadway,091,Okaloosa County,28,12,2,0.071429,0.019812,0.226454,0.086132,no
+roadway,091,Okaloosa County,28,13,0,0.000000,0.000000,0.120643,0.037139,no
+roadway,091,Okaloosa County,28,14,6,0.214286,0.102125,0.395386,0.060055,no
+roadway,091,Okaloosa County,28,15,1,0.035714,0.006333,0.177122,0.032003,no
+roadway,091,Okaloosa County,28,16,1,0.035714,0.006333,0.177122,0.038325,no
+roadway,091,Okaloosa County,28,17,0,0.000000,0.000000,0.120643,0.043461,no
+roadway,091,Okaloosa County,28,18,6,0.214286,0.102125,0.395386,0.071513,no
+roadway,091,Okaloosa County,28,19,0,0.000000,0.000000,0.120643,0.043856,no
+roadway,091,Okaloosa County,28,20,0,0.000000,0.000000,0.120643,0.042671,no
+roadway,093,Okeechobee County,4,1,0,,,,0.052153,yes
+roadway,093,Okeechobee County,4,2,1,,,,0.055314,yes
+roadway,093,Okeechobee County,4,3,0,,,,0.032398,yes
+roadway,093,Okeechobee County,4,4,0,,,,0.042276,yes
+roadway,093,Okeechobee County,4,5,0,,,,0.037139,yes
+roadway,093,Okeechobee County,4,6,0,,,,0.046227,yes
+roadway,093,Okeechobee County,4,7,0,,,,0.049783,yes
+roadway,093,Okeechobee County,4,8,0,,,,0.035164,yes
+roadway,093,Okeechobee County,4,9,1,,,,0.050178,yes
+roadway,093,Okeechobee County,4,10,0,,,,0.054129,yes
+roadway,093,Okeechobee County,4,11,0,,,,0.031213,yes
+roadway,093,Okeechobee County,4,12,0,,,,0.086132,yes
+roadway,093,Okeechobee County,4,13,0,,,,0.037139,yes
+roadway,093,Okeechobee County,4,14,0,,,,0.060055,yes
+roadway,093,Okeechobee County,4,15,0,,,,0.032003,yes
+roadway,093,Okeechobee County,4,16,0,,,,0.038325,yes
+roadway,093,Okeechobee County,4,17,0,,,,0.043461,yes
+roadway,093,Okeechobee County,4,18,0,,,,0.071513,yes
+roadway,093,Okeechobee County,4,19,0,,,,0.043856,yes
+roadway,093,Okeechobee County,4,20,0,,,,0.042671,yes
+roadway,095,Orange County,226,1,5,0.022124,0.009486,0.050736,0.052153,no
+roadway,095,Orange County,226,2,11,0.048673,0.027392,0.085039,0.055314,no
+roadway,095,Orange County,226,3,3,0.013274,0.004525,0.038294,0.032398,no
+roadway,095,Orange County,226,4,1,0.004425,0.000782,0.024634,0.042276,no
+roadway,095,Orange County,226,5,7,0.030973,0.015083,0.062542,0.037139,no
+roadway,095,Orange County,226,6,3,0.013274,0.004525,0.038294,0.046227,no
+roadway,095,Orange County,226,7,3,0.013274,0.004525,0.038294,0.049783,no
+roadway,095,Orange County,226,8,6,0.026549,0.012223,0.056700,0.035164,no
+roadway,095,Orange County,226,9,8,0.035398,0.018044,0.068283,0.050178,no
+roadway,095,Orange County,226,10,5,0.022124,0.009486,0.050736,0.054129,no
+roadway,095,Orange County,226,11,7,0.030973,0.015083,0.062542,0.031213,no
+roadway,095,Orange County,226,12,34,0.150442,0.109699,0.202871,0.086132,no
+roadway,095,Orange County,226,13,6,0.026549,0.012223,0.056700,0.037139,no
+roadway,095,Orange County,226,14,2,0.008850,0.002430,0.031687,0.060055,no
+roadway,095,Orange County,226,15,4,0.017699,0.006904,0.044616,0.032003,no
+roadway,095,Orange County,226,16,14,0.061947,0.037256,0.101281,0.038325,no
+roadway,095,Orange County,226,17,9,0.039823,0.021090,0.073938,0.043461,no
+roadway,095,Orange County,226,18,4,0.017699,0.006904,0.044616,0.071513,no
+roadway,095,Orange County,226,19,8,0.035398,0.018044,0.068283,0.043856,no
+roadway,095,Orange County,226,20,7,0.030973,0.015083,0.062542,0.042671,no
+roadway,097,Osceola County,46,1,0,0.000000,0.000000,0.077074,0.052153,no
+roadway,097,Osceola County,46,2,1,0.021739,0.003848,0.113353,0.055314,no
+roadway,097,Osceola County,46,3,1,0.021739,0.003848,0.113353,0.032398,no
+roadway,097,Osceola County,46,4,2,0.043478,0.012005,0.145323,0.042276,no
+roadway,097,Osceola County,46,5,0,0.000000,0.000000,0.077074,0.037139,no
+roadway,097,Osceola County,46,6,2,0.043478,0.012005,0.145323,0.046227,no
+roadway,097,Osceola County,46,7,2,0.043478,0.012005,0.145323,0.049783,no
+roadway,097,Osceola County,46,8,0,0.000000,0.000000,0.077074,0.035164,no
+roadway,097,Osceola County,46,9,0,0.000000,0.000000,0.077074,0.050178,no
+roadway,097,Osceola County,46,10,2,0.043478,0.012005,0.145323,0.054129,no
+roadway,097,Osceola County,46,11,0,0.000000,0.000000,0.077074,0.031213,no
+roadway,097,Osceola County,46,12,8,0.173913,0.090858,0.307234,0.086132,no
+roadway,097,Osceola County,46,13,5,0.108696,0.047331,0.230378,0.037139,no
+roadway,097,Osceola County,46,14,3,0.065217,0.022428,0.175027,0.060055,no
+roadway,097,Osceola County,46,15,2,0.043478,0.012005,0.145323,0.032003,no
+roadway,097,Osceola County,46,16,5,0.108696,0.047331,0.230378,0.038325,no
+roadway,097,Osceola County,46,17,1,0.021739,0.003848,0.113353,0.043461,no
+roadway,097,Osceola County,46,18,3,0.065217,0.022428,0.175027,0.071513,no
+roadway,097,Osceola County,46,19,5,0.108696,0.047331,0.230378,0.043856,no
+roadway,097,Osceola County,46,20,2,0.043478,0.012005,0.145323,0.042671,no
+roadway,099,Palm Beach County,222,1,14,0.063063,0.037933,0.103057,0.052153,no
+roadway,099,Palm Beach County,222,2,11,0.049550,0.027890,0.086533,0.055314,no
+roadway,099,Palm Beach County,222,3,8,0.036036,0.018371,0.069485,0.032398,no
+roadway,099,Palm Beach County,222,4,7,0.031532,0.015356,0.063644,0.042276,no
+roadway,099,Palm Beach County,222,5,5,0.022523,0.009658,0.051631,0.037139,no
+roadway,099,Palm Beach County,222,6,7,0.031532,0.015356,0.063644,0.046227,no
+roadway,099,Palm Beach County,222,7,7,0.031532,0.015356,0.063644,0.049783,no
+roadway,099,Palm Beach County,222,8,17,0.076577,0.048358,0.119200,0.035164,no
+roadway,099,Palm Beach County,222,9,13,0.058559,0.034538,0.097597,0.050178,no
+roadway,099,Palm Beach County,222,10,7,0.031532,0.015356,0.063644,0.054129,no
+roadway,099,Palm Beach County,222,11,8,0.036036,0.018371,0.069485,0.031213,no
+roadway,099,Palm Beach County,222,12,17,0.076577,0.048358,0.119200,0.086132,no
+roadway,099,Palm Beach County,222,13,3,0.013514,0.004606,0.038971,0.037139,no
+roadway,099,Palm Beach County,222,14,8,0.036036,0.018371,0.069485,0.060055,no
+roadway,099,Palm Beach County,222,15,6,0.027027,0.012444,0.057700,0.032003,no
+roadway,099,Palm Beach County,222,16,7,0.031532,0.015356,0.063644,0.038325,no
+roadway,099,Palm Beach County,222,17,15,0.067568,0.041371,0.108475,0.043461,no
+roadway,099,Palm Beach County,222,18,8,0.036036,0.018371,0.069485,0.071513,no
+roadway,099,Palm Beach County,222,19,3,0.013514,0.004606,0.038971,0.043856,no
+roadway,099,Palm Beach County,222,20,8,0.036036,0.018371,0.069485,0.042671,no
+roadway,101,Pasco County,110,1,3,0.027273,0.009318,0.077131,0.052153,no
+roadway,101,Pasco County,110,2,4,0.036364,0.014230,0.089787,0.055314,no
+roadway,101,Pasco County,110,3,1,0.009091,0.001607,0.049706,0.032398,no
+roadway,101,Pasco County,110,4,6,0.054545,0.025236,0.113918,0.042276,no
+roadway,101,Pasco County,110,5,2,0.018182,0.005000,0.063880,0.037139,no
+roadway,101,Pasco County,110,6,6,0.054545,0.025236,0.113918,0.046227,no
+roadway,101,Pasco County,110,7,7,0.063636,0.031165,0.125557,0.049783,no
+roadway,101,Pasco County,110,8,0,0.000000,0.000000,0.033744,0.035164,no
+roadway,101,Pasco County,110,9,2,0.018182,0.005000,0.063880,0.050178,no
+roadway,101,Pasco County,110,10,8,0.072727,0.037310,0.136980,0.054129,no
+roadway,101,Pasco County,110,11,2,0.018182,0.005000,0.063880,0.031213,no
+roadway,101,Pasco County,110,12,17,0.154545,0.098787,0.233618,0.086132,no
+roadway,101,Pasco County,110,13,4,0.036364,0.014230,0.089787,0.037139,no
+roadway,101,Pasco County,110,14,10,0.090909,0.050130,0.159297,0.060055,no
+roadway,101,Pasco County,110,15,6,0.054545,0.025236,0.113918,0.032003,no
+roadway,101,Pasco County,110,16,15,0.136364,0.084412,0.212857,0.038325,no
+roadway,101,Pasco County,110,17,3,0.027273,0.009318,0.077131,0.043461,no
+roadway,101,Pasco County,110,18,12,0.109091,0.063515,0.181049,0.071513,no
+roadway,101,Pasco County,110,19,6,0.054545,0.025236,0.113918,0.043856,no
+roadway,101,Pasco County,110,20,4,0.036364,0.014230,0.089787,0.042671,no
+roadway,103,Pinellas County,184,1,8,0.043478,0.022193,0.083436,0.052153,no
+roadway,103,Pinellas County,184,2,10,0.054348,0.029785,0.097138,0.055314,no
+roadway,103,Pinellas County,184,3,2,0.010870,0.002986,0.038759,0.032398,no
+roadway,103,Pinellas County,184,4,1,0.005435,0.000960,0.030138,0.042276,no
+roadway,103,Pinellas County,184,5,5,0.027174,0.011662,0.062025,0.037139,no
+roadway,103,Pinellas County,184,6,1,0.005435,0.000960,0.030138,0.046227,no
+roadway,103,Pinellas County,184,7,1,0.005435,0.000960,0.030138,0.049783,no
+roadway,103,Pinellas County,184,8,7,0.038043,0.018548,0.076433,0.035164,no
+roadway,103,Pinellas County,184,9,10,0.054348,0.029785,0.097138,0.050178,no
+roadway,103,Pinellas County,184,10,1,0.005435,0.000960,0.030138,0.054129,no
+roadway,103,Pinellas County,184,11,5,0.027174,0.011662,0.062025,0.031213,no
+roadway,103,Pinellas County,184,12,19,0.103261,0.067108,0.155641,0.086132,no
+roadway,103,Pinellas County,184,13,6,0.032609,0.015029,0.069305,0.037139,no
+roadway,103,Pinellas County,184,14,11,0.059783,0.033706,0.103864,0.060055,no
+roadway,103,Pinellas County,184,15,7,0.038043,0.018548,0.076433,0.032003,no
+roadway,103,Pinellas County,184,16,5,0.027174,0.011662,0.062025,0.038325,no
+roadway,103,Pinellas County,184,17,8,0.043478,0.022193,0.083436,0.043461,no
+roadway,103,Pinellas County,184,18,15,0.081522,0.050024,0.130136,0.071513,no
+roadway,103,Pinellas County,184,19,7,0.038043,0.018548,0.076433,0.043856,no
+roadway,103,Pinellas County,184,20,2,0.010870,0.002986,0.038759,0.042671,no
+roadway,105,Polk County,98,1,4,0.040816,0.015985,0.100288,0.052153,no
+roadway,105,Polk County,98,2,5,0.051020,0.021987,0.113925,0.055314,no
+roadway,105,Polk County,98,3,2,0.020408,0.005615,0.071382,0.032398,no
+roadway,105,Polk County,98,4,19,0.193878,0.127781,0.283068,0.042276,no
+roadway,105,Polk County,98,5,3,0.030612,0.010465,0.086170,0.037139,no
+roadway,105,Polk County,98,6,20,0.204082,0.136177,0.294310,0.046227,no
+roadway,105,Polk County,98,7,24,0.244898,0.170450,0.338591,0.049783,no
+roadway,105,Polk County,98,8,0,0.000000,0.000000,0.037720,0.035164,no
+roadway,105,Polk County,98,9,2,0.020408,0.005615,0.071382,0.050178,no
+roadway,105,Polk County,98,10,25,0.255102,0.179175,0.349505,0.054129,no
+roadway,105,Polk County,98,11,3,0.030612,0.010465,0.086170,0.031213,no
+roadway,105,Polk County,98,12,6,0.061224,0.028359,0.127191,0.086132,no
+roadway,105,Polk County,98,13,5,0.051020,0.021987,0.113925,0.037139,no
+roadway,105,Polk County,98,14,24,0.244898,0.170450,0.338591,0.060055,no
+roadway,105,Polk County,98,15,2,0.020408,0.005615,0.071382,0.032003,no
+roadway,105,Polk County,98,16,2,0.020408,0.005615,0.071382,0.038325,no
+roadway,105,Polk County,98,17,3,0.030612,0.010465,0.086170,0.043461,no
+roadway,105,Polk County,98,18,27,0.275510,0.196796,0.371160,0.071513,no
+roadway,105,Polk County,98,19,6,0.061224,0.028359,0.127191,0.043856,no
+roadway,105,Polk County,98,20,8,0.081633,0.041944,0.152883,0.042671,no
+roadway,107,Putnam County,8,1,1,,,,0.052153,yes
+roadway,107,Putnam County,8,2,1,,,,0.055314,yes
+roadway,107,Putnam County,8,3,0,,,,0.032398,yes
+roadway,107,Putnam County,8,4,1,,,,0.042276,yes
+roadway,107,Putnam County,8,5,1,,,,0.037139,yes
+roadway,107,Putnam County,8,6,1,,,,0.046227,yes
+roadway,107,Putnam County,8,7,1,,,,0.049783,yes
+roadway,107,Putnam County,8,8,0,,,,0.035164,yes
+roadway,107,Putnam County,8,9,0,,,,0.050178,yes
+roadway,107,Putnam County,8,10,1,,,,0.054129,yes
+roadway,107,Putnam County,8,11,0,,,,0.031213,yes
+roadway,107,Putnam County,8,12,0,,,,0.086132,yes
+roadway,107,Putnam County,8,13,0,,,,0.037139,yes
+roadway,107,Putnam County,8,14,1,,,,0.060055,yes
+roadway,107,Putnam County,8,15,0,,,,0.032003,yes
+roadway,107,Putnam County,8,16,0,,,,0.038325,yes
+roadway,107,Putnam County,8,17,1,,,,0.043461,yes
+roadway,107,Putnam County,8,18,1,,,,0.071513,yes
+roadway,107,Putnam County,8,19,1,,,,0.043856,yes
+roadway,107,Putnam County,8,20,1,,,,0.042671,yes
+roadway,113,Santa Rosa County,10,1,0,,,,0.052153,yes
+roadway,113,Santa Rosa County,10,2,0,,,,0.055314,yes
+roadway,113,Santa Rosa County,10,3,0,,,,0.032398,yes
+roadway,113,Santa Rosa County,10,4,0,,,,0.042276,yes
+roadway,113,Santa Rosa County,10,5,0,,,,0.037139,yes
+roadway,113,Santa Rosa County,10,6,0,,,,0.046227,yes
+roadway,113,Santa Rosa County,10,7,3,,,,0.049783,yes
+roadway,113,Santa Rosa County,10,8,0,,,,0.035164,yes
+roadway,113,Santa Rosa County,10,9,0,,,,0.050178,yes
+roadway,113,Santa Rosa County,10,10,3,,,,0.054129,yes
+roadway,113,Santa Rosa County,10,11,0,,,,0.031213,yes
+roadway,113,Santa Rosa County,10,12,1,,,,0.086132,yes
+roadway,113,Santa Rosa County,10,13,2,,,,0.037139,yes
+roadway,113,Santa Rosa County,10,14,0,,,,0.060055,yes
+roadway,113,Santa Rosa County,10,15,1,,,,0.032003,yes
+roadway,113,Santa Rosa County,10,16,0,,,,0.038325,yes
+roadway,113,Santa Rosa County,10,17,0,,,,0.043461,yes
+roadway,113,Santa Rosa County,10,18,0,,,,0.071513,yes
+roadway,113,Santa Rosa County,10,19,2,,,,0.043856,yes
+roadway,113,Santa Rosa County,10,20,1,,,,0.042671,yes
+roadway,115,Sarasota County,55,1,8,0.145455,0.075593,0.261609,0.052153,no
+roadway,115,Sarasota County,55,2,5,0.090909,0.039458,0.195775,0.055314,no
+roadway,115,Sarasota County,55,3,2,0.036364,0.010030,0.123235,0.032398,no
+roadway,115,Sarasota County,55,4,2,0.036364,0.010030,0.123235,0.042276,no
+roadway,115,Sarasota County,55,5,3,0.054545,0.018723,0.148531,0.037139,no
+roadway,115,Sarasota County,55,6,2,0.036364,0.010030,0.123235,0.046227,no
+roadway,115,Sarasota County,55,7,2,0.036364,0.010030,0.123235,0.049783,no
+roadway,115,Sarasota County,55,8,0,0.000000,0.000000,0.065285,0.035164,no
+roadway,115,Sarasota County,55,9,8,0.145455,0.075593,0.261609,0.050178,no
+roadway,115,Sarasota County,55,10,2,0.036364,0.010030,0.123235,0.054129,no
+roadway,115,Sarasota County,55,11,7,0.127273,0.063042,0.240170,0.031213,no
+roadway,115,Sarasota County,55,12,10,0.181818,0.101877,0.303305,0.086132,no
+roadway,115,Sarasota County,55,13,2,0.036364,0.010030,0.123235,0.037139,no
+roadway,115,Sarasota County,55,14,2,0.036364,0.010030,0.123235,0.060055,no
+roadway,115,Sarasota County,55,15,3,0.054545,0.018723,0.148531,0.032003,no
+roadway,115,Sarasota County,55,16,1,0.018182,0.003217,0.096058,0.038325,no
+roadway,115,Sarasota County,55,17,1,0.018182,0.003217,0.096058,0.043461,no
+roadway,115,Sarasota County,55,18,3,0.054545,0.018723,0.148531,0.071513,no
+roadway,115,Sarasota County,55,19,2,0.036364,0.010030,0.123235,0.043856,no
+roadway,115,Sarasota County,55,20,0,0.000000,0.000000,0.065285,0.042671,no
+roadway,117,Seminole County,49,1,4,0.081633,0.032203,0.191891,0.052153,no
+roadway,117,Seminole County,49,2,6,0.122449,0.057348,0.242444,0.055314,no
+roadway,117,Seminole County,49,3,3,0.061224,0.021040,0.165205,0.032398,no
+roadway,117,Seminole County,49,4,0,0.000000,0.000000,0.072698,0.042276,no
+roadway,117,Seminole County,49,5,4,0.081633,0.032203,0.191891,0.037139,no
+roadway,117,Seminole County,49,6,0,0.000000,0.000000,0.072698,0.046227,no
+roadway,117,Seminole County,49,7,0,0.000000,0.000000,0.072698,0.049783,no
+roadway,117,Seminole County,49,8,0,0.000000,0.000000,0.072698,0.035164,no
+roadway,117,Seminole County,49,9,3,0.061224,0.021040,0.165205,0.050178,no
+roadway,117,Seminole County,49,10,0,0.000000,0.000000,0.072698,0.054129,no
+roadway,117,Seminole County,49,11,2,0.040816,0.011266,0.137130,0.031213,no
+roadway,117,Seminole County,49,12,7,0.142857,0.070964,0.266677,0.086132,no
+roadway,117,Seminole County,49,13,2,0.040816,0.011266,0.137130,0.037139,no
+roadway,117,Seminole County,49,14,0,0.000000,0.000000,0.072698,0.060055,no
+roadway,117,Seminole County,49,15,1,0.020408,0.003612,0.106935,0.032003,no
+roadway,117,Seminole County,49,16,2,0.040816,0.011266,0.137130,0.038325,no
+roadway,117,Seminole County,49,17,2,0.040816,0.011266,0.137130,0.043461,no
+roadway,117,Seminole County,49,18,0,0.000000,0.000000,0.072698,0.071513,no
+roadway,117,Seminole County,49,19,2,0.040816,0.011266,0.137130,0.043856,no
+roadway,117,Seminole County,49,20,1,0.020408,0.003612,0.106935,0.042671,no
+roadway,109,St. Johns County,25,1,2,0.080000,0.022220,0.249661,0.052153,no
+roadway,109,St. Johns County,25,2,3,0.120000,0.041668,0.299558,0.055314,no
+roadway,109,St. Johns County,25,3,0,0.000000,0.000000,0.133192,0.032398,no
+roadway,109,St. Johns County,25,4,0,0.000000,0.000000,0.133192,0.042276,no
+roadway,109,St. Johns County,25,5,2,0.080000,0.022220,0.249661,0.037139,no
+roadway,109,St. Johns County,25,6,1,0.040000,0.007096,0.195441,0.046227,no
+roadway,109,St. Johns County,25,7,1,0.040000,0.007096,0.195441,0.049783,no
+roadway,109,St. Johns County,25,8,0,0.000000,0.000000,0.133192,0.035164,no
+roadway,109,St. Johns County,25,9,3,0.120000,0.041668,0.299558,0.050178,no
+roadway,109,St. Johns County,25,10,2,0.080000,0.022220,0.249661,0.054129,no
+roadway,109,St. Johns County,25,11,2,0.080000,0.022220,0.249661,0.031213,no
+roadway,109,St. Johns County,25,12,1,0.040000,0.007096,0.195441,0.086132,no
+roadway,109,St. Johns County,25,13,2,0.080000,0.022220,0.249661,0.037139,no
+roadway,109,St. Johns County,25,14,1,0.040000,0.007096,0.195441,0.060055,no
+roadway,109,St. Johns County,25,15,0,0.000000,0.000000,0.133192,0.032003,no
+roadway,109,St. Johns County,25,16,1,0.040000,0.007096,0.195441,0.038325,no
+roadway,109,St. Johns County,25,17,1,0.040000,0.007096,0.195441,0.043461,no
+roadway,109,St. Johns County,25,18,2,0.080000,0.022220,0.249661,0.071513,no
+roadway,109,St. Johns County,25,19,2,0.080000,0.022220,0.249661,0.043856,no
+roadway,109,St. Johns County,25,20,1,0.040000,0.007096,0.195441,0.042671,no
+roadway,111,St. Lucie County,37,1,2,0.054054,0.014951,0.177047,0.052153,no
+roadway,111,St. Lucie County,37,2,1,0.027027,0.004787,0.138241,0.055314,no
+roadway,111,St. Lucie County,37,3,1,0.027027,0.004787,0.138241,0.032398,no
+roadway,111,St. Lucie County,37,4,2,0.054054,0.014951,0.177047,0.042276,no
+roadway,111,St. Lucie County,37,5,1,0.027027,0.004787,0.138241,0.037139,no
+roadway,111,St. Lucie County,37,6,3,0.081081,0.027961,0.213007,0.046227,no
+roadway,111,St. Lucie County,37,7,2,0.054054,0.014951,0.177047,0.049783,no
+roadway,111,St. Lucie County,37,8,1,0.027027,0.004787,0.138241,0.035164,no
+roadway,111,St. Lucie County,37,9,2,0.054054,0.014951,0.177047,0.050178,no
+roadway,111,St. Lucie County,37,10,3,0.081081,0.027961,0.213007,0.054129,no
+roadway,111,St. Lucie County,37,11,2,0.054054,0.014951,0.177047,0.031213,no
+roadway,111,St. Lucie County,37,12,2,0.054054,0.014951,0.177047,0.086132,no
+roadway,111,St. Lucie County,37,13,3,0.081081,0.027961,0.213007,0.037139,no
+roadway,111,St. Lucie County,37,14,2,0.054054,0.014951,0.177047,0.060055,no
+roadway,111,St. Lucie County,37,15,0,0.000000,0.000000,0.094058,0.032003,no
+roadway,111,St. Lucie County,37,16,3,0.081081,0.027961,0.213007,0.038325,no
+roadway,111,St. Lucie County,37,17,1,0.027027,0.004787,0.138241,0.043461,no
+roadway,111,St. Lucie County,37,18,3,0.081081,0.027961,0.213007,0.071513,no
+roadway,111,St. Lucie County,37,19,3,0.081081,0.027961,0.213007,0.043856,no
+roadway,111,St. Lucie County,37,20,1,0.027027,0.004787,0.138241,0.042671,no
+roadway,119,Sumter County,7,1,0,,,,0.052153,yes
+roadway,119,Sumter County,7,2,1,,,,0.055314,yes
+roadway,119,Sumter County,7,3,0,,,,0.032398,yes
+roadway,119,Sumter County,7,4,1,,,,0.042276,yes
+roadway,119,Sumter County,7,5,0,,,,0.037139,yes
+roadway,119,Sumter County,7,6,2,,,,0.046227,yes
+roadway,119,Sumter County,7,7,1,,,,0.049783,yes
+roadway,119,Sumter County,7,8,0,,,,0.035164,yes
+roadway,119,Sumter County,7,9,1,,,,0.050178,yes
+roadway,119,Sumter County,7,10,2,,,,0.054129,yes
+roadway,119,Sumter County,7,11,1,,,,0.031213,yes
+roadway,119,Sumter County,7,12,0,,,,0.086132,yes
+roadway,119,Sumter County,7,13,0,,,,0.037139,yes
+roadway,119,Sumter County,7,14,2,,,,0.060055,yes
+roadway,119,Sumter County,7,15,0,,,,0.032003,yes
+roadway,119,Sumter County,7,16,0,,,,0.038325,yes
+roadway,119,Sumter County,7,17,0,,,,0.043461,yes
+roadway,119,Sumter County,7,18,3,,,,0.071513,yes
+roadway,119,Sumter County,7,19,0,,,,0.043856,yes
+roadway,119,Sumter County,7,20,0,,,,0.042671,yes
+roadway,121,Suwannee County,2,1,0,,,,0.052153,yes
+roadway,121,Suwannee County,2,2,0,,,,0.055314,yes
+roadway,121,Suwannee County,2,3,0,,,,0.032398,yes
+roadway,121,Suwannee County,2,4,0,,,,0.042276,yes
+roadway,121,Suwannee County,2,5,0,,,,0.037139,yes
+roadway,121,Suwannee County,2,6,0,,,,0.046227,yes
+roadway,121,Suwannee County,2,7,0,,,,0.049783,yes
+roadway,121,Suwannee County,2,8,0,,,,0.035164,yes
+roadway,121,Suwannee County,2,9,0,,,,0.050178,yes
+roadway,121,Suwannee County,2,10,0,,,,0.054129,yes
+roadway,121,Suwannee County,2,11,0,,,,0.031213,yes
+roadway,121,Suwannee County,2,12,0,,,,0.086132,yes
+roadway,121,Suwannee County,2,13,0,,,,0.037139,yes
+roadway,121,Suwannee County,2,14,0,,,,0.060055,yes
+roadway,121,Suwannee County,2,15,0,,,,0.032003,yes
+roadway,121,Suwannee County,2,16,0,,,,0.038325,yes
+roadway,121,Suwannee County,2,17,0,,,,0.043461,yes
+roadway,121,Suwannee County,2,18,0,,,,0.071513,yes
+roadway,121,Suwannee County,2,19,0,,,,0.043856,yes
+roadway,121,Suwannee County,2,20,1,,,,0.042671,yes
+roadway,123,Taylor County,1,1,0,,,,0.052153,yes
+roadway,123,Taylor County,1,2,0,,,,0.055314,yes
+roadway,123,Taylor County,1,3,0,,,,0.032398,yes
+roadway,123,Taylor County,1,4,0,,,,0.042276,yes
+roadway,123,Taylor County,1,5,0,,,,0.037139,yes
+roadway,123,Taylor County,1,6,0,,,,0.046227,yes
+roadway,123,Taylor County,1,7,0,,,,0.049783,yes
+roadway,123,Taylor County,1,8,0,,,,0.035164,yes
+roadway,123,Taylor County,1,9,0,,,,0.050178,yes
+roadway,123,Taylor County,1,10,0,,,,0.054129,yes
+roadway,123,Taylor County,1,11,0,,,,0.031213,yes
+roadway,123,Taylor County,1,12,0,,,,0.086132,yes
+roadway,123,Taylor County,1,13,0,,,,0.037139,yes
+roadway,123,Taylor County,1,14,0,,,,0.060055,yes
+roadway,123,Taylor County,1,15,0,,,,0.032003,yes
+roadway,123,Taylor County,1,16,0,,,,0.038325,yes
+roadway,123,Taylor County,1,17,0,,,,0.043461,yes
+roadway,123,Taylor County,1,18,0,,,,0.071513,yes
+roadway,123,Taylor County,1,19,0,,,,0.043856,yes
+roadway,123,Taylor County,1,20,1,,,,0.042671,yes
+roadway,125,Union County,0,1,0,,,,0.052153,yes
+roadway,125,Union County,0,2,0,,,,0.055314,yes
+roadway,125,Union County,0,3,0,,,,0.032398,yes
+roadway,125,Union County,0,4,0,,,,0.042276,yes
+roadway,125,Union County,0,5,0,,,,0.037139,yes
+roadway,125,Union County,0,6,0,,,,0.046227,yes
+roadway,125,Union County,0,7,0,,,,0.049783,yes
+roadway,125,Union County,0,8,0,,,,0.035164,yes
+roadway,125,Union County,0,9,0,,,,0.050178,yes
+roadway,125,Union County,0,10,0,,,,0.054129,yes
+roadway,125,Union County,0,11,0,,,,0.031213,yes
+roadway,125,Union County,0,12,0,,,,0.086132,yes
+roadway,125,Union County,0,13,0,,,,0.037139,yes
+roadway,125,Union County,0,14,0,,,,0.060055,yes
+roadway,125,Union County,0,15,0,,,,0.032003,yes
+roadway,125,Union County,0,16,0,,,,0.038325,yes
+roadway,125,Union County,0,17,0,,,,0.043461,yes
+roadway,125,Union County,0,18,0,,,,0.071513,yes
+roadway,125,Union County,0,19,0,,,,0.043856,yes
+roadway,125,Union County,0,20,0,,,,0.042671,yes
+roadway,127,Volusia County,91,1,7,0.076923,0.037760,0.150359,0.052153,no
+roadway,127,Volusia County,91,2,1,0.010989,0.001942,0.059649,0.055314,no
+roadway,127,Volusia County,91,3,4,0.043956,0.017224,0.107631,0.032398,no
+roadway,127,Volusia County,91,4,8,0.087912,0.045220,0.163986,0.042276,no
+roadway,127,Volusia County,91,5,1,0.010989,0.001942,0.059649,0.037139,no
+roadway,127,Volusia County,91,6,10,0.109890,0.060795,0.190588,0.046227,no
+roadway,127,Volusia County,91,7,9,0.098901,0.052909,0.177386,0.049783,no
+roadway,127,Volusia County,91,8,1,0.010989,0.001942,0.059649,0.035164,no
+roadway,127,Volusia County,91,9,3,0.032967,0.011274,0.092493,0.050178,no
+roadway,127,Volusia County,91,10,11,0.120879,0.068855,0.203615,0.054129,no
+roadway,127,Volusia County,91,11,1,0.010989,0.001942,0.059649,0.031213,no
+roadway,127,Volusia County,91,12,7,0.076923,0.037760,0.150359,0.086132,no
+roadway,127,Volusia County,91,13,2,0.021978,0.006048,0.076632,0.037139,no
+roadway,127,Volusia County,91,14,11,0.120879,0.068855,0.203615,0.060055,no
+roadway,127,Volusia County,91,15,4,0.043956,0.017224,0.107631,0.032003,no
+roadway,127,Volusia County,91,16,2,0.021978,0.006048,0.076632,0.038325,no
+roadway,127,Volusia County,91,17,7,0.076923,0.037760,0.150359,0.043461,no
+roadway,127,Volusia County,91,18,14,0.153846,0.093912,0.241821,0.071513,no
+roadway,127,Volusia County,91,19,2,0.021978,0.006048,0.076632,0.043856,no
+roadway,127,Volusia County,91,20,4,0.043956,0.017224,0.107631,0.042671,no
+roadway,129,Wakulla County,0,1,0,,,,0.052153,yes
+roadway,129,Wakulla County,0,2,0,,,,0.055314,yes
+roadway,129,Wakulla County,0,3,0,,,,0.032398,yes
+roadway,129,Wakulla County,0,4,0,,,,0.042276,yes
+roadway,129,Wakulla County,0,5,0,,,,0.037139,yes
+roadway,129,Wakulla County,0,6,0,,,,0.046227,yes
+roadway,129,Wakulla County,0,7,0,,,,0.049783,yes
+roadway,129,Wakulla County,0,8,0,,,,0.035164,yes
+roadway,129,Wakulla County,0,9,0,,,,0.050178,yes
+roadway,129,Wakulla County,0,10,0,,,,0.054129,yes
+roadway,129,Wakulla County,0,11,0,,,,0.031213,yes
+roadway,129,Wakulla County,0,12,0,,,,0.086132,yes
+roadway,129,Wakulla County,0,13,0,,,,0.037139,yes
+roadway,129,Wakulla County,0,14,0,,,,0.060055,yes
+roadway,129,Wakulla County,0,15,0,,,,0.032003,yes
+roadway,129,Wakulla County,0,16,0,,,,0.038325,yes
+roadway,129,Wakulla County,0,17,0,,,,0.043461,yes
+roadway,129,Wakulla County,0,18,0,,,,0.071513,yes
+roadway,129,Wakulla County,0,19,0,,,,0.043856,yes
+roadway,129,Wakulla County,0,20,0,,,,0.042671,yes
+roadway,131,Walton County,3,1,0,,,,0.052153,yes
+roadway,131,Walton County,3,2,0,,,,0.055314,yes
+roadway,131,Walton County,3,3,0,,,,0.032398,yes
+roadway,131,Walton County,3,4,0,,,,0.042276,yes
+roadway,131,Walton County,3,5,0,,,,0.037139,yes
+roadway,131,Walton County,3,6,0,,,,0.046227,yes
+roadway,131,Walton County,3,7,0,,,,0.049783,yes
+roadway,131,Walton County,3,8,0,,,,0.035164,yes
+roadway,131,Walton County,3,9,0,,,,0.050178,yes
+roadway,131,Walton County,3,10,0,,,,0.054129,yes
+roadway,131,Walton County,3,11,0,,,,0.031213,yes
+roadway,131,Walton County,3,12,0,,,,0.086132,yes
+roadway,131,Walton County,3,13,1,,,,0.037139,yes
+roadway,131,Walton County,3,14,0,,,,0.060055,yes
+roadway,131,Walton County,3,15,0,,,,0.032003,yes
+roadway,131,Walton County,3,16,1,,,,0.038325,yes
+roadway,131,Walton County,3,17,0,,,,0.043461,yes
+roadway,131,Walton County,3,18,0,,,,0.071513,yes
+roadway,131,Walton County,3,19,1,,,,0.043856,yes
+roadway,131,Walton County,3,20,0,,,,0.042671,yes
+roadway,133,Washington County,0,1,0,,,,0.052153,yes
+roadway,133,Washington County,0,2,0,,,,0.055314,yes
+roadway,133,Washington County,0,3,0,,,,0.032398,yes
+roadway,133,Washington County,0,4,0,,,,0.042276,yes
+roadway,133,Washington County,0,5,0,,,,0.037139,yes
+roadway,133,Washington County,0,6,0,,,,0.046227,yes
+roadway,133,Washington County,0,7,0,,,,0.049783,yes
+roadway,133,Washington County,0,8,0,,,,0.035164,yes
+roadway,133,Washington County,0,9,0,,,,0.050178,yes
+roadway,133,Washington County,0,10,0,,,,0.054129,yes
+roadway,133,Washington County,0,11,0,,,,0.031213,yes
+roadway,133,Washington County,0,12,0,,,,0.086132,yes
+roadway,133,Washington County,0,13,0,,,,0.037139,yes
+roadway,133,Washington County,0,14,0,,,,0.060055,yes
+roadway,133,Washington County,0,15,0,,,,0.032003,yes
+roadway,133,Washington County,0,16,0,,,,0.038325,yes
+roadway,133,Washington County,0,17,0,,,,0.043461,yes
+roadway,133,Washington County,0,18,0,,,,0.071513,yes
+roadway,133,Washington County,0,19,0,,,,0.043856,yes
+roadway,133,Washington County,0,20,0,,,,0.042671,yes

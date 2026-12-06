@@ -1,0 +1,69 @@
+county_fips,county_name,county_group,deaths_all,deaths_in_scope,person_years,rate_per_100k_per_year,unstable_rate,rate_class,class_rate_min,class_rate_max
+FIPS county code (state 12),text,five most populous by person-years / other counties,"count of pedestrian deaths 2020-2024, all roads","count 2020-2024, urban non-freeway",sum of July 1 resident estimates 2020-2024 (Census Vintage 2025),"deaths per 100,000 residents per year",yes = fewer than 20 deaths,map class 1-5 (quintiles of the 67 rates),"deaths per 100,000 per year","deaths per 100,000 per year"
+086,Miami-Dade,five most populous,444,384,13705287,3.24,no,3,2.77,3.58
+011,Broward,five most populous,361,304,9859698,3.66,no,4,3.59,4.07
+057,Hillsborough,five most populous,283,234,7604046,3.72,no,4,3.59,4.07
+099,Palm Beach,five most populous,267,222,7665735,3.48,no,3,2.77,3.58
+095,Orange,five most populous,264,226,7349462,3.59,no,4,3.59,4.07
+031,Duval,other counties,214,164,5120153,4.18,no,5,4.15,8.57
+103,Pinellas,other counties,188,184,4810432,3.91,no,4,3.59,4.07
+105,Polk,other counties,125,98,3952975,3.16,no,3,2.77,3.58
+101,Pasco,other counties,122,110,3053072,4.00,no,4,3.59,4.07
+071,Lee,other counties,121,106,4092595,2.96,no,3,2.77,3.58
+009,Brevard,other counties,118,106,3160955,3.73,no,4,3.59,4.07
+127,Volusia,other counties,113,91,2895983,3.90,no,4,3.59,4.07
+083,Marion,other counties,92,65,2000005,4.60,no,5,4.15,8.57
+081,Manatee,other counties,90,85,2150920,4.18,no,5,4.15,8.57
+033,Escambia,other counties,82,69,1632771,5.02,no,5,4.15,8.57
+115,Sarasota,other counties,63,55,2297606,2.74,no,2,2.13,2.74
+097,Osceola,other counties,55,46,2136939,2.57,no,2,2.13,2.74
+117,Seminole,other counties,53,49,2400314,2.21,no,2,2.13,2.74
+073,Leon,other counties,51,46,1484927,3.43,no,3,2.77,3.58
+001,Alachua,other counties,48,30,1423883,3.37,no,3,2.77,3.58
+069,Lake,other counties,44,34,2063471,2.13,no,2,2.13,2.74
+111,St. Lucie,other counties,44,37,1805988,2.44,no,2,2.13,2.74
+005,Bay,other counties,38,30,933265,4.07,no,4,3.59,4.07
+109,St. Johns,other counties,34,25,1532404,2.22,no,2,2.13,2.74
+091,Okaloosa,other counties,30,28,1082739,2.77,no,3,2.77,3.58
+017,Citrus,other counties,29,23,811748,3.57,no,3,2.77,3.58
+019,Clay,other counties,28,21,1139190,2.46,no,2,2.13,2.74
+053,Hernando,other counties,26,21,1034115,2.51,no,2,2.13,2.74
+021,Collier,other counties,25,22,1994381,1.25,no,1,0.00,2.10
+015,Charlotte,other counties,22,14,1004457,2.19,no,2,2.13,2.74
+061,Indian River,other counties,20,13,833911,2.40,no,2,2.13,2.74
+107,Putnam,other counties,17,8,375650,4.53,yes,5,4.15,8.57
+131,Walton,other counties,16,3,415628,3.85,yes,4,3.59,4.07
+119,Sumter,other counties,15,7,716150,2.09,yes,1,0.00,2.10
+035,Flagler,other counties,14,10,632142,2.21,yes,2,2.13,2.74
+087,Monroe,other counties,13,12,412518,3.15,yes,3,2.77,3.58
+113,Santa Rosa,other counties,13,10,992256,1.31,yes,1,0.00,2.10
+023,Columbia,other counties,12,5,358778,3.34,yes,3,2.77,3.58
+055,Highlands,other counties,12,11,528684,2.27,yes,2,2.13,2.74
+049,Hardee,other counties,11,8,128345,8.57,yes,5,4.15,8.57
+063,Jackson,other counties,10,1,241213,4.15,yes,5,4.15,8.57
+121,Suwannee,other counties,10,2,227181,4.40,yes,5,4.15,8.57
+027,DeSoto,other counties,9,8,177020,5.08,yes,5,4.15,8.57
+051,Hendry,other counties,8,3,213016,3.76,yes,4,3.59,4.07
+085,Martin,other counties,8,7,810436,0.99,yes,1,0.00,2.10
+089,Nassau,other counties,8,2,489488,1.63,yes,1,0.00,2.10
+039,Gadsden,other counties,7,4,218866,3.20,yes,3,2.77,3.58
+029,Dixie,other counties,6,1,86158,6.96,yes,5,4.15,8.57
+079,Madison,other counties,6,0,91335,6.57,yes,5,4.15,8.57
+007,Bradford,other counties,5,2,139522,3.58,yes,3,2.77,3.58
+047,Hamilton,other counties,5,0,67973,7.36,yes,5,4.15,8.57
+093,Okeechobee,other counties,5,4,204010,2.45,yes,2,2.13,2.74
+075,Levy,other counties,4,1,226819,1.76,yes,1,0.00,2.10
+123,Taylor,other counties,4,1,107306,3.73,yes,4,3.59,4.07
+133,Washington,other counties,4,0,127561,3.14,yes,3,2.77,3.58
+003,Baker,other counties,3,1,142834,2.10,yes,1,0.00,2.10
+013,Calhoun,other counties,3,0,67323,4.46,yes,5,4.15,8.57
+037,Franklin,other counties,3,0,62687,4.79,yes,5,4.15,8.57
+045,Gulf,other counties,3,0,75677,3.96,yes,4,3.59,4.07
+041,Gilchrist,other counties,2,0,95104,2.10,yes,1,0.00,2.10
+043,Glades,other counties,2,0,62919,3.18,yes,3,2.77,3.58
+129,Wakulla,other counties,2,0,177011,1.13,yes,1,0.00,2.10
+059,Holmes,other counties,1,0,98587,1.01,yes,1,0.00,2.10
+065,Jefferson,other counties,1,0,75522,1.32,yes,1,0.00,2.10
+067,Lafayette,other counties,0,0,40889,0.00,yes,1,0.00,2.10
+077,Liberty,other counties,0,0,38500,0.00,yes,1,0.00,2.10
+125,Union,other counties,0,0,78563,0.00,yes,1,0.00,2.10

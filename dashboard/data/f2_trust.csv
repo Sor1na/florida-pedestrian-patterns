@@ -1,0 +1,17 @@
+list,measure,value,ci95_low,ci95_high,null_mean,null_p95,count_null_ge_observed,n_resamples,p_value_one_sided
+"primary, roadway or both",statistic,mae and difference in percentage points; rates and coverage as proportions,cluster-bootstrap 95% lower bound,cluster-bootstrap 95% upper bound,mean over shuffles,95th percentile over shuffles,count of shuffles,count,one-sided p-value
+primary,mae_pp_candidate,0.821378,0.655253,1.519972,,,,,
+primary,mae_pp_baseline,2.569164,2.035663,3.240670,,,,,
+primary,mae_pp_difference,-1.747786,-2.359361,-0.626701,,,,,
+primary,replication_rate,0.850000,0.600000,0.900000,,,,,
+primary,spearman_rank,0.918797,,,,,,,
+primary,coverage,0.454023,0.414114,0.495243,,,,,
+roadway,mae_pp_candidate,0.836830,0.665393,1.509601,,,,,
+roadway,mae_pp_baseline,2.216859,1.744941,2.871599,,,,,
+roadway,mae_pp_difference,-1.380029,-1.981579,-0.371234,,,,,
+roadway,replication_rate,0.800000,0.550000,0.900000,,,,,
+roadway,spearman_rank,0.905263,,,,,,,
+roadway,coverage,0.463602,0.424474,0.507713,,,,,
+both,permutation_n_patterns,28.000000,,,0.002000,0.000000,0,500,0.001996
+both,permutation_max_lift,5.886047,,,1.521390,1.521390,0,500,0.001996
+both,permutation_replication_rate,0.850000,,,0.104300,0.200000,0,500,0.001996

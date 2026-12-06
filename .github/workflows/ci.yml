@@ -32,6 +32,8 @@ jobs:
       TZ: America/New_York
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0          # the security check reads the whole history
 
       - uses: actions/setup-python@v5
         with:
@@ -103,6 +105,20 @@ jobs:
           if [ -f /tmp/locked_before.json ]; then cmp analysis/locked_params.json /tmp/locked_before.json
           else test ! -e analysis/locked_params.json; fi
           test -f docs/evidence/week11_synthetic/results_summary.json
+
+      - name: Dashboard built from the synthetic load, then checked against the design and the evidence
+        env:
+          PGDATABASE: ped_safety_week7
+        run: |
+          # writes to a scratch folder: the committed dashboard/ is built from the real load and is not touched
+          python dashboard/build_dashboard.py --profile db --evidence-dir docs/evidence/week11_synthetic --out data/interim/dashboard_synthetic
+          python tests/check_dashboard_build.py --dir data/interim/dashboard_synthetic --evidence-dir docs/evidence/week11_synthetic
+
+      - name: Security check of the tree and the whole history (credentials, forbidden files, case-level values)
+        run: python tools/security_check.py
+
+      - name: Deliverable inventory matches the tracked files
+        run: python tools/deliverable_inventory.py --check
 
       - name: Keep the logs of this run
         if: always()
