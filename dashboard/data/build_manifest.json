@@ -1,6 +1,6 @@
 {
   "build_date_on_page": "2026-12-06",
-  "built_at": "2026-12-06T17:57:57-05:00",
+  "built_at": "2026-12-06T18:03:26-05:00",
   "database": "ped_real",
   "database_reads": {
     "v_county_rate": 67,
@@ -16,8 +16,8 @@
     "057",
     "095"
   ],
-  "git_commit": "208c1ea7f5cadaa0dcf17cad4fe63f5edde9edaa",
-  "git_dirty": true,
+  "git_commit": "6fe0d5c4a56ae3030871628d7166760b8ad67558",
+  "git_dirty": false,
   "inputs": {
     "dashboard/countermeasures.csv": "64cae92e1e03740f66d6183105066ed8dc9b3b9dbcddf419cba64349b08b6df6",
     "dashboard/geo/fl_counties.json": "aec9c339f96338abb13351f22a42f6e32ed7cfb58c5cda56e9853a3e14a5a96c",
