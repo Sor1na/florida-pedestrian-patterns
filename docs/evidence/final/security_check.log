@@ -1,12 +1,12 @@
 Security, restricted-data and personal-information check
-commit c48e07e1824062859d7ad096ee8c7b4a12dc4b84 (final-package); 247 tracked files
-history: 32 commits on all branches and tags, 336 distinct file versions (blobs)
+commit 02164b2473b28db3a95c706e11ae70dfa0b0faa2 (final-package); 250 tracked files
+history: 35 commits on all branches and tags, 360 distinct file versions (blobs)
 
 A. Credential patterns (AWS access key id; GitHub token; Slack token; Google API key; OpenAI/Anthropic-style key; private key block; JSON web token; password in a connection URL; password assignment; PGPASSWORD value; API key or secret assignment)
-   0 finding(s) in 336 file versions
+   0 finding(s) in 360 file versions
 
 B. Files that must not be in the repository (raw data, archives, dumps, .env, key files)
-   0 tracked now, 0 in history only; 280 distinct paths ever committed
+   0 tracked now, 0 in history only; 283 distinct paths ever committed
    .gitignore has 'data/raw/': True
    .gitignore has '.env': True
    .gitignore has '*.env': True
@@ -15,11 +15,13 @@ B. Files that must not be in the repository (raw data, archives, dumps, .env, ke
    .gitignore has 'logs/': True
 
 C. Case-level values in files produced from the real data (docs/evidence/week7/, docs/evidence/week10/, docs/evidence/week11/, docs/evidence/final/, docs/profile/, dashboard/data/, dashboard/index.html, docs/figures/; not the synthetic steps 00-06 and traces of docs/evidence/final/cold_start/)
-   0 finding(s) in 67 text files
+   0 finding(s) in 70 text files
 
 D. Personal information in tracked files (reported, not blocking)
+   e-mail 1048************@users.noreply.github.com in 1 file(s): docs/evidence/final/security_check.log
+   e-mail nore****@anthropic.com in 1 file(s): docs/evidence/final/security_check.log
    local user folder 'eshk****' in 1 file(s): docs/evidence/week11/test_run.log
-   0 distinct e-mail address(es), 1 distinct local user folder name(s)
+   2 distinct e-mail address(es), 1 distinct local user folder name(s)
 
 E. Author identities in the commit metadata (reported, not blocking; changing them means rewriting history)
    Claude <noreply@anthropic.com>
@@ -28,11 +30,11 @@ E. Author identities in the commit metadata (reported, not blocking; changing th
    Yelysei Shkirpan <eshk*****@gmail.com>
 
 F. Largest files in the history (bytes)
+    2,060,368  docs/Final_Technical_Report_Shkirpan.pdf
     2,060,339  docs/Final_Technical_Report_Shkirpan.pdf
     2,060,300  docs/Final_Technical_Report_Shkirpan.pdf
     1,617,879  docs/Week5_Database_Design_Shkirpan.pdf
     1,529,618  docs/Week13_Technical_Report_Draft_Shkirpan.pdf
-      733,862  docs/figures/final/fig7_dashboard_view_f1.png
-   total of all file versions: 21,799,986 bytes
+   total of all file versions: 24,231,306 bytes
 
 RESULT: 0 blocking finding(s) (A + B + C)

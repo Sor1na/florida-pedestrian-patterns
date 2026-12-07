@@ -130,7 +130,7 @@ group,path,bytes,sha256
 9 reproducibility evidence,docs/evidence/final/cold_start/comparison.csv,11314,(names its own commit)
 9 reproducibility evidence,docs/evidence/final/cold_start/trace_edge.log,4066,(names its own commit)
 9 reproducibility evidence,docs/evidence/final/cold_start/trace_normal.log,3987,(names its own commit)
-9 reproducibility evidence,docs/evidence/final/security_check.log,2137,(names its own commit)
+9 reproducibility evidence,docs/evidence/final/security_check.log,2323,(names its own commit)
 9 reproducibility evidence,docs/evidence/week10/prepare_run.log,1250,2518af19ee9865ba3a9ff3c4d7107f44a9e968d1975d17508cfd5e2705032e49
 9 reproducibility evidence,docs/evidence/week10/tune_run.log,2601,e0d799e57df7d389528d8c0f90ac2e6131bdc823b03bbe898db44fc2322ea94a
 9 reproducibility evidence,docs/evidence/week10/tuning_grid.csv,664,4fbae33563dd3d7c4c3747c322028bdd425a386e0ae5116f09847cc53aa09706
