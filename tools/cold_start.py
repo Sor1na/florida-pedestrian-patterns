@@ -19,7 +19,7 @@ What it does, in order (every step writes NN_<step>.log to the output folder):
     04 traces        one normal and one edge-case record through the pipeline
     05 experiment    prepare, tune, test on the synthetic load
     06 dashboard     build the dashboard from the synthetic load and check the build
-    07 real          (--real) profile the raw files, load them twice (run and rerun), run the cleaning-rule
+    07 real          (--real) check the raw files against their pins, profile them, load them twice (run and rerun), run the cleaning-rule
                      tests, re-run the experiment into a scratch folder, measure storage, rebuild the dashboard
     08 compare       reproduced outputs against the committed ones -> comparison.csv, SUMMARY.md
 
@@ -175,13 +175,13 @@ def tracked(prefix: str, suffix: str) -> list[str]:
     return sorted(Path(p).name for p in git("ls-files", prefix).splitlines() if p.endswith(suffix))
 
 
-def environment(run: Run, py: str) -> None:
+def environment(run: Run, py: str, clean: bool) -> None:
     lines = [f"date (UTC): {datetime.now(timezone.utc).isoformat(timespec='seconds')}",
              f"platform: {platform.platform()}",
              f"python: {sys.version.split()[0]}",
              f"git commit: {git('rev-parse', 'HEAD')}",
              f"git branch: {git('rev-parse', '--abbrev-ref', 'HEAD')}",
-             f"working tree clean before the run: {git('status', '--porcelain') == ''}"]
+             f"working tree clean before the run: {clean}"]
     p = subprocess.run(["psql", "-X", "-At", "-c", "SELECT version()", "postgres"], cwd=ROOT, env=run.env,
                        stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
     lines.append("postgresql: " + p.stdout.decode("utf-8", "replace").strip())
@@ -213,7 +213,8 @@ def main() -> int:
 
     if not re.fullmatch(r"[a-z][a-z0-9_]{2,30}", args.db_prefix):
         sys.exit("--db-prefix must be lower-case letters, digits and underscores")
-    if git("status", "--porcelain") and not args.allow_dirty:
+    clean = git("status", "--porcelain") == ""        # read before this script deletes the previous run's logs
+    if not clean and not args.allow_dirty:
         sys.exit("The working tree has uncommitted changes. Run this in a fresh clone, or pass --allow-dirty.")
 
     env = dict(os.environ)
@@ -232,7 +233,7 @@ def main() -> int:
     fx, wk, rl = f"{args.db_prefix}_fixture", f"{args.db_prefix}_week7", f"{args.db_prefix}_real"
     psql = ["psql", "-X", "-q", "-v", "ON_ERROR_STOP=1"]
 
-    environment(run, py)
+    environment(run, py, clean)
 
     run.step("01_static", [
         [py, "tests/check_samples.py"],
@@ -292,6 +293,7 @@ def main() -> int:
     if args.real:
         real_exp = ["--locked", f"{repro}/locked_params.json", "--transactions", f"{repro}/transactions.csv"]
         default_raw = (ROOT / args.raw_dir).resolve() == (ROOT / "data" / "raw").resolve()
+        run.step("07_real_sources", [[py, "tools/download_sources.py", "--check", "--out", args.raw_dir]])   # pins, no download
         if default_raw:                      # profile_raw.py reads data/raw/ only; it rewrites docs/profile/ in place
             run.step("07_real_profile", [[py, "pipeline/profile_raw.py"]])
         ok = run.step("07_real_database", [["dropdb", "--if-exists", rl], ["createdb", rl],
