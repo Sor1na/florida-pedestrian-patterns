@@ -1,12 +1,12 @@
 group,path,bytes,sha256
 1 report,docs/Executive_Summary_Shkirpan.md,4283,b524503412b877e0d665910325059e2cec64347ad0f1d94b2e7f07d9b2807e44
 1 report,docs/Executive_Summary_Shkirpan.pdf,230851,84bceab461fb62a41fa7905497cc4e392e61cf683facfb919cefef76f79fd57b
-1 report,docs/Final_Technical_Report_Shkirpan.md,66464,403573ffadce2b74a8d8850e16a2fd9bf06af198b5469313d24151eb0901a8fe
-1 report,docs/Final_Technical_Report_Shkirpan.pdf,2060339,0549fff722438c2ae6ef051beff74cc8b70e93ae781db95956433a496279e5e2
+1 report,docs/Final_Technical_Report_Shkirpan.md,66588,7032cd23f0cba0b3c8541d5ceba2b8b7afb5ae6a6a6d4f198ac5af86cb11b0fb
+1 report,docs/Final_Technical_Report_Shkirpan.pdf,2060368,42158e9772cbd3abda33021158280e263927fa68ceae9294e916e88b81aede97
 2 readme and orientation,CITATION.cff,1717,15131215bc0b364c02e6373e30b228c3081eb33829173fbe9eea0c397e3d67dd
 2 readme and orientation,README.md,13727,5c650751a331873beffa5d9e92d026bdc5cdab8736b4e0a6f6dffe0e5367a7b3
 2 readme and orientation,WEEKLY_LOG.md,52684,0e3101f3f67d6fafa806ae424ad1ba3289f1feb5726c4b319b822fc988116590
-2 readme and orientation,docs/DELIVERABLES.md,10590,4c1033f7896731b08f5365c90598db3ad0ac5985e12d37d7980d54bd5fea4770
+2 readme and orientation,docs/DELIVERABLES.md,10638,0b272c671f964ecfb3c998114bf787d657cf4fa375c228f372d8fa076ad221ea
 "3 sources, dictionary, governance",docs/GOVERNANCE_AND_ETHICS.md,8702,7dae6faf4c225bd801ff03f115e97c124f63e24731229efce0d92f854935cabf
 "3 sources, dictionary, governance",docs/SOURCES.md,10429,5d03a00bc0f44f1fafcf64b8a1985a8bd4e5ed30c1450823bf71499cb0f0e56c
 "3 sources, dictionary, governance",docs/data_dictionary.csv,41987,de56c0cb2d8006e92e3472ac7564a48a851d626613b9939490edf0f1e1f530de
@@ -97,7 +97,7 @@ group,path,bytes,sha256
 8 environment,.gitignore,482,9318f61430da9bdbc874e187e5a9e5d21ae4656bbf1df6fef5c3ddaec15364e5
 8 environment,requirements.lock,1085,ed2393c95ec33ca3554e11f9d7b98f5d24b32efe27abbda633f6f179a914d6f7
 8 environment,requirements.txt,498,bed8aac95aa256cdf4f3ac2ede5f8653bc00a9e0b305d3e42e1608c21b91978f
-9 reproducibility evidence,docs/REPRODUCIBILITY.md,11826,5e2c869ffdfdb5e9b43cf897a3959c3e2db09f5836ac821df3cd3ae7a0d3e512
+9 reproducibility evidence,docs/REPRODUCIBILITY.md,12200,cdbeca809c8f16200210692abece5dfc4f2163fe5dd90801c353c24e4659b610
 9 reproducibility evidence,docs/evidence/01_build.log,455,f6aa94db773eeaef012c225eddb6cf9a40588b507adb3f4a5d2e84c57bf45079
 9 reproducibility evidence,docs/evidence/02_load_valid_records.log,559,7d1835f1d3ecf9a6ae2e0b7aad72b6320b7af2673df03a54ee5b1475629e7173
 9 reproducibility evidence,docs/evidence/03_constraint_tests.csv,13289,a2049d2a6428dfc77f52fe90e7b32deadc4dcfd4b7c340a654000eea36f0f5e7
@@ -106,7 +106,7 @@ group,path,bytes,sha256
 9 reproducibility evidence,docs/evidence/05_code_domain_check.log,829,46be89087fd3185d8190f1643c656e390cfffaef0ec5df77c82672adb71a4a2c
 9 reproducibility evidence,docs/evidence/06_profile_run.log,1729,ad6a09b2d7f661cdad4e502341569a3ce1587744bb927519a89a677413c18ba9
 9 reproducibility evidence,docs/evidence/07_verify_cleaning_rules_on_fixture.log,4401,d4ae7e346246870628299cf87b65514a4c87b2484a64f472eb65c7140b03cccd
-9 reproducibility evidence,docs/evidence/final/cold_start/00_environment.log,1002,(names its own commit)
+9 reproducibility evidence,docs/evidence/final/cold_start/00_environment.log,993,(names its own commit)
 9 reproducibility evidence,docs/evidence/final/cold_start/01_static.log,20690,(names its own commit)
 9 reproducibility evidence,docs/evidence/final/cold_start/02_01_build.log,546,(names its own commit)
 9 reproducibility evidence,docs/evidence/final/cold_start/02_02_load_valid_records.log,103,(names its own commit)
@@ -124,8 +124,9 @@ group,path,bytes,sha256
 9 reproducibility evidence,docs/evidence/final/cold_start/07_real_experiment.log,11071,(names its own commit)
 9 reproducibility evidence,docs/evidence/final/cold_start/07_real_pipeline.log,59779,(names its own commit)
 9 reproducibility evidence,docs/evidence/final/cold_start/07_real_profile.log,1790,(names its own commit)
-9 reproducibility evidence,docs/evidence/final/cold_start/07_real_storage.log,18983,(names its own commit)
-9 reproducibility evidence,docs/evidence/final/cold_start/SUMMARY.md,11766,(names its own commit)
+9 reproducibility evidence,docs/evidence/final/cold_start/07_real_sources.log,542,(names its own commit)
+9 reproducibility evidence,docs/evidence/final/cold_start/07_real_storage.log,18984,(names its own commit)
+9 reproducibility evidence,docs/evidence/final/cold_start/SUMMARY.md,11835,(names its own commit)
 9 reproducibility evidence,docs/evidence/final/cold_start/comparison.csv,11314,(names its own commit)
 9 reproducibility evidence,docs/evidence/final/cold_start/trace_edge.log,4066,(names its own commit)
 9 reproducibility evidence,docs/evidence/final/cold_start/trace_normal.log,3987,(names its own commit)
@@ -201,7 +202,7 @@ group,path,bytes,sha256
 9 reproducibility evidence,docs/evidence/week8/trace_edge.log,4261,6922c890e4fc08db852bcd168e5050c664531e7a6f728c7dd7844f4ca19f6a65
 9 reproducibility evidence,docs/evidence/week8/trace_normal.log,4282,84d70c42fe67af9be44a69e760f35e8a20c1d0c08925075721349c61f323faee
 9 reproducibility evidence,docs/evidence/week9/storage_and_queries_fixture.log,18583,097add9a3d8b32f1aaaef6cc9d0b91a43b458df496839fde33db8bf6d6a8edab
-"10 handoff, security",docs/HANDOFF.md,13078,66e567ec175a354124e9994d68df3c793d0777ea9ed3b8a5f04c7955d074db91
+"10 handoff, security",docs/HANDOFF.md,13024,43049fa1a0207347daeda6b62b4359786f95e45cc4b2003faf5ed7bb0b263c15
 "10 handoff, security",docs/SECURITY_CHECK.md,5884,d37a453e97c43e6590224d099579b751df6cfebd9ecce73b746d1ef2bf5e3326
 11 tests,samples/README.md,1912,330b09ce6ad0520efdcb580c59caebb541371c58ceaeab0ed72941129a19503d
 11 tests,samples/block_group.csv,198,bc72e3a7964b1723326507d37fce67dbe54b31fde558d1899815f93ddc0fdc44

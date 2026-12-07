@@ -40,13 +40,13 @@ No stage uses the network, the current date, or an unseeded random generator to 
 
 ## 3. The cold-start test
 
-**Procedure.** A new clone of the repository in a new folder, a new virtual environment installed from `requirements.lock`, a PostgreSQL 16 server with none of the project's databases, then one command:
+**Procedure.** A new clone of the repository from GitHub in a new folder, a new virtual environment installed from `requirements.lock`, the six source files downloaded again from NHTSA and the Census Bureau with `python tools/download_sources.py` (all six matched their pinned size and SHA-256), a PostgreSQL 16 server with none of the project's databases, then one command:
 
 ```
 python tools/cold_start.py --real
 ```
 
-[`tools/cold_start.py`](../tools/cold_start.py) records the environment, runs every static check, builds the database and runs the 56 constraint tests and the sample queries, runs the six pipeline scenarios, both record traces and the three experiment stages on synthetic inputs, builds and checks a dashboard from the synthetic load, then, with `--real`, profiles the six real files, loads them twice (run and rerun), runs the cleaning-rule tests, re-runs `prepare`, `tune` and `test` into a scratch folder, measures storage, and rebuilds the dashboard. It then compares what it produced with the files as committed (`git show HEAD:<path>`).
+[`tools/cold_start.py`](../tools/cold_start.py) records the environment, runs every static check, builds the database and runs the 56 constraint tests and the sample queries, runs the six pipeline scenarios, both record traces and the three experiment stages on synthetic inputs, builds and checks a dashboard from the synthetic load, then, with `--real`, checks the six real files against their pins, profiles them, loads them twice (run and rerun), runs the cleaning-rule tests, re-runs `prepare`, `tune` and `test` into a scratch folder, measures storage, and rebuilds the dashboard. It then compares what it produced with the files as committed (`git show HEAD:<path>`).
 
 **How outputs are compared.**
 
@@ -59,7 +59,7 @@ python tools/cold_start.py --real
 
 **Evidence.** [`evidence/final/cold_start/SUMMARY.md`](evidence/final/cold_start/SUMMARY.md) (environment, one row per step, one row per comparison), [`comparison.csv`](evidence/final/cold_start/comparison.csv) (the committed and the reproduced value side by side), and one log per step. Paths of the machine are replaced by `<repo>`, `<python>` and `<home>`; the real-data logs are written with `--redact-keys`.
 
-**Result.** All 19 steps ran, and all 75 comparisons are `identical` (26 on synthetic inputs, 49 on the real files). The test ran on commit `ae14a50`; the commits after it add this evidence and documents and change no code, input or result file. In particular:
+**Result.** All 20 steps ran, and all 75 comparisons are `identical` (26 on synthetic inputs, 49 on the real files). The test ran on commit `f4bafb5`, cloned from GitHub; the commit after it adds this evidence and updates documents, and changes no code, input or result file. The run was on December 6, 2026 local time (the log stamps it in UTC, December 7). In particular:
 
 | What | Committed | Reproduced on 2026-12-06 |
 |---|---|---|
@@ -77,7 +77,7 @@ python tools/cold_start.py --real
 | Constraint tests | 56 tests, 56 passed, 0 failed | the same; the result table is identical |
 | Synthetic experiment: sixteen result tables | `docs/evidence/week10_synthetic/`, `week11_synthetic/` | all identical |
 
-The committed pipeline evidence on synthetic inputs (Weeks 7–8) was produced on Linux with PostgreSQL 16.14 and is reproduced here on Windows with 16.15, so that part of the comparison is also a cross-platform one. The real-data rows compare runs on the same machine, five to ten weeks apart (profile September 28, pipeline October 11, experiment November 1), in a newly created Python environment.
+The committed pipeline evidence on synthetic inputs (Weeks 7–8) was produced on Linux with PostgreSQL 16.14 and is reproduced here on Windows with 16.15, so that part of the comparison is also a cross-platform one. The real-data rows compare runs on the same machine, on source files downloaded again on the day of the test, five to ten weeks apart (profile September 28, pipeline October 11, experiment November 1), in a newly created Python environment.
 
 **Reported, not compared.** `tests/verify_cleaning_rules.sql` on the real load: 25 of 26 tests pass; the one that fails is the block-group share, which cannot pass while the walkability join does not exist ([`HANDOFF.md`](HANDOFF.md), known issue 1).
 

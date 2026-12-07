@@ -10,7 +10,7 @@ Every required item of the final package, the file that delivers it, and the evi
 |---|---|---|---|
 | 1 | Final technical report and executive summary | `docs/Final_Technical_Report_Shkirpan.pdf` (source `.md`); `docs/Executive_Summary_Shkirpan.pdf` (source `.md`) | every number cites a file under `docs/evidence/` or `docs/profile/`; Appendix C of the report maps topics to evidence |
 | 2 | README: purpose, audience, directory map, setup, execution, expected outputs | `README.md` | the commands in it are the ones `tools/cold_start.py` ran |
-| 3a | Source inventory, licence and access notes | `docs/SOURCES.md`; pins in `pipeline/sources.csv` and `docs/profile/00_manifest_sha256.csv`; `tools/download_sources.py` | CI compares the two pin files; the download tool verified all six files on 2026-12-06 |
+| 3a | Source inventory, licence and access notes | `docs/SOURCES.md`; pins in `pipeline/sources.csv` and `docs/profile/00_manifest_sha256.csv`; `tools/download_sources.py` | CI compares the two pin files; the download tool fetched all six files from the publishers again on 2026-12-06 and every hash matched |
 | 3b | Data dictionary | `docs/data_dictionary.md`, `docs/data_dictionary.csv` (148 columns: definition, source, allowable values, null meaning, sensitivity); loaded into the database by `sql/08_load_data_dictionary.sql` | view `v_dq_undocumented_column` returns no rows (gate G6) |
 | 3c | Governance and ethics statement | `docs/GOVERNANCE_AND_ETHICS.md` | each rule names the code or test that enforces it |
 | 4a | ER diagram | `docs/erd_conceptual.png` (`.svg`, `.mmd`); logical: `docs/erd_logical.png`, `docs/erd_logical_pipeline.png` | — |

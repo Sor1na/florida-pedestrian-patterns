@@ -13,7 +13,7 @@ For whoever runs, checks or extends this project next: what state it is in, what
 | Experiment (prepare, tune, test) | complete; the held-out year was read once | fifteen result tables reproduced identically in the cold-start test |
 | Dashboard (nine views) | built from the Week 12 design | `tests/check_dashboard_spec.py`, `tests/check_dashboard_build.py` |
 | Report, executive summary, documentation | final | [`DELIVERABLES.md`](DELIVERABLES.md) |
-| Continuous integration | green on synthetic inputs for everything up to Week 13; the three steps added with this package (dashboard build and check, security check, inventory check) passed on the author's machine and first run on GitHub when the package is pushed | `.github/workflows/ci.yml` |
+| Continuous integration | green on synthetic inputs, including the three steps added with this package (dashboard build and check, security check, inventory check): first green run on `main` on December 6, 2026 | `.github/workflows/ci.yml` |
 
 The system is a single-machine, single-user, run-on-demand tool. Nothing is deployed, scheduled or hosted, and nothing depends on a paid service or an account.
 

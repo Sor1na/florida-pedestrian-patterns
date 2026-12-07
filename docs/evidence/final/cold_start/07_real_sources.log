@@ -1,0 +1,10 @@
+$ <python>\python.exe tools/download_sources.py --check --out data/raw
+ok        FARS2020NationalCSV.zip  sha256 b2806902b3da  (Final)
+ok        FARS2021NationalCSV.zip  sha256 743c19a13884  (Final)
+ok        FARS2022NationalCSV.zip  sha256 989448d7a2f3  (Final)
+ok        FARS2023NationalCSV.zip  sha256 edde841eb493  (Final)
+ok        FARS2024NationalCSV.zip  sha256 5112727a8c0d  (Annual Report File)
+ok        co-est2025-alldata.csv  sha256 4f5a499d851e  (Vintage 2025)
+6 of 6 pinned files present and verified in data\raw
+[exit code 0]
+

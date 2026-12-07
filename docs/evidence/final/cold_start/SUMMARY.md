@@ -4,11 +4,11 @@ Written by `tools/cold_start.py` `--real`. Every step's full output is in the lo
 
 ## Environment
 
-- date (UTC): 2026-12-06T23:05:45+00:00
+- date (UTC): 2026-12-07T02:22:01+00:00
 - platform: Windows-10-10.0.19045-SP0
 - python: 3.14.3
-- git commit: ae14a50913898251d4c2ec2e181ab6a0b295b325
-- git branch: final-package
+- git commit: f4bafb580711adaff49c310d8ee6da010841f9cc
+- git branch: main
 - working tree clean before the run: True
 - postgresql: PostgreSQL 16.15, compiled by Visual C++ build 1944, 64-bit
 - packages pinned in requirements.lock: 35; installed at the pinned version: 35
@@ -18,24 +18,25 @@ Written by `tools/cold_start.py` `--real`. Every step's full output is in the lo
 | Step | Result | Seconds | Log |
 |---|---|---|---|
 | 00_environment | ok | 0.0 | [`00_environment.log`](00_environment.log) |
-| 01_static | ok | 1.0 | [`01_static.log`](01_static.log) |
-| 02_database_create | ok | 0.6 | [`02_database_create.log`](02_database_create.log) |
-| 02_01_build | ok | 0.4 | [`02_01_build.log`](02_01_build.log) |
+| 01_static | ok | 0.7 | [`01_static.log`](01_static.log) |
+| 02_database_create | ok | 0.5 | [`02_database_create.log`](02_database_create.log) |
+| 02_01_build | ok | 0.5 | [`02_01_build.log`](02_01_build.log) |
 | 02_02_load_valid_records | ok | 0.1 | [`02_02_load_valid_records.log`](02_02_load_valid_records.log) |
-| 02_03_constraint_tests | ok | 0.2 | [`02_03_constraint_tests.log`](02_03_constraint_tests.log) |
+| 02_03_constraint_tests | ok | 0.3 | [`02_03_constraint_tests.log`](02_03_constraint_tests.log) |
 | 02_04_sample_queries | ok | 0.1 | [`02_04_sample_queries.log`](02_04_sample_queries.log) |
-| 03_scenarios | ok | 49.9 | [`03_scenarios.log`](03_scenarios.log) |
-| 04_trace_normal | ok | 1.4 | [`04_trace_normal.log`](04_trace_normal.log) |
-| 04_trace_edge | ok | 0.9 | [`04_trace_edge.log`](04_trace_edge.log) |
-| 05_experiment_synthetic | ok | 23.7 | [`05_experiment_synthetic.log`](05_experiment_synthetic.log) |
-| 06_dashboard_synthetic | ok | 2.6 | [`06_dashboard_synthetic.log`](06_dashboard_synthetic.log) |
-| 07_real_profile | ok | 54.9 | [`07_real_profile.log`](07_real_profile.log) |
+| 03_scenarios | ok | 45.0 | [`03_scenarios.log`](03_scenarios.log) |
+| 04_trace_normal | ok | 0.7 | [`04_trace_normal.log`](04_trace_normal.log) |
+| 04_trace_edge | ok | 0.7 | [`04_trace_edge.log`](04_trace_edge.log) |
+| 05_experiment_synthetic | ok | 16.9 | [`05_experiment_synthetic.log`](05_experiment_synthetic.log) |
+| 06_dashboard_synthetic | ok | 1.7 | [`06_dashboard_synthetic.log`](06_dashboard_synthetic.log) |
+| 07_real_sources | ok | 0.7 | [`07_real_sources.log`](07_real_sources.log) |
+| 07_real_profile | ok | 52.5 | [`07_real_profile.log`](07_real_profile.log) |
 | 07_real_database | ok | 1.7 | [`07_real_database.log`](07_real_database.log) |
-| 07_real_pipeline | ok | 49.2 | [`07_real_pipeline.log`](07_real_pipeline.log) |
-| 07_real_cleaning_rules | ok | 0.3 | [`07_real_cleaning_rules.log`](07_real_cleaning_rules.log) |
-| 07_real_experiment | ok | 49.4 | [`07_real_experiment.log`](07_real_experiment.log) |
-| 07_real_storage | ok | 0.6 | [`07_real_storage.log`](07_real_storage.log) |
-| 07_real_dashboard | ok | 1.5 | [`07_real_dashboard.log`](07_real_dashboard.log) |
+| 07_real_pipeline | ok | 46.7 | [`07_real_pipeline.log`](07_real_pipeline.log) |
+| 07_real_cleaning_rules | ok | 0.2 | [`07_real_cleaning_rules.log`](07_real_cleaning_rules.log) |
+| 07_real_experiment | ok | 52.1 | [`07_real_experiment.log`](07_real_experiment.log) |
+| 07_real_storage | ok | 0.5 | [`07_real_storage.log`](07_real_storage.log) |
+| 07_real_dashboard | ok | 1.7 | [`07_real_dashboard.log`](07_real_dashboard.log) |
 
 ## Reproduced outputs against the committed ones
 

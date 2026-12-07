@@ -3,7 +3,7 @@ why this record: a typical in-scope death: urban non-freeway crash, striking veh
 read-only: this tool only SELECTs and reads the zip; it changes nothing
 
 == 1  LINEAGE: which run loaded it, from which file =================
-loaded by run 6: the latest succeeded run, and the load replaces every year, so the current rows are its rows (finished 2026-12-06 18:06:34-0500; code commit ae14a50)
+loaded by run 6: the latest succeeded run, and the load replaces every year, so the current rows are its rows (finished 2026-12-06 21:22:45-0500; code commit f4bafb5)
 source file: FARS2020NationalCSV.zip  sha256 d00995530df3...  release 'Final'  retrieved 2026-09-27
 gate G1 of that run verified this file's SHA-256 against the pinned manifest before reading it
 
